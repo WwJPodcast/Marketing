@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T02:52:02-06:00",
- "updated_label": "Sun 11/29 2:52 AM",
+ "updated": "2026-11-29T13:30:04-06:00",
+ "updated_label": "Sun 11/29 1:30 PM",
  "window_start": "2026-11-29",
  "window_days": 21,
  "goal_days": 14,
@@ -65,7 +65,7 @@
    "builds": "Thu night",
    "reported": "11/29",
    "queued": {
-    "count": 2
+    "count": 1
    },
    "ready": {
     "count": 0
@@ -83,10 +83,10 @@
   }
  ],
  "buffer": {
-  "youtube": 6,
-  "instagram": 6,
-  "facebook": 6,
-  "tiktok": 6,
+  "youtube": 5,
+  "instagram": 5,
+  "facebook": 5,
+  "tiktok": 5,
   "through_label": "Thu 12/3 5 PM",
   "posted_7d": 13
  },
@@ -122,5 +122,5 @@
   "held": 0,
   "note": "Fri noon"
  },
- "next_run": "Sun 11:52 AM"
+ "next_run": "Tue 8:52 PM"
 }
