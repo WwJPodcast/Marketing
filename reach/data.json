@@ -1,5 +1,5 @@
 {
- "updated": "Sun 11/29 10:14 AM",
+ "updated": "Sun 11/29 1:30 PM",
  "updated_date": "2026-11-29",
  "platforms": [
   {
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-11-29T09:02",
     "len": 14,
-    "v": 41,
+    "v": 114,
     "k": "reel",
     "x": "Not sure where to start reading the Bible? Start",
     "ty": "promo",
@@ -1526,7 +1526,7 @@
    {
     "t": "2026-11-28T09:03",
     "len": 14,
-    "v": 88,
+    "v": 90,
     "k": "reel",
     "x": "Vitamins for your body. This, for your soul. Fif",
     "ty": "promo",
@@ -1535,7 +1535,7 @@
    {
     "t": "2026-11-27T14:03",
     "len": 12,
-    "v": 221,
+    "v": 223,
     "k": "reel",
     "x": "Mark 10:9 (KJV) On today's episode of Walking wi",
     "ty": "nature",
@@ -1553,7 +1553,7 @@
    {
     "t": "2026-11-26T17:02",
     "len": 12,
-    "v": 201,
+    "v": 202,
     "k": "reel",
     "x": "Mark 4:3 (KJV) Hear Jesus here. Make hearing Jes",
     "ty": "hear",
@@ -1562,7 +1562,7 @@
    {
     "t": "2026-11-26T14:03",
     "len": 13,
-    "v": 214,
+    "v": 216,
     "k": "reel",
     "x": "Luke 14:27 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1571,7 +1571,7 @@
    {
     "t": "2026-11-26T11:07",
     "len": 17,
-    "v": 208,
+    "v": 209,
     "k": "reel",
     "x": "Ten were healed. One came back. Only Luke record",
     "ty": "promo",
@@ -1580,7 +1580,7 @@
    {
     "t": "2026-11-26T09:07",
     "len": 14,
-    "v": 2283,
+    "v": 2285,
     "k": "reel",
     "x": "Luke 14:11 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1607,7 +1607,7 @@
    {
     "t": "2026-11-25T09:05",
     "len": 15,
-    "v": 259,
+    "v": 260,
     "k": "reel",
     "x": "Luke 12:32 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -2442,12 +2442,12 @@
      "types": {
       "nature": {
        "n": 21,
-       "tot": 4801,
+       "tot": 4806,
        "med": 85
       },
       "hear": {
        "n": 8,
-       "tot": 5793,
+       "tot": 5794,
        "med": 237
       },
       "tomorrow": {
@@ -2457,7 +2457,7 @@
       },
       "promo": {
        "n": 10,
-       "tot": 1833,
+       "tot": 1834,
        "med": 202
       }
      }
