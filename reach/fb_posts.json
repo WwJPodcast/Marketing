@@ -1,5 +1,5 @@
 {
- "updated": "Sun 11/29 2:52 AM",
+ "updated": "Sun 11/29 10:14 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -8,10 +8,18 @@
  "errors": [],
  "days": [
   {
+   "d": "2026-11-29",
+   "short": 1,
+   "long": 0,
+   "short_views": 41,
+   "long_views": 0,
+   "unknown": 0
+  },
+  {
    "d": "2026-11-28",
    "short": 2,
    "long": 0,
-   "short_views": 294,
+   "short_views": 295,
    "long_views": 0,
    "unknown": 0
   },
@@ -27,7 +35,7 @@
    "d": "2026-11-26",
    "short": 4,
    "long": 0,
-   "short_views": 2905,
+   "short_views": 2906,
    "long_views": 0,
    "unknown": 0
   },
@@ -170,6 +178,19 @@
  ],
  "items": [
   {
+   "id": "2349024742606750",
+   "type": "reel",
+   "at": "2026-11-29 09:02",
+   "live": "2026-11-29 09:02",
+   "len": 14,
+   "views": 41,
+   "src": "fb_reels_total_plays",
+   "text": "Not sure where to start reading the Bible? Start with Jesus.",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":793433},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-29T15:02:32+000",
+   "sched": null
+  },
+  {
    "id": "2027669297911884",
    "type": "reel",
    "at": "2026-11-28 15:01",
@@ -188,7 +209,7 @@
    "at": "2026-11-28 09:03",
    "live": "2026-11-28 09:03",
    "len": 14,
-   "views": 87,
+   "views": 88,
    "src": "fb_reels_total_plays",
    "text": "Vitamins for your body. This, for your soul. Fifteen minutes",
    "pub": true,
@@ -266,7 +287,7 @@
    "at": "2026-11-26 09:07",
    "live": "2026-11-26 09:07",
    "len": 14,
-   "views": 2282,
+   "views": 2283,
    "src": "fb_reels_total_plays",
    "text": "Luke 14:11 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,

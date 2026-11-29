@@ -1,5 +1,5 @@
 {
- "updated": "Sun 11/29 2:52 AM",
+ "updated": "Sun 11/29 10:14 AM",
  "updated_date": "2026-11-29",
  "platforms": [
   {
@@ -921,7 +921,7 @@
     },
     {
      "d": "2026-11-28",
-     "v": 4,
+     "v": 8,
      "e": 0
     }
    ],
@@ -1053,7 +1053,7 @@
     },
     {
      "d": "2026-11-22",
-     "v": 55,
+     "v": 59,
      "e": 5
     }
    ],
@@ -1497,14 +1497,23 @@
   "YouTube split since 2026-09-15: shorts 18172 + long-form 261 of 18439 total views; 111 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 273; saved with numbers: 301",
-  "Facebook posts, last 21 days: 42 reels, 0 other videos, 0 over 90s; views known for 42 of 42, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 591 posts; YouTube per-video: 184 videos, titles from Data API for 184, public-title/first-view lookups 0; Facebook per-post: 42 saved"
+  "Buffer posts read: 275; saved with numbers: 302",
+  "Facebook posts, last 21 days: 43 reels, 0 other videos, 0 over 90s; views known for 43 of 43, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 592 posts; YouTube per-video: 184 videos, titles from Data API for 184, public-title/first-view lookups 0; Facebook per-post: 42 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
+   {
+    "t": "2026-11-29T09:02",
+    "len": 14,
+    "v": 41,
+    "k": "reel",
+    "x": "Not sure where to start reading the Bible? Start",
+    "ty": "promo",
+    "up": false
+   },
    {
     "t": "2026-11-28T15:01",
     "len": 19,
@@ -1517,7 +1526,7 @@
    {
     "t": "2026-11-28T09:03",
     "len": 14,
-    "v": 87,
+    "v": 88,
     "k": "reel",
     "x": "Vitamins for your body. This, for your soul. Fif",
     "ty": "promo",
@@ -1571,7 +1580,7 @@
    {
     "t": "2026-11-26T09:07",
     "len": 14,
-    "v": 2282,
+    "v": 2283,
     "k": "reel",
     "x": "Luke 14:11 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -2433,7 +2442,7 @@
      "types": {
       "nature": {
        "n": 21,
-       "tot": 4800,
+       "tot": 4801,
        "med": 85
       },
       "hear": {
