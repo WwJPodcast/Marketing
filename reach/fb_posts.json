@@ -1,5 +1,5 @@
 {
- "updated": "Sun 11/29 1:33 PM",
+ "updated": "Mon 11/30 2:52 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-11-29",
    "short": 1,
    "long": 0,
-   "short_views": 114,
+   "short_views": 212,
    "long_views": 0,
    "unknown": 0
   },
@@ -35,7 +35,7 @@
    "d": "2026-11-26",
    "short": 4,
    "long": 0,
-   "short_views": 2912,
+   "short_views": 2916,
    "long_views": 0,
    "unknown": 0
   },
@@ -99,7 +99,7 @@
    "d": "2026-11-18",
    "short": 2,
    "long": 0,
-   "short_views": 4224,
+   "short_views": 4225,
    "long_views": 0,
    "unknown": 0
   },
@@ -166,14 +166,6 @@
    "short_views": 120,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-11-08",
-   "short": 1,
-   "long": 0,
-   "short_views": 182,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
@@ -183,7 +175,7 @@
    "at": "2026-11-29 09:02",
    "live": "2026-11-29 09:02",
    "len": 14,
-   "views": 114,
+   "views": 212,
    "src": "fb_reels_total_plays",
    "text": "Not sure where to start reading the Bible? Start with Jesus.",
    "pub": true,
@@ -287,7 +279,7 @@
    "at": "2026-11-26 09:07",
    "live": "2026-11-26 09:07",
    "len": 14,
-   "views": 2285,
+   "views": 2289,
    "src": "fb_reels_total_plays",
    "text": "Luke 14:11 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -469,7 +461,7 @@
    "at": "2026-11-18 14:03",
    "live": "2026-11-18 14:03",
    "len": 12,
-   "views": 4184,
+   "views": 4185,
    "src": "fb_reels_total_plays",
    "text": "Matthew 13:9 (KJV) Hear Jesus here. Make hearing Jesus a dai",
    "pub": true,
@@ -721,19 +713,6 @@
    "text": "Mark 5:34 (KJV) On today's episode of Walking with Jesus: My",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":7063957},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-09T15:03:47+00",
-   "sched": null
-  },
-  {
-   "id": "2468565593632519",
-   "type": "reel",
-   "at": "2026-11-08 17:01",
-   "live": "2026-11-08 17:01",
-   "len": 17,
-   "views": 182,
-   "src": "fb_reels_total_plays",
-   "text": "Mark 5:34 (KJV) On tomorrow's episode of Walking with Jesus:",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":7581924},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-08T23:01:02+00",
    "sched": null
   }
  ]
