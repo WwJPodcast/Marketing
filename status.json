@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T13:30:04-06:00",
- "updated_label": "Sun 11/29 1:30 PM",
- "window_start": "2026-11-29",
+ "updated": "2026-11-30T02:52:02-06:00",
+ "updated_label": "Mon 11/30 2:52 AM",
+ "window_start": "2026-11-30",
  "window_days": 21,
  "goal_days": 14,
  "types": [
@@ -11,14 +11,14 @@
    "rate": "5/wk",
    "per_week": 5,
    "builds": "Mon night",
-   "reported": "11/29",
+   "reported": "11/30",
    "queued": {
     "through": "2026-12-03",
     "count": 4
    },
    "ready": {
     "through": "2026-12-03",
-    "count": 0
+    "count": 1
    },
    "review": {
     "through": "2026-12-03",
@@ -27,7 +27,7 @@
    },
    "picked": {
     "through": "2026-12-11",
-    "count": 8
+    "count": 9
    },
    "holes": []
   },
@@ -37,18 +37,18 @@
    "rate": "5–9/wk",
    "per_week": 7,
    "builds": "Mon night",
-   "reported": "11/29",
+   "reported": "11/30",
    "queued": {
     "through": null,
     "count": 0
    },
    "ready": {
-    "through": null,
-    "count": 0
+    "through": "2026-12-04",
+    "count": 9
    },
    "review": {
     "through": "2026-12-04",
-    "count": 9,
+    "count": 0,
     "fix": 0
    },
    "picked": {
@@ -63,7 +63,7 @@
    "rate": "4/wk",
    "per_week": 4,
    "builds": "Thu night",
-   "reported": "11/29",
+   "reported": "11/30",
    "queued": {
     "count": 1
    },
@@ -78,7 +78,8 @@
     "count": 0
    },
    "holes": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
    ]
   }
  ],
@@ -92,28 +93,23 @@
  },
  "needs_you": [
   {
-   "what": "Review 9 nature cards 11/30–12/4",
+   "what": "Pick nature verses 12/9–21 (S4E38–S4E42)",
    "due": "now",
    "urgent": true
   },
   {
-   "what": "Pick Nature-Hear verses 12/4–18",
+   "what": "Pick Nature-Hear verses 12/7–21",
    "due": "now",
    "urgent": true
   },
   {
-   "what": "Pick nature verses 12/9–18 (S4E38–S4E42)",
-   "due": "by Mon",
-   "urgent": true
-  },
-  {
-   "what": "Approve 2 more promos for 12/5",
+   "what": "Approve 3 more promos for 12/5–6",
    "due": "by Fri",
    "urgent": true
   }
  ],
  "waiting_on_builders": {
-  "build": 11,
+  "build": 12,
   "fix": 0
  },
  "last_run": {
