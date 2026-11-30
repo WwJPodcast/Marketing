@@ -1,5 +1,5 @@
 {
- "updated": "Mon 11/30 2:52 AM",
+ "updated": "Mon 11/30 1:30 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-11-29",
    "short": 1,
    "long": 0,
-   "short_views": 212,
+   "short_views": 213,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-11-28",
    "short": 2,
    "long": 0,
-   "short_views": 297,
+   "short_views": 298,
    "long_views": 0,
    "unknown": 0
   },
@@ -35,7 +35,7 @@
    "d": "2026-11-26",
    "short": 4,
    "long": 0,
-   "short_views": 2916,
+   "short_views": 2919,
    "long_views": 0,
    "unknown": 0
   },
@@ -43,7 +43,7 @@
    "d": "2026-11-25",
    "short": 3,
    "long": 0,
-   "short_views": 627,
+   "short_views": 628,
    "long_views": 0,
    "unknown": 0
   },
@@ -67,7 +67,7 @@
    "d": "2026-11-22",
    "short": 1,
    "long": 0,
-   "short_views": 200,
+   "short_views": 201,
    "long_views": 0,
    "unknown": 0
   },
@@ -99,7 +99,7 @@
    "d": "2026-11-18",
    "short": 2,
    "long": 0,
-   "short_views": 4225,
+   "short_views": 4226,
    "long_views": 0,
    "unknown": 0
   },
@@ -123,7 +123,7 @@
    "d": "2026-11-15",
    "short": 2,
    "long": 0,
-   "short_views": 356,
+   "short_views": 357,
    "long_views": 0,
    "unknown": 0
   },
@@ -161,9 +161,9 @@
   },
   {
    "d": "2026-11-09",
-   "short": 2,
+   "short": 1,
    "long": 0,
-   "short_views": 120,
+   "short_views": 100,
    "long_views": 0,
    "unknown": 0
   }
@@ -175,7 +175,7 @@
    "at": "2026-11-29 09:02",
    "live": "2026-11-29 09:02",
    "len": 14,
-   "views": 212,
+   "views": 213,
    "src": "fb_reels_total_plays",
    "text": "Not sure where to start reading the Bible? Start with Jesus.",
    "pub": true,
@@ -201,7 +201,7 @@
    "at": "2026-11-28 09:03",
    "live": "2026-11-28 09:03",
    "len": 14,
-   "views": 90,
+   "views": 91,
    "src": "fb_reels_total_plays",
    "text": "Vitamins for your body. This, for your soul. Fifteen minutes",
    "pub": true,
@@ -266,7 +266,7 @@
    "at": "2026-11-26 11:07",
    "live": "2026-11-26 11:07",
    "len": 17,
-   "views": 209,
+   "views": 210,
    "src": "fb_reels_total_plays",
    "text": "Ten were healed. One came back. Only Luke records it \u2014 Luke ",
    "pub": true,
@@ -279,7 +279,7 @@
    "at": "2026-11-26 09:07",
    "live": "2026-11-26 09:07",
    "len": 14,
-   "views": 2289,
+   "views": 2291,
    "src": "fb_reels_total_plays",
    "text": "Luke 14:11 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -318,7 +318,7 @@
    "at": "2026-11-25 09:05",
    "live": "2026-11-25 09:05",
    "len": 15,
-   "views": 260,
+   "views": 261,
    "src": "fb_reels_total_plays",
    "text": "Luke 12:32 (KJV) On today's episode of Walking with Jesus: E",
    "pub": true,
@@ -383,7 +383,7 @@
    "at": "2026-11-22 09:02",
    "live": "2026-11-22 09:02",
    "len": 13,
-   "views": 200,
+   "views": 201,
    "src": "fb_reels_total_plays",
    "text": "No commentary. No one telling you what to think. Just His wo",
    "pub": true,
@@ -461,7 +461,7 @@
    "at": "2026-11-18 14:03",
    "live": "2026-11-18 14:03",
    "len": 12,
-   "views": 4185,
+   "views": 4186,
    "src": "fb_reels_total_plays",
    "text": "Matthew 13:9 (KJV) Hear Jesus here. Make hearing Jesus a dai",
    "pub": true,
@@ -552,7 +552,7 @@
    "at": "2026-11-15 17:19",
    "live": "2026-11-15 17:19",
    "len": 15,
-   "views": 209,
+   "views": 210,
    "src": "fb_reels_total_plays",
    "text": "Hear Jesus here. Make hearing Jesus a daily practice. Walkin",
    "pub": true,
@@ -700,19 +700,6 @@
    "text": "Luke 6:37 (KJV) On today's episode of Walking with Jesus: My",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6498235},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-09T23:01:40+00",
-   "sched": null
-  },
-  {
-   "id": "1146761071101425",
-   "type": "reel",
-   "at": "2026-11-09 09:03",
-   "live": "2026-11-09 09:03",
-   "len": 17,
-   "views": 20,
-   "src": "fb_reels_total_plays",
-   "text": "Mark 5:34 (KJV) On today's episode of Walking with Jesus: My",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":7063957},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-09T15:03:47+00",
    "sched": null
   }
  ]

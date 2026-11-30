@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 02:52",
+ "updated": "2026-11-30 13:30",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -18,7 +18,7 @@
  },
  "notes": [
   "YouTube per-video: 187 videos, titles from Data API for 187, public-title/first-view lookups 0",
-  "Facebook per-post: 42 saved"
+  "Facebook per-post: 41 saved"
  ],
  "posts": [
   {
@@ -80,7 +80,7 @@
    "x": "Not sure where to start reading the Bible? Start with Jesus.",
    "url": "/reel/2349024742606750/",
    "age": 1,
-   "v": 212,
+   "v": 213,
    "e": 0,
    "v1": null,
    "v7": null,
@@ -178,18 +178,18 @@
    "x": "Vitamins for your body. This, for your soul. Fifteen minutes",
    "url": "https://www.instagram.com/reel/DgSiOz3hCSd/",
    "age": 2,
-   "v": 9,
+   "v": 10,
    "e": 0,
-   "v1": 9,
+   "v1": 10,
    "v7": null,
    "e7": null,
-   "watch": 1.3,
+   "watch": 1.2,
    "watch_pct": null,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "reach": 8
+   "reach": 9
   },
   {
    "p": "tt",
@@ -226,9 +226,9 @@
    "x": "Vitamins for your body. This, for your soul. Fifteen minutes",
    "url": "/reel/29312898331700490/",
    "age": 2,
-   "v": 90,
+   "v": 91,
    "e": 0,
-   "v1": 90,
+   "v1": 91,
    "v7": null,
    "e7": null,
    "watch": null,
@@ -663,7 +663,7 @@
    "x": "Ten were healed. One came back. Only Luke records it \u2014 Luke",
    "url": "/reel/1097940839913877/",
    "age": 4,
-   "v": 209,
+   "v": 210,
    "e": 4,
    "v1": 208,
    "v7": null,
@@ -736,7 +736,7 @@
    "x": "Luke 14:11 (KJV) On today's episode of Walking with Jesus: T",
    "url": "/reel/4512668258991429/",
    "age": 4,
-   "v": 2289,
+   "v": 2291,
    "e": 37,
    "v1": 2278,
    "v7": null,
@@ -955,18 +955,18 @@
    "x": "Luke 12:32 (KJV) On today's episode of Walking with Jesus: E",
    "url": "https://www.instagram.com/reel/DgK0NNDOfkk/",
    "age": 5,
-   "v": 0,
+   "v": 1,
    "e": 0,
    "v1": 0,
    "v7": null,
    "e7": null,
-   "watch": 0,
+   "watch": 4.7,
    "watch_pct": null,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "reach": 0
+   "reach": 2
   },
   {
    "p": "tt",
@@ -1003,7 +1003,7 @@
    "x": "Luke 12:32 (KJV) On today's episode of Walking with Jesus: E",
    "url": "/reel/1154726510829003/",
    "age": 5,
-   "v": 260,
+   "v": 261,
    "e": 5,
    "v1": 259,
    "v7": null,
@@ -1560,10 +1560,10 @@
    "x": "No commentary. No one telling you what to think. Just His wo",
    "url": "/reel/1494910019510338/",
    "age": 8,
-   "v": 200,
+   "v": 201,
    "e": 0,
    "v1": 200,
-   "v7": 200,
+   "v7": 201,
    "e7": 0,
    "watch": null,
    "watch_pct": null,
@@ -2214,7 +2214,7 @@
    "x": "Matthew 13:9 (KJV) Hear Jesus here. Make hearing Jesus a dai",
    "url": "/reel/2350157172489886/",
    "age": 12,
-   "v": 4185,
+   "v": 4186,
    "e": 83,
    "v1": 4163,
    "v7": 4184,
@@ -2965,7 +2965,7 @@
    "x": "Hear Jesus here. Make hearing Jesus a daily practice. Walkin",
    "url": "/reel/1448764490086557/",
    "age": 15,
-   "v": 209,
+   "v": 210,
    "e": 0,
    "v1": 205,
    "v7": 209,
@@ -14474,7 +14474,7 @@
    {
     "key": "fb/hear",
     "posts": 8,
-    "views": 5795,
+    "views": 5796,
     "engaged": 98,
     "eng_rate_pct": 1.69,
     "median_views": 237.0,
@@ -14486,7 +14486,7 @@
    {
     "key": "fb/nature",
     "posts": 48,
-    "views": 13575,
+    "views": 13578,
     "engaged": 126,
     "eng_rate_pct": 0.93,
     "median_views": 35.0,
@@ -14498,9 +14498,9 @@
    {
     "key": "fb/promo",
     "posts": 25,
-    "views": 3716,
+    "views": 3721,
     "engaged": 21,
-    "eng_rate_pct": 0.57,
+    "eng_rate_pct": 0.56,
     "median_views": 163,
     "median_views_day1": 201.5,
     "median_views_day7": 153,
@@ -14534,14 +14534,14 @@
    {
     "key": "ig/nature",
     "posts": 70,
-    "views": 1028,
+    "views": 1029,
     "engaged": 128,
-    "eng_rate_pct": 12.45,
+    "eng_rate_pct": 12.44,
     "median_views": 5.0,
     "median_views_day1": 4.5,
     "median_views_day7": 5.0,
     "with_day7": 42,
-    "median_watch_s": 1.8
+    "median_watch_s": 1.9
    },
    {
     "key": "ig/other",
@@ -14558,10 +14558,10 @@
    {
     "key": "ig/promo",
     "posts": 89,
-    "views": 2328,
+    "views": 2329,
     "engaged": 188,
-    "eng_rate_pct": 8.08,
-    "median_views": 9,
+    "eng_rate_pct": 8.07,
+    "median_views": 10,
     "median_views_day1": 5.0,
     "median_views_day7": 6,
     "with_day7": 21,
@@ -14740,14 +14740,14 @@
    {
     "key": "ig/nature/words",
     "posts": 18,
-    "views": 55,
+    "views": 56,
     "engaged": 3,
-    "eng_rate_pct": 5.45,
+    "eng_rate_pct": 5.36,
     "median_views": 1.0,
     "median_views_day1": 1.0,
     "median_views_day7": 3,
     "with_day7": 9,
-    "median_watch_s": 1.4
+    "median_watch_s": 1.5
    }
   ],
   "by_week": [
@@ -14802,7 +14802,7 @@
    {
     "key": "fb/2026-11-09",
     "posts": 13,
-    "views": 1865,
+    "views": 1866,
     "engaged": 10,
     "eng_rate_pct": 0.54,
     "median_views": 147,
@@ -14814,7 +14814,7 @@
    {
     "key": "fb/2026-11-16",
     "posts": 13,
-    "views": 6050,
+    "views": 6052,
     "engaged": 99,
     "eng_rate_pct": 1.64,
     "median_views": 204,
@@ -14826,10 +14826,10 @@
    {
     "key": "fb/2026-11-23",
     "posts": 16,
-    "views": 5390,
+    "views": 5396,
     "engaged": 83,
     "eng_rate_pct": 1.54,
-    "median_views": 210.5,
+    "median_views": 211.5,
     "median_views_day1": 208,
     "median_views_day7": null,
     "with_day7": 0,
@@ -15042,14 +15042,14 @@
    {
     "key": "ig/2026-11-23",
     "posts": 16,
-    "views": 48,
+    "views": 50,
     "engaged": 4,
-    "eng_rate_pct": 8.33,
+    "eng_rate_pct": 8.0,
     "median_views": 1.0,
     "median_views_day1": 1,
     "median_views_day7": null,
     "with_day7": 0,
-    "median_watch_s": 1.2
+    "median_watch_s": 1.3
    },
    {
     "key": "pin/2026-10-26",
@@ -15308,9 +15308,9 @@
    {
     "key": "fb/09",
     "posts": 40,
-    "views": 5505,
+    "views": 5511,
     "engaged": 79,
-    "eng_rate_pct": 1.44,
+    "eng_rate_pct": 1.43,
     "median_views": 35.0,
     "median_views_day1": 45,
     "median_views_day7": 15,
@@ -15332,10 +15332,10 @@
    {
     "key": "fb/11",
     "posts": 1,
-    "views": 209,
+    "views": 210,
     "engaged": 4,
-    "eng_rate_pct": 1.91,
-    "median_views": 209,
+    "eng_rate_pct": 1.9,
+    "median_views": 210,
     "median_views_day1": 208,
     "median_views_day7": null,
     "with_day7": 0,
@@ -15356,7 +15356,7 @@
    {
     "key": "fb/14",
     "posts": 26,
-    "views": 14078,
+    "views": 14079,
     "engaged": 139,
     "eng_rate_pct": 0.99,
     "median_views": 156.0,
@@ -15392,7 +15392,7 @@
    {
     "key": "fb/17",
     "posts": 25,
-    "views": 3823,
+    "views": 3824,
     "engaged": 29,
     "eng_rate_pct": 0.76,
     "median_views": 184,
@@ -15440,9 +15440,9 @@
    {
     "key": "ig/09",
     "posts": 81,
-    "views": 1452,
+    "views": 1454,
     "engaged": 126,
-    "eng_rate_pct": 8.68,
+    "eng_rate_pct": 8.67,
     "median_views": 6,
     "median_views_day1": 5.0,
     "median_views_day7": 5.5,

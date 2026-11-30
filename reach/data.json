@@ -1,5 +1,5 @@
 {
- "updated": "Mon 11/30 2:52 AM",
+ "updated": "Mon 11/30 1:30 PM",
  "updated_date": "2026-11-30",
  "platforms": [
   {
@@ -183,7 +183,7 @@
     },
     {
      "d": "2026-10-17",
-     "v": 1298,
+     "v": 1297,
      "e": 164
     },
     {
@@ -701,7 +701,7 @@
     },
     {
      "d": "2026-11-28",
-     "v": 317,
+     "v": 318,
      "e": 1
     },
     {
@@ -838,7 +838,7 @@
     },
     {
      "d": "2026-11-23",
-     "v": 5414,
+     "v": 5415,
      "e": 103
     }
    ],
@@ -921,7 +921,7 @@
     },
     {
      "d": "2026-11-29",
-     "v": 6,
+     "v": 8,
      "e": 0
     }
    ],
@@ -1053,7 +1053,7 @@
     },
     {
      "d": "2026-11-23",
-     "v": 52,
+     "v": 54,
      "e": 5
     }
    ],
@@ -1494,12 +1494,12 @@
   }
  ],
  "notes": [
-  "YouTube split since 2026-09-15: shorts 18226 + long-form 270 of 18502 total views; 113 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
+  "YouTube split since 2026-09-15: shorts 18226 + long-form 270 of 18501 total views; 113 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
   "Buffer posts read: 275; saved with numbers: 303",
-  "Facebook posts, last 21 days: 42 reels, 0 other videos, 0 over 90s; views known for 42 of 42, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 597 posts; YouTube per-video: 187 videos, titles from Data API for 187, public-title/first-view lookups 0; Facebook per-post: 42 saved"
+  "Facebook posts, last 21 days: 41 reels, 0 other videos, 0 over 90s; views known for 41 of 41, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 597 posts; YouTube per-video: 187 videos, titles from Data API for 187, public-title/first-view lookups 0; Facebook per-post: 41 saved"
  ],
  "fb_posts": {
   "long_over": 90,
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-11-29T09:02",
     "len": 14,
-    "v": 212,
+    "v": 213,
     "k": "reel",
     "x": "Not sure where to start reading the Bible? Start",
     "ty": "promo",
@@ -1526,7 +1526,7 @@
    {
     "t": "2026-11-28T09:03",
     "len": 14,
-    "v": 90,
+    "v": 91,
     "k": "reel",
     "x": "Vitamins for your body. This, for your soul. Fif",
     "ty": "promo",
@@ -1571,7 +1571,7 @@
    {
     "t": "2026-11-26T11:07",
     "len": 17,
-    "v": 209,
+    "v": 210,
     "k": "reel",
     "x": "Ten were healed. One came back. Only Luke record",
     "ty": "promo",
@@ -1580,7 +1580,7 @@
    {
     "t": "2026-11-26T09:07",
     "len": 14,
-    "v": 2289,
+    "v": 2291,
     "k": "reel",
     "x": "Luke 14:11 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1607,7 +1607,7 @@
    {
     "t": "2026-11-25T09:05",
     "len": 15,
-    "v": 260,
+    "v": 261,
     "k": "reel",
     "x": "Luke 12:32 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1652,7 +1652,7 @@
    {
     "t": "2026-11-22T09:02",
     "len": 13,
-    "v": 200,
+    "v": 201,
     "k": "reel",
     "x": "No commentary. No one telling you what to think.",
     "ty": "promo",
@@ -1706,7 +1706,7 @@
    {
     "t": "2026-11-18T14:03",
     "len": 12,
-    "v": 4185,
+    "v": 4186,
     "k": "reel",
     "x": "Matthew 13:9 (KJV) Hear Jesus here. Make hearing",
     "ty": "hear",
@@ -1769,7 +1769,7 @@
    {
     "t": "2026-11-15T17:19",
     "len": 15,
-    "v": 209,
+    "v": 210,
     "k": "reel",
     "x": "Hear Jesus here. Make hearing Jesus a daily prac",
     "ty": "promo",
@@ -1871,15 +1871,6 @@
     "v": 100,
     "k": "reel",
     "x": "Luke 6:37 (KJV) On today's episode of Walking wi",
-    "ty": "nature",
-    "up": false
-   },
-   {
-    "t": "2026-11-09T09:03",
-    "len": 17,
-    "v": 20,
-    "k": "reel",
-    "x": "Mark 5:34 (KJV) On today's episode of Walking wi",
     "ty": "nature",
     "up": false
    }
@@ -2463,12 +2454,12 @@
      "types": {
       "nature": {
        "n": 23,
-       "tot": 5167,
+       "tot": 5170,
        "med": 99
       },
       "hear": {
        "n": 8,
-       "tot": 5795,
+       "tot": 5796,
        "med": 237
       },
       "tomorrow": {
@@ -2478,7 +2469,7 @@
       },
       "promo": {
        "n": 10,
-       "tot": 1834,
+       "tot": 1837,
        "med": 202
       }
      }
@@ -2533,7 +2524,7 @@
      "types": {
       "nature": {
        "n": 22,
-       "tot": 141,
+       "tot": 142,
        "med": 2
       },
       "hear": {
