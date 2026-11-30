@@ -1,5 +1,5 @@
 {
- "updated": "Mon 11/30 1:30 PM",
+ "updated": "Mon 11/30 2:12 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-11-29",
    "short": 1,
    "long": 0,
-   "short_views": 213,
+   "short_views": 214,
    "long_views": 0,
    "unknown": 0
   },
@@ -175,7 +175,7 @@
    "at": "2026-11-29 09:02",
    "live": "2026-11-29 09:02",
    "len": 14,
-   "views": 213,
+   "views": 214,
    "src": "fb_reels_total_plays",
    "text": "Not sure where to start reading the Bible? Start with Jesus.",
    "pub": true,
