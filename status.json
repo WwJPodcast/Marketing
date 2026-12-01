@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-30T13:30:02-06:00",
- "updated_label": "Mon 11/30 1:30 PM",
- "window_start": "2026-11-30",
+ "updated": "2026-12-01T03:04:23-06:00",
+ "updated_label": "Tue 12/1 3:04 AM",
+ "window_start": "2026-12-01",
  "window_days": 21,
  "goal_days": 14,
  "types": [
@@ -11,10 +11,10 @@
    "rate": "5/wk",
    "per_week": 5,
    "builds": "Mon night",
-   "reported": "11/30",
+   "reported": "12/1",
    "queued": {
     "through": "2026-12-03",
-    "count": 4
+    "count": 3
    },
    "ready": {
     "through": "2026-12-03",
@@ -37,14 +37,14 @@
    "rate": "5–9/wk",
    "per_week": 7,
    "builds": "Mon night",
-   "reported": "11/30",
+   "reported": "12/1",
    "queued": {
     "through": null,
     "count": 0
    },
    "ready": {
     "through": "2026-12-04",
-    "count": 9
+    "count": 7
    },
    "review": {
     "through": "2026-12-04",
@@ -63,7 +63,7 @@
    "rate": "4/wk",
    "per_week": 4,
    "builds": "Thu night",
-   "reported": "11/30",
+   "reported": "12/1",
    "queued": {
     "count": 1
    },
@@ -84,21 +84,21 @@
   }
  ],
  "buffer": {
-  "youtube": 5,
-  "instagram": 5,
-  "facebook": 5,
-  "tiktok": 5,
+  "youtube": 4,
+  "instagram": 4,
+  "facebook": 4,
+  "tiktok": 4,
   "through_label": "Thu 12/3 5 PM",
   "posted_7d": 12
  },
  "needs_you": [
   {
-   "what": "Pick nature verses 12/9–21 (S4E38–S4E42)",
+   "what": "Pick nature verses 12/9–22 (S4E38–S4E42)",
    "due": "now",
    "urgent": true
   },
   {
-   "what": "Pick Nature-Hear verses 12/7–21",
+   "what": "Pick Nature-Hear verses 12/7–22",
    "due": "now",
    "urgent": true
   },
