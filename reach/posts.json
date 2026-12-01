@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 03:05",
+ "updated": "2026-12-01 13:30",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -18,7 +18,7 @@
  },
  "notes": [
   "YouTube per-video: 188 videos, titles from Data API for 188, public-title/first-view lookups 0",
-  "Facebook per-post: 41 saved"
+  "Facebook per-post: 40 saved"
  ],
  "posts": [
   {
@@ -80,7 +80,7 @@
    "x": "Luke 10:16 (KJV) Hear Jesus here. Make hearing Jesus a daily",
    "url": "/reel/1119961417329327/",
    "age": 1,
-   "v": 210,
+   "v": 215,
    "e": 1,
    "v1": null,
    "v7": null,
@@ -153,9 +153,9 @@
    "x": "Not sure where to start reading the Bible? Start with Jesus.",
    "url": "/reel/2349024742606750/",
    "age": 2,
-   "v": 216,
+   "v": 218,
    "e": 0,
-   "v1": 216,
+   "v1": 218,
    "v7": null,
    "e7": null,
    "watch": null,
@@ -14571,7 +14571,7 @@
    {
     "key": "fb/hear",
     "posts": 9,
-    "views": 6006,
+    "views": 6011,
     "engaged": 99,
     "eng_rate_pct": 1.65,
     "median_views": 236,
@@ -14595,7 +14595,7 @@
    {
     "key": "fb/promo",
     "posts": 25,
-    "views": 3724,
+    "views": 3726,
     "engaged": 21,
     "eng_rate_pct": 0.56,
     "median_views": 163,
@@ -14923,7 +14923,7 @@
    {
     "key": "fb/2026-11-23",
     "posts": 16,
-    "views": 5399,
+    "views": 5401,
     "engaged": 83,
     "eng_rate_pct": 1.54,
     "median_views": 213.0,
@@ -14935,10 +14935,10 @@
    {
     "key": "fb/2026-11-30",
     "posts": 1,
-    "views": 210,
+    "views": 215,
     "engaged": 1,
-    "eng_rate_pct": 0.48,
-    "median_views": 210,
+    "eng_rate_pct": 0.47,
+    "median_views": 215,
     "median_views_day1": null,
     "median_views_day7": null,
     "with_day7": 0,
@@ -15441,7 +15441,7 @@
    {
     "key": "fb/09",
     "posts": 40,
-    "views": 5514,
+    "views": 5516,
     "engaged": 79,
     "eng_rate_pct": 1.43,
     "median_views": 35.0,
@@ -15525,7 +15525,7 @@
    {
     "key": "fb/17",
     "posts": 26,
-    "views": 4034,
+    "views": 4039,
     "engaged": 30,
     "eng_rate_pct": 0.74,
     "median_views": 193.0,

@@ -1,5 +1,5 @@
 {
- "updated": "Tue 12/1 3:05 AM",
+ "updated": "Tue 12/1 1:30 PM",
  "updated_date": "2026-12-01",
  "platforms": [
   {
@@ -1498,8 +1498,8 @@
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
   "Buffer posts read: 277; saved with numbers: 305",
-  "Facebook posts, last 21 days: 41 reels, 0 other videos, 0 over 90s; views known for 41 of 41, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 601 posts; YouTube per-video: 188 videos, titles from Data API for 188, public-title/first-view lookups 0; Facebook per-post: 41 saved"
+  "Facebook posts, last 21 days: 40 reels, 0 other videos, 0 over 90s; views known for 40 of 40, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 601 posts; YouTube per-video: 188 videos, titles from Data API for 188, public-title/first-view lookups 0; Facebook per-post: 40 saved"
  ],
  "fb_posts": {
   "long_over": 90,
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-11-30T17:02",
     "len": 15,
-    "v": 210,
+    "v": 215,
     "k": "reel",
     "x": "Luke 10:16 (KJV) Hear Jesus here. Make hearing J",
     "ty": "hear",
@@ -1517,7 +1517,7 @@
    {
     "t": "2026-11-29T09:02",
     "len": 14,
-    "v": 216,
+    "v": 218,
     "k": "reel",
     "x": "Not sure where to start reading the Bible? Start",
     "ty": "promo",
@@ -1863,15 +1863,6 @@
     "k": "reel",
     "x": "Four Gospels. One timeline. Zero commentary. The",
     "ty": "promo",
-    "up": false
-   },
-   {
-    "t": "2026-11-10T09:04",
-    "len": 17,
-    "v": 46,
-    "k": "reel",
-    "x": "Mark 5:36 (KJV) On today's episode of Walking wi",
-    "ty": "nature",
     "up": false
    }
   ]
