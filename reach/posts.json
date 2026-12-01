@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 14:12",
+ "updated": "2026-11-30 18:20",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -18,9 +18,33 @@
  },
  "notes": [
   "YouTube per-video: 188 videos, titles from Data API for 188, public-title/first-view lookups 0",
-  "Facebook per-post: 41 saved"
+  "Facebook per-post: 40 saved"
  ],
  "posts": [
+  {
+   "p": "tt",
+   "id": "6b09c3d5c4601a3566a25c5d",
+   "t": "2026-11-30T17:03",
+   "type": "hear",
+   "tag_by": "caption",
+   "opening": null,
+   "len": 15,
+   "x": "Luke 10:16 (KJV) Hear Jesus here. Make hearing Jesus a daily",
+   "url": "https://tiktok.com/@walking.with.jesu838/video/7714103923719556366",
+   "age": 0,
+   "v": 0,
+   "e": 0,
+   "v1": null,
+   "v7": null,
+   "e7": null,
+   "watch": 0,
+   "watch_pct": null,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": null,
+   "reach": 0
+  },
   {
    "p": "tt",
    "id": "6b09c3d5c4601a3566a25c12",
@@ -80,7 +104,7 @@
    "x": "Not sure where to start reading the Bible? Start with Jesus.",
    "url": "/reel/2349024742606750/",
    "age": 1,
-   "v": 214,
+   "v": 215,
    "e": 0,
    "v1": null,
    "v7": null,
@@ -14522,7 +14546,7 @@
    {
     "key": "fb/promo",
     "posts": 25,
-    "views": 3722,
+    "views": 3723,
     "engaged": 21,
     "eng_rate_pct": 0.56,
     "median_views": 163,
@@ -14641,15 +14665,15 @@
    },
    {
     "key": "tt/hear",
-    "posts": 8,
+    "posts": 9,
     "views": 91,
     "engaged": 0,
     "eng_rate_pct": 0.0,
-    "median_views": 11.5,
+    "median_views": 9,
     "median_views_day1": 11.5,
     "median_views_day7": 7,
     "with_day7": 5,
-    "median_watch_s": 1.8
+    "median_watch_s": 1.5
    },
    {
     "key": "tt/nature",
@@ -14850,10 +14874,10 @@
    {
     "key": "fb/2026-11-23",
     "posts": 16,
-    "views": 5397,
+    "views": 5398,
     "engaged": 83,
     "eng_rate_pct": 1.54,
-    "median_views": 212.0,
+    "median_views": 212.5,
     "median_views_day1": 208,
     "median_views_day7": null,
     "with_day7": 0,
@@ -15172,6 +15196,18 @@
     "median_watch_s": 1.8
    },
    {
+    "key": "tt/2026-11-30",
+    "posts": 1,
+    "views": 0,
+    "engaged": 0,
+    "eng_rate_pct": null,
+    "median_views": 0,
+    "median_views_day1": null,
+    "median_views_day7": null,
+    "with_day7": 0,
+    "median_watch_s": 0
+   },
+   {
     "key": "yt/2026-09-14",
     "posts": 6,
     "views": 149,
@@ -15332,7 +15368,7 @@
    {
     "key": "fb/09",
     "posts": 40,
-    "views": 5512,
+    "views": 5513,
     "engaged": 79,
     "eng_rate_pct": 1.43,
     "median_views": 35.0,
@@ -15691,11 +15727,11 @@
    },
    {
     "key": "tt/17",
-    "posts": 20,
+    "posts": 21,
     "views": 364,
     "engaged": 12,
     "eng_rate_pct": 3.3,
-    "median_views": 15.0,
+    "median_views": 15,
     "median_views_day1": 15.0,
     "median_views_day7": 15,
     "with_day7": 17,

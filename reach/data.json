@@ -1,5 +1,5 @@
 {
- "updated": "Mon 11/30 2:12 PM",
+ "updated": "Mon 11/30 6:20 PM",
  "updated_date": "2026-11-30",
  "platforms": [
   {
@@ -1497,18 +1497,27 @@
   "YouTube split since 2026-09-15: shorts 18282 + long-form 276 of 18563 total views; 115 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 275; saved with numbers: 303",
+  "Buffer posts read: 277; saved with numbers: 304",
   "Facebook posts, last 21 days: 41 reels, 0 other videos, 0 over 90s; views known for 41 of 41, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 598 posts; YouTube per-video: 188 videos, titles from Data API for 188, public-title/first-view lookups 0; Facebook per-post: 41 saved"
+  "posts.json: 599 posts; YouTube per-video: 188 videos, titles from Data API for 188, public-title/first-view lookups 0; Facebook per-post: 40 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
    {
+    "t": "2026-11-30T17:02",
+    "len": 15,
+    "v": 13,
+    "k": "reel",
+    "x": "Luke 10:16 (KJV) Hear Jesus here. Make hearing J",
+    "ty": "hear",
+    "up": false
+   },
+   {
     "t": "2026-11-29T09:02",
     "len": 14,
-    "v": 214,
+    "v": 215,
     "k": "reel",
     "x": "Not sure where to start reading the Bible? Start",
     "ty": "promo",
@@ -1862,15 +1871,6 @@
     "v": 46,
     "k": "reel",
     "x": "Mark 5:36 (KJV) On today's episode of Walking wi",
-    "ty": "nature",
-    "up": false
-   },
-   {
-    "t": "2026-11-09T17:01",
-    "len": 16,
-    "v": 100,
-    "k": "reel",
-    "x": "Luke 6:37 (KJV) On today's episode of Walking wi",
     "ty": "nature",
     "up": false
    }
