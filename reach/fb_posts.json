@@ -1,5 +1,5 @@
 {
- "updated": "Wed 12/2 3:24 AM",
+ "updated": "Wed 12/2 1:33 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-01",
    "short": 1,
    "long": 0,
-   "short_views": 267,
+   "short_views": 270,
    "long_views": 0,
    "unknown": 0
   },
@@ -35,7 +35,7 @@
    "d": "2026-11-28",
    "short": 2,
    "long": 0,
-   "short_views": 298,
+   "short_views": 299,
    "long_views": 0,
    "unknown": 0
   },
@@ -161,9 +161,9 @@
   },
   {
    "d": "2026-11-11",
-   "short": 2,
+   "short": 1,
    "long": 0,
-   "short_views": 112,
+   "short_views": 85,
    "long_views": 0,
    "unknown": 0
   }
@@ -175,7 +175,7 @@
    "at": "2026-12-01 14:03",
    "live": "2026-12-01 14:03",
    "len": 22,
-   "views": 267,
+   "views": 270,
    "src": "fb_reels_total_plays",
    "text": "Jesus asked one question that still matters: \"But whom say y",
    "pub": true,
@@ -227,7 +227,7 @@
    "at": "2026-11-28 09:03",
    "live": "2026-11-28 09:03",
    "len": 14,
-   "views": 91,
+   "views": 92,
    "src": "fb_reels_total_plays",
    "text": "Vitamins for your body. This, for your soul. Fifteen minutes",
    "pub": true,
@@ -661,19 +661,6 @@
    "text": "Luke 9:62 (KJV) On today's episode of Walking with Jesus: Fr",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":8507093},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-11T23:03:42+00",
-   "sched": null
-  },
-  {
-   "id": "3543510549159707",
-   "type": "reel",
-   "at": "2026-11-11 09:06",
-   "live": "2026-11-11 09:06",
-   "len": 16,
-   "views": 27,
-   "src": "fb_reels_total_plays",
-   "text": "Matthew 10:8 (KJV) On today's episode of Walking with Jesus:",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":7748721},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-11T15:06:26+00",
    "sched": null
   }
  ]

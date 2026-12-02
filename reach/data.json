@@ -1,5 +1,5 @@
 {
- "updated": "Wed 12/2 3:24 AM",
+ "updated": "Wed 12/2 1:33 PM",
  "updated_date": "2026-12-02",
  "platforms": [
   {
@@ -921,7 +921,7 @@
     },
     {
      "d": "2026-12-01",
-     "v": 0,
+     "v": 3,
      "e": 0
     }
    ],
@@ -1053,7 +1053,7 @@
     },
     {
      "d": "2026-11-25",
-     "v": 61,
+     "v": 64,
      "e": 2
     }
    ],
@@ -1497,9 +1497,9 @@
   "YouTube split since 2026-09-15: shorts 18345 + long-form 286 of 18636 total views; 117 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 281; saved with numbers: 309",
-  "Facebook posts, last 21 days: 39 reels, 0 other videos, 0 over 90s; views known for 39 of 39, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 609 posts; YouTube per-video: 191 videos, titles from Data API for 191, public-title/first-view lookups 0; Facebook per-post: 39 saved"
+  "Buffer posts read: 283; saved with numbers: 310",
+  "Facebook posts, last 21 days: 38 reels, 0 other videos, 0 over 90s; views known for 38 of 38, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 610 posts; YouTube per-video: 191 videos, titles from Data API for 191, public-title/first-view lookups 0; Facebook per-post: 38 saved"
  ],
  "fb_posts": {
   "long_over": 90,
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-12-01T14:03",
     "len": 22,
-    "v": 267,
+    "v": 270,
     "k": "reel",
     "x": "Jesus asked one question that still matters: \"Bu",
     "ty": "promo",
@@ -1544,7 +1544,7 @@
    {
     "t": "2026-11-28T09:03",
     "len": 14,
-    "v": 91,
+    "v": 92,
     "k": "reel",
     "x": "Vitamins for your body. This, for your soul. Fif",
     "ty": "promo",
@@ -1844,15 +1844,6 @@
     "v": 85,
     "k": "reel",
     "x": "Luke 9:62 (KJV) On today's episode of Walking wi",
-    "ty": "nature",
-    "up": false
-   },
-   {
-    "t": "2026-11-11T09:06",
-    "len": 16,
-    "v": 27,
-    "k": "reel",
-    "x": "Matthew 10:8 (KJV) On today's episode of Walking",
     "ty": "nature",
     "up": false
    }
@@ -2421,7 +2412,7 @@
       },
       "promo": {
        "n": 13,
-       "tot": 2354,
+       "tot": 2355,
        "med": 204
       }
      }
@@ -2476,7 +2467,7 @@
      "types": {
       "nature": {
        "n": 22,
-       "tot": 147,
+       "tot": 148,
        "med": 3
       },
       "hear": {

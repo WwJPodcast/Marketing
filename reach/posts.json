@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 03:24",
+ "updated": "2026-12-02 13:33",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -18,9 +18,33 @@
  },
  "notes": [
   "YouTube per-video: 191 videos, titles from Data API for 191, public-title/first-view lookups 0",
-  "Facebook per-post: 39 saved"
+  "Facebook per-post: 38 saved"
  ],
  "posts": [
+  {
+   "p": "tt",
+   "id": "6b0f8863f77e1a4f4aa4bbc6",
+   "t": "2026-12-02T09:03",
+   "type": "nature",
+   "tag_by": "caption",
+   "opening": null,
+   "len": 15,
+   "x": "Luke 19:10 (KJV) On today's episode of Walking with Jesus: T",
+   "url": "https://tiktok.com/@walking.with.jesu838/video/7714722194340826381",
+   "age": 0,
+   "v": 0,
+   "e": 0,
+   "v1": null,
+   "v7": null,
+   "e7": null,
+   "watch": 0,
+   "watch_pct": null,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": null,
+   "reach": 0
+  },
   {
    "p": "ig",
    "id": "6b09c3acc4601a3566a24b56",
@@ -80,7 +104,7 @@
    "x": "Jesus asked one question that still matters: \"But whom say y",
    "url": "https://www.instagram.com/reel/Dgay1GfhLOo/",
    "age": 1,
-   "v": 4,
+   "v": 6,
    "e": 0,
    "v1": null,
    "v7": null,
@@ -91,7 +115,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "reach": 3
+   "reach": 5
   },
   {
    "p": "tt",
@@ -128,7 +152,7 @@
    "x": "Jesus asked one question that still matters: \"But whom say y",
    "url": "/reel/3253754378147063/",
    "age": 1,
-   "v": 267,
+   "v": 270,
    "e": 0,
    "v1": null,
    "v7": null,
@@ -468,7 +492,7 @@
    "x": "Vitamins for your body. This, for your soul. Fifteen minutes",
    "url": "/reel/29312898331700490/",
    "age": 4,
-   "v": 91,
+   "v": 92,
    "e": 0,
    "v1": 91,
    "v7": null,
@@ -1177,13 +1201,13 @@
    "v1": 0,
    "v7": null,
    "e7": null,
-   "watch": 0,
+   "watch": 2.7,
    "watch_pct": null,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "reach": 1
+   "reach": 2
   },
   {
    "p": "fb",
@@ -1608,12 +1632,12 @@
    "x": "Luke 17:17 (KJV) On today's episode of Walking with Jesus: O",
    "url": "https://www.instagram.com/reel/DgGMZRZjm6S/",
    "age": 9,
-   "v": 5,
+   "v": 6,
    "e": 0,
    "v1": 5,
    "v7": 5,
    "e7": 0,
-   "watch": 7.9,
+   "watch": 4.7,
    "watch_pct": null,
    "likes": 0,
    "comments": 0,
@@ -14788,7 +14812,7 @@
    {
     "key": "fb/promo",
     "posts": 26,
-    "views": 3994,
+    "views": 3998,
     "engaged": 21,
     "eng_rate_pct": 0.53,
     "median_views": 182.0,
@@ -14824,9 +14848,9 @@
    {
     "key": "ig/nature",
     "posts": 70,
-    "views": 1034,
+    "views": 1035,
     "engaged": 128,
-    "eng_rate_pct": 12.38,
+    "eng_rate_pct": 12.37,
     "median_views": 5.0,
     "median_views_day1": 4.5,
     "median_views_day7": 5,
@@ -14848,9 +14872,9 @@
    {
     "key": "ig/promo",
     "posts": 90,
-    "views": 2333,
+    "views": 2335,
     "engaged": 188,
-    "eng_rate_pct": 8.06,
+    "eng_rate_pct": 8.05,
     "median_views": 9.5,
     "median_views_day1": 5,
     "median_views_day7": 6,
@@ -14919,11 +14943,11 @@
    },
    {
     "key": "tt/nature",
-    "posts": 39,
+    "posts": 40,
     "views": 898,
     "engaged": 57,
     "eng_rate_pct": 6.35,
-    "median_views": 17,
+    "median_views": 15.5,
     "median_views_day1": 17,
     "median_views_day7": 17,
     "with_day7": 33,
@@ -15030,14 +15054,14 @@
    {
     "key": "ig/nature/words",
     "posts": 18,
-    "views": 61,
+    "views": 62,
     "engaged": 3,
-    "eng_rate_pct": 4.92,
+    "eng_rate_pct": 4.84,
     "median_views": 2.0,
     "median_views_day1": 1.0,
     "median_views_day7": 2.5,
     "with_day7": 12,
-    "median_watch_s": 1.5
+    "median_watch_s": 1.6
    }
   ],
   "by_week": [
@@ -15116,7 +15140,7 @@
    {
     "key": "fb/2026-11-23",
     "posts": 16,
-    "views": 5402,
+    "views": 5403,
     "engaged": 83,
     "eng_rate_pct": 1.54,
     "median_views": 213.0,
@@ -15128,10 +15152,10 @@
    {
     "key": "fb/2026-11-30",
     "posts": 2,
-    "views": 483,
+    "views": 486,
     "engaged": 1,
     "eng_rate_pct": 0.21,
-    "median_views": 241.5,
+    "median_views": 243.0,
     "median_views_day1": 216,
     "median_views_day7": null,
     "with_day7": 0,
@@ -15344,22 +15368,22 @@
    {
     "key": "ig/2026-11-23",
     "posts": 16,
-    "views": 55,
+    "views": 56,
     "engaged": 4,
-    "eng_rate_pct": 7.27,
+    "eng_rate_pct": 7.14,
     "median_views": 1.5,
     "median_views_day1": 1.0,
     "median_views_day7": 1.0,
     "with_day7": 4,
-    "median_watch_s": 1.3
+    "median_watch_s": 1.4
    },
    {
     "key": "ig/2026-11-30",
     "posts": 3,
-    "views": 13,
+    "views": 15,
     "engaged": 0,
     "eng_rate_pct": 0.0,
-    "median_views": 4,
+    "median_views": 5,
     "median_views_day1": 4,
     "median_views_day7": null,
     "with_day7": 0,
@@ -15463,11 +15487,11 @@
    },
    {
     "key": "tt/2026-11-30",
-    "posts": 3,
+    "posts": 4,
     "views": 47,
     "engaged": 1,
     "eng_rate_pct": 2.13,
-    "median_views": 14,
+    "median_views": 8.5,
     "median_views_day1": 30,
     "median_views_day7": null,
     "with_day7": 0,
@@ -15646,7 +15670,7 @@
    {
     "key": "fb/09",
     "posts": 40,
-    "views": 5517,
+    "views": 5518,
     "engaged": 79,
     "eng_rate_pct": 1.43,
     "median_views": 35.0,
@@ -15694,7 +15718,7 @@
    {
     "key": "fb/14",
     "posts": 27,
-    "views": 14346,
+    "views": 14349,
     "engaged": 139,
     "eng_rate_pct": 0.97,
     "median_views": 159,
@@ -15838,9 +15862,9 @@
    {
     "key": "ig/14",
     "posts": 39,
-    "views": 394,
+    "views": 397,
     "engaged": 17,
-    "eng_rate_pct": 4.31,
+    "eng_rate_pct": 4.28,
     "median_views": 4,
     "median_views_day1": 4.0,
     "median_views_day7": 4,
@@ -15957,15 +15981,15 @@
    },
    {
     "key": "tt/09",
-    "posts": 32,
+    "posts": 33,
     "views": 780,
     "engaged": 59,
     "eng_rate_pct": 7.56,
-    "median_views": 11.5,
+    "median_views": 11,
     "median_views_day1": 11.5,
     "median_views_day7": 12,
     "with_day7": 27,
-    "median_watch_s": 2.6
+    "median_watch_s": 2.5
    },
    {
     "key": "tt/11",
