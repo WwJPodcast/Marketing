@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T02:52:02-06:00",
- "updated_label": "Wed 12/2 2:52 AM",
+ "updated": "2026-12-02T13:30:01-06:00",
+ "updated_label": "Wed 12/2 1:30 PM",
  "window_start": "2026-12-02",
  "window_days": 21,
  "goal_days": 14,
@@ -85,10 +85,10 @@
   }
  ],
  "buffer": {
-  "youtube": 9,
-  "instagram": 9,
+  "youtube": 8,
+  "instagram": 8,
   "facebook": 9,
-  "tiktok": 9,
+  "tiktok": 8,
   "through_label": "Fri 12/4 5 PM",
   "posted_7d": 12
  },
