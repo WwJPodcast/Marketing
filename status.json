@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01T13:30:01-06:00",
- "updated_label": "Tue 12/1 1:30 PM",
- "window_start": "2026-12-01",
+ "updated": "2026-12-02T02:52:02-06:00",
+ "updated_label": "Wed 12/2 2:52 AM",
+ "window_start": "2026-12-02",
  "window_days": 21,
  "goal_days": 14,
  "types": [
@@ -11,23 +11,23 @@
    "rate": "5/wk",
    "per_week": 5,
    "builds": "Mon night",
-   "reported": "12/1",
+   "reported": "12/2",
    "queued": {
-    "through": "2026-12-03",
+    "through": "2026-12-04",
     "count": 3
    },
    "ready": {
-    "through": "2026-12-03",
-    "count": 1
+    "through": "2026-12-04",
+    "count": 0
    },
    "review": {
-    "through": "2026-12-03",
+    "through": "2026-12-11",
     "count": 8,
     "fix": 8
    },
    "picked": {
     "through": "2026-12-11",
-    "count": 1
+    "count": 0
    },
    "holes": []
   },
@@ -37,14 +37,14 @@
    "rate": "5–9/wk",
    "per_week": 7,
    "builds": "Mon night",
-   "reported": "12/1",
+   "reported": "12/2",
    "queued": {
-    "through": null,
-    "count": 0
+    "through": "2026-12-04",
+    "count": 6
    },
    "ready": {
     "through": "2026-12-04",
-    "count": 7
+    "count": 0
    },
    "review": {
     "through": "2026-12-11",
@@ -63,9 +63,9 @@
    "rate": "4/wk",
    "per_week": 4,
    "builds": "Thu night",
-   "reported": "12/1",
+   "reported": "12/2",
    "queued": {
-    "count": 1
+    "count": 0
    },
    "ready": {
     "count": 0
@@ -79,21 +79,22 @@
    },
    "holes": [
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-08"
    ]
   }
  ],
  "buffer": {
-  "youtube": 4,
-  "instagram": 4,
-  "facebook": 4,
-  "tiktok": 4,
-  "through_label": "Thu 12/3 5 PM",
-  "posted_7d": 11
+  "youtube": 9,
+  "instagram": 9,
+  "facebook": 9,
+  "tiktok": 9,
+  "through_label": "Fri 12/4 5 PM",
+  "posted_7d": 12
  },
  "needs_you": [
   {
-   "what": "Pick Nature-Hear verses 12/7–22",
+   "what": "Pick Nature-Hear verses 12/7–23",
    "due": "now",
    "urgent": true
   },
@@ -108,18 +109,18 @@
    "urgent": true
   },
   {
-   "what": "Approve 3 more promos for 12/5–6",
+   "what": "Approve 4 more promos for 12/5–8",
    "due": "by Fri",
    "urgent": true
   },
   {
-   "what": "Pick nature verses 12/14–22 (S4E41–S4E47)",
+   "what": "Pick nature verses 12/14–23 (S4E41–S4E47)",
    "due": "by Mon",
    "urgent": true
   }
  ],
  "waiting_on_builders": {
-  "build": 1,
+  "build": 0,
   "fix": 8
  },
  "last_run": {
@@ -128,5 +129,5 @@
   "held": 0,
   "note": "Fri noon"
  },
- "next_run": "Tue 8:52 PM"
+ "next_run": "Fri 11:52 AM"
 }
