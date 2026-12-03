@@ -1,89 +1,157 @@
 {
- "as_of": "2026-11-22",
+ "as_of": "2026-12-02",
  "downloads": {
-  "h24": 13,
-  "d7": 226,
-  "d30": 376,
-  "d30_change_pct": 69,
-  "all": 1032
+  "h24": 6,
+  "d7": 59,
+  "d30": 452,
+  "d30_change_pct": 95,
+  "all": 1165
  },
  "ras_last3": 4,
  "countries": [
   [
    "United States",
-   94.25
+   91.36
   ],
   [
    "Canada",
-   5.31
+   5.18
+  ],
+  [
+   "Japan",
+   1.08
+  ],
+  [
+   "Serbia",
+   0.65
+  ],
+  [
+   "South Korea",
+   0.65
   ],
   [
    "Other",
-   0.44
+   1.08
   ]
  ],
- "country_count": 3,
- "city_count": 26,
+ "country_count": 9,
+ "city_count": 54,
  "devices": [
   [
    "Mobile",
-   69.03
+   71.49
   ],
   [
    "Computer",
-   30.97
+   28.51
   ]
  ],
  "age": [
   [
    "0\u20137 days",
-   43
+   41
   ],
   [
    "8\u201330 days",
-   17
+   16
   ],
   [
    "31\u201390 days",
-   15
+   14
   ],
   [
    "90+ days",
-   24
+   29
   ]
  ],
  "top30": {
   "title": "Before Time Began",
-  "n": 51
+  "n": 83
  },
  "episodes": [
+  {
+   "code": "S04 - E33",
+   "title": "This Day Is Salvation Come to This House",
+   "date": "2026-12-02",
+   "dur": "12:53",
+   "n": 3
+  },
+  {
+   "code": "S04 - E32",
+   "title": "Lazarus, Come Forth",
+   "date": "2026-12-01",
+   "dur": "11:42",
+   "n": 6
+  },
+  {
+   "code": "S04 - E31",
+   "title": "With God All Things Are Possible",
+   "date": "2026-11-30",
+   "dur": "14:05",
+   "n": 5
+  },
+  {
+   "code": "S04 - E30",
+   "title": "A Great Gulf Fixed",
+   "date": "2026-11-27",
+   "dur": "14:18",
+   "n": 7
+  },
+  {
+   "code": "S04 - E29",
+   "title": "This My Son Was Dead, and Is Alive Again",
+   "date": "2026-11-26",
+   "dur": "13:20",
+   "n": 8
+  },
+  {
+   "code": "S04 - E28",
+   "title": "Except Ye Repent, Ye Shall All Likewise Perish",
+   "date": "2026-11-25",
+   "dur": "12:43",
+   "n": 8
+  },
+  {
+   "code": "S04 - E27",
+   "title": "Go, and Do Thou Likewise",
+   "date": "2026-11-24",
+   "dur": "13:15",
+   "n": 8
+  },
+  {
+   "code": "S04 - E26",
+   "title": "One Thing I Know: I Was Blind, Now I See",
+   "date": "2026-11-23",
+   "dur": "13:47",
+   "n": 12
+  },
   {
    "code": "S04 - E25",
    "title": "Neither Do I Condemn Thee",
    "date": "2026-11-20",
    "dur": "12:29",
-   "n": 7
+   "n": 12
   },
   {
    "code": "S04 - E24",
    "title": "Where Two or Three Are Gathered Together",
    "date": "2026-11-19",
    "dur": "10:55",
-   "n": 8
+   "n": 11
   },
   {
    "code": "S04 - E23",
    "title": "Except Ye Become as Little Children",
    "date": "2026-11-18",
    "dur": "14:06",
-   "n": 7
+   "n": 11
   },
   {
    "code": "S04 - E22",
    "title": "Thou Art the Christ",
    "date": "2026-11-17",
    "dur": "12:56",
-   "n": 9
+   "n": 10
   },
   {
    "code": "S04 - E21",
@@ -105,90 +173,6 @@
    "date": "2026-11-12",
    "dur": "13:14",
    "n": 9
-  },
-  {
-   "code": "S04 - E18",
-   "title": "Freely Ye Have Received, Freely Give",
-   "date": "2026-11-11",
-   "dur": "12:35",
-   "n": 7
-  },
-  {
-   "code": "S04 - E17",
-   "title": "Damsel, I Say Unto Thee, Arise",
-   "date": "2026-11-10",
-   "dur": "11:22",
-   "n": 7
-  },
-  {
-   "code": "S04 - E16",
-   "title": "My Name Is Legion",
-   "date": "2026-11-09",
-   "dur": "11:39",
-   "n": 9
-  },
-  {
-   "code": "S04 - E15",
-   "title": "Even the Wind and Sea Obey Him",
-   "date": "2026-11-06",
-   "dur": "12:35",
-   "n": 9
-  },
-  {
-   "code": "S04 - E14",
-   "title": "He That Hath Ears to Hear, Let Him Hear",
-   "date": "2026-11-05",
-   "dur": "13:08",
-   "n": 8
-  },
-  {
-   "code": "S04 - E13",
-   "title": "A House Divided Against Itself",
-   "date": "2026-11-04",
-   "dur": "13:19",
-   "n": 19
-  },
-  {
-   "code": "S04 - E12",
-   "title": "Young Man, I Say Unto Thee, Arise",
-   "date": "2026-11-03",
-   "dur": "12:36",
-   "n": 10
-  },
-  {
-   "code": "S04 - E11",
-   "title": "Seek Ye First the Kingdom of God",
-   "date": "2026-11-02",
-   "dur": "13:29",
-   "n": 10
-  },
-  {
-   "code": "S04 - E10",
-   "title": "Our Father Which Art in Heaven",
-   "date": "2026-10-30",
-   "dur": "11:28",
-   "n": 8
-  },
-  {
-   "code": "S04 - E09",
-   "title": "Ye Are the Salt of the Earth",
-   "date": "2026-10-29",
-   "dur": "10:52",
-   "n": 8
-  },
-  {
-   "code": "S04 - E08",
-   "title": "Rise, Take Up Thy Bed, and Walk",
-   "date": "2026-10-28",
-   "dur": "13:24",
-   "n": 8
-  },
-  {
-   "code": "S04 - E07",
-   "title": "Thy Sins Be Forgiven Thee",
-   "date": "2026-10-27",
-   "dur": "12:56",
-   "n": 7
   }
  ],
  "note": "Read from the RSS.com dashboard in a signed-in browser. Episode counts are what the Episodes tab shows beside each episode."
