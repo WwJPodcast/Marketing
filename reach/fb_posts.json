@@ -1,5 +1,5 @@
 {
- "updated": "Wed 12/2 6:18 PM",
+ "updated": "Thu 12/3 2:53 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-02",
-   "short": 2,
+   "short": 3,
    "long": 0,
-   "short_views": 220,
+   "short_views": 608,
    "long_views": 0,
    "unknown": 0
   },
@@ -35,7 +35,7 @@
    "d": "2026-11-29",
    "short": 1,
    "long": 0,
-   "short_views": 219,
+   "short_views": 220,
    "long_views": 0,
    "unknown": 0
   },
@@ -59,7 +59,7 @@
    "d": "2026-11-26",
    "short": 4,
    "long": 0,
-   "short_views": 2919,
+   "short_views": 2920,
    "long_views": 0,
    "unknown": 0
   },
@@ -170,12 +170,25 @@
  ],
  "items": [
   {
+   "id": "1145627295127954",
+   "type": "reel",
+   "at": "2026-12-02 19:01",
+   "live": "2026-12-02 19:01",
+   "len": 15,
+   "views": 239,
+   "src": "fb_reels_total_plays",
+   "text": "Luke 19:10 (KJV) On today's episode of Walking with Jesus: T",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5738742},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-03T01:01:25+00",
+   "sched": null
+  },
+  {
    "id": "1548654853766209",
    "type": "reel",
    "at": "2026-12-02 17:03",
    "live": "2026-12-02 17:03",
    "len": 17,
-   "views": 8,
+   "views": 155,
    "src": "fb_reels_total_plays",
    "text": "Luke 8:18 (KJV) Hear Jesus here. Make hearing Jesus a daily ",
    "pub": true,
@@ -188,7 +201,7 @@
    "at": "2026-12-02 14:01",
    "live": "2026-12-02 14:01",
    "len": 12,
-   "views": 212,
+   "views": 214,
    "src": "fb_reels_total_plays",
    "text": "Luke 18:42 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -227,7 +240,7 @@
    "at": "2026-11-29 09:02",
    "live": "2026-11-29 09:02",
    "len": 14,
-   "views": 219,
+   "views": 220,
    "src": "fb_reels_total_plays",
    "text": "Not sure where to start reading the Bible? Start with Jesus.",
    "pub": true,
@@ -331,7 +344,7 @@
    "at": "2026-11-26 09:07",
    "live": "2026-11-26 09:07",
    "len": 14,
-   "views": 2291,
+   "views": 2292,
    "src": "fb_reels_total_plays",
    "text": "Luke 14:11 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
