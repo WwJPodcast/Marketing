@@ -1,5 +1,5 @@
 {
- "updated": "Wed 12/2 1:33 PM",
+ "updated": "Wed 12/2 6:18 PM",
  "updated_date": "2026-12-02",
  "platforms": [
   {
@@ -9,11 +9,6 @@
    "views": "views",
    "since": "Sep 2026",
    "daily": [
-    {
-     "d": "2026-11-16",
-     "v": 86,
-     "e": 12
-    },
     {
      "d": "2026-11-17",
      "v": 68,
@@ -78,141 +73,146 @@
      "d": "2026-11-29",
      "v": 73,
      "e": 5
+    },
+    {
+     "d": "2026-11-30",
+     "v": 24,
+     "e": 1
     }
    ],
    "weekly": [
     {
-     "d": "2026-06-01",
+     "d": "2026-06-02",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-06-08",
+     "d": "2026-06-09",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-06-15",
+     "d": "2026-06-16",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-06-22",
+     "d": "2026-06-23",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-06-29",
+     "d": "2026-06-30",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-07-06",
+     "d": "2026-07-07",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-07-13",
+     "d": "2026-07-14",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-07-20",
+     "d": "2026-07-21",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-07-27",
+     "d": "2026-07-28",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-08-03",
+     "d": "2026-08-04",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-08-10",
+     "d": "2026-08-11",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-08-17",
+     "d": "2026-08-18",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-08-24",
+     "d": "2026-08-25",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-08-31",
+     "d": "2026-09-01",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-09-07",
+     "d": "2026-09-08",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-09-14",
-     "v": 131,
-     "e": 9
+     "d": "2026-09-15",
+     "v": 682,
+     "e": 118
     },
     {
-     "d": "2026-09-21",
-     "v": 2703,
-     "e": 412
+     "d": "2026-09-22",
+     "v": 2196,
+     "e": 309
     },
     {
-     "d": "2026-09-28",
-     "v": 1482,
-     "e": 268
+     "d": "2026-09-29",
+     "v": 1901,
+     "e": 342
     },
     {
-     "d": "2026-10-05",
-     "v": 2392,
-     "e": 482
+     "d": "2026-10-06",
+     "v": 3176,
+     "e": 589
     },
     {
-     "d": "2026-10-12",
-     "v": 4585,
-     "e": 638
+     "d": "2026-10-13",
+     "v": 3481,
+     "e": 477
     },
     {
-     "d": "2026-10-19",
-     "v": 1111,
-     "e": 131
+     "d": "2026-10-20",
+     "v": 1098,
+     "e": 120
     },
     {
-     "d": "2026-10-26",
-     "v": 1517,
-     "e": 249
+     "d": "2026-10-27",
+     "v": 1590,
+     "e": 253
     },
     {
-     "d": "2026-11-02",
-     "v": 1817,
-     "e": 150
+     "d": "2026-11-03",
+     "v": 1731,
+     "e": 157
     },
     {
-     "d": "2026-11-09",
-     "v": 1092,
-     "e": 97
+     "d": "2026-11-10",
+     "v": 1061,
+     "e": 83
     },
     {
-     "d": "2026-11-16",
-     "v": 1264,
-     "e": 101
+     "d": "2026-11-17",
+     "v": 1302,
+     "e": 100
     },
     {
-     "d": "2026-11-23",
-     "v": 542,
-     "e": 52
+     "d": "2026-11-24",
+     "v": 442,
+     "e": 42
     }
    ],
-   "through": "2026-11-29",
+   "through": "2026-11-30",
    "before": {
     "v": 0,
     "e": 0
@@ -220,11 +220,6 @@
    "split": {
     "shorts": {
      "daily": [
-      {
-       "d": "2026-11-16",
-       "v": 76,
-       "e": 12
-      },
       {
        "d": "2026-11-17",
        "v": 61,
@@ -289,148 +284,148 @@
        "d": "2026-11-29",
        "v": 63,
        "e": 4
+      },
+      {
+       "d": "2026-11-30",
+       "v": 20,
+       "e": 1
       }
      ],
      "weekly": [
       {
-       "d": "2026-06-01",
+       "d": "2026-06-02",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-06-08",
+       "d": "2026-06-09",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-06-15",
+       "d": "2026-06-16",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-06-22",
+       "d": "2026-06-23",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-06-29",
+       "d": "2026-06-30",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-07-06",
+       "d": "2026-07-07",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-07-13",
+       "d": "2026-07-14",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-07-20",
+       "d": "2026-07-21",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-07-27",
+       "d": "2026-07-28",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-03",
+       "d": "2026-08-04",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-10",
+       "d": "2026-08-11",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-17",
+       "d": "2026-08-18",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-24",
+       "d": "2026-08-25",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-31",
+       "d": "2026-09-01",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-09-07",
+       "d": "2026-09-08",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-09-14",
-       "v": 131,
-       "e": 9
+       "d": "2026-09-15",
+       "v": 682,
+       "e": 118
       },
       {
-       "d": "2026-09-21",
-       "v": 2700,
-       "e": 412
+       "d": "2026-09-22",
+       "v": 2193,
+       "e": 309
       },
       {
-       "d": "2026-09-28",
-       "v": 1476,
-       "e": 268
+       "d": "2026-09-29",
+       "v": 1895,
+       "e": 342
       },
       {
-       "d": "2026-10-05",
-       "v": 2392,
-       "e": 482
+       "d": "2026-10-06",
+       "v": 3176,
+       "e": 589
       },
       {
-       "d": "2026-10-12",
-       "v": 4580,
-       "e": 637
+       "d": "2026-10-13",
+       "v": 3464,
+       "e": 476
       },
       {
-       "d": "2026-10-19",
-       "v": 1062,
-       "e": 128
+       "d": "2026-10-20",
+       "v": 1054,
+       "e": 115
       },
       {
-       "d": "2026-10-26",
-       "v": 1495,
-       "e": 246
+       "d": "2026-10-27",
+       "v": 1575,
+       "e": 252
       },
       {
-       "d": "2026-11-02",
-       "v": 1799,
-       "e": 150
+       "d": "2026-11-03",
+       "v": 1712,
+       "e": 157
       },
       {
-       "d": "2026-11-09",
-       "v": 1036,
-       "e": 96
+       "d": "2026-11-10",
+       "v": 996,
+       "e": 82
       },
       {
-       "d": "2026-11-16",
-       "v": 1190,
-       "e": 100
+       "d": "2026-11-17",
+       "v": 1230,
+       "e": 99
       },
       {
-       "d": "2026-11-23",
-       "v": 484,
-       "e": 47
+       "d": "2026-11-24",
+       "v": 388,
+       "e": 37
       }
      ]
     },
     "long": {
      "daily": [
-      {
-       "d": "2026-11-16",
-       "v": 10,
-       "e": 0
-      },
       {
        "d": "2026-11-17",
        "v": 7,
@@ -495,137 +490,142 @@
        "d": "2026-11-29",
        "v": 10,
        "e": 1
+      },
+      {
+       "d": "2026-11-30",
+       "v": 4,
+       "e": 0
       }
      ],
      "weekly": [
       {
-       "d": "2026-06-01",
+       "d": "2026-06-02",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-06-08",
+       "d": "2026-06-09",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-06-15",
+       "d": "2026-06-16",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-06-22",
+       "d": "2026-06-23",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-06-29",
+       "d": "2026-06-30",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-07-06",
+       "d": "2026-07-07",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-07-13",
+       "d": "2026-07-14",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-07-20",
+       "d": "2026-07-21",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-07-27",
+       "d": "2026-07-28",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-03",
+       "d": "2026-08-04",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-10",
+       "d": "2026-08-11",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-17",
+       "d": "2026-08-18",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-24",
+       "d": "2026-08-25",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-31",
+       "d": "2026-09-01",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-09-07",
+       "d": "2026-09-08",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-09-14",
+       "d": "2026-09-15",
        "v": 0,
        "e": 0
       },
       {
-       "d": "2026-09-21",
+       "d": "2026-09-22",
        "v": 3,
        "e": 0
       },
       {
-       "d": "2026-09-28",
+       "d": "2026-09-29",
        "v": 6,
        "e": 0
       },
       {
-       "d": "2026-10-05",
+       "d": "2026-10-06",
        "v": 0,
        "e": 0
       },
       {
-       "d": "2026-10-12",
-       "v": 5,
+       "d": "2026-10-13",
+       "v": 17,
        "e": 1
       },
       {
-       "d": "2026-10-19",
-       "v": 44,
-       "e": 3
+       "d": "2026-10-20",
+       "v": 39,
+       "e": 5
       },
       {
-       "d": "2026-10-26",
-       "v": 22,
-       "e": 3
+       "d": "2026-10-27",
+       "v": 15,
+       "e": 1
       },
       {
-       "d": "2026-11-02",
-       "v": 18,
+       "d": "2026-11-03",
+       "v": 19,
        "e": 0
       },
       {
-       "d": "2026-11-09",
-       "v": 56,
+       "d": "2026-11-10",
+       "v": 65,
        "e": 1
       },
       {
-       "d": "2026-11-16",
-       "v": 74,
+       "d": "2026-11-17",
+       "v": 72,
        "e": 1
       },
       {
-       "d": "2026-11-23",
-       "v": 58,
+       "d": "2026-11-24",
+       "v": 54,
        "e": 5
       }
      ]
@@ -1136,8 +1136,8 @@
     },
     {
      "d": "2026-12-01",
-     "v": 39,
-     "e": 0
+     "v": 71,
+     "e": 1
     }
    ],
    "weekly": [
@@ -1268,8 +1268,8 @@
     },
     {
      "d": "2026-11-25",
-     "v": 442,
-     "e": 16
+     "v": 474,
+     "e": 17
     }
    ],
    "before": {
@@ -1494,21 +1494,39 @@
   }
  ],
  "notes": [
-  "YouTube split since 2026-09-15: shorts 18345 + long-form 286 of 18636 total views; 117 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
+  "YouTube split since 2026-09-15: shorts 18365 + long-form 290 of 18660 total views; 119 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 283; saved with numbers: 310",
-  "Facebook posts, last 21 days: 38 reels, 0 other videos, 0 over 90s; views known for 38 of 38, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 610 posts; YouTube per-video: 191 videos, titles from Data API for 191, public-title/first-view lookups 0; Facebook per-post: 38 saved"
+  "Buffer posts read: 287; saved with numbers: 312",
+  "Facebook posts, last 21 days: 39 reels, 0 other videos, 0 over 90s; views known for 39 of 39, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 613 posts; YouTube per-video: 192 videos, titles from Data API for 192, public-title/first-view lookups 0; Facebook per-post: 37 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
    {
+    "t": "2026-12-02T17:03",
+    "len": 17,
+    "v": 8,
+    "k": "reel",
+    "x": "Luke 8:18 (KJV) Hear Jesus here. Make hearing Je",
+    "ty": "hear",
+    "up": false
+   },
+   {
+    "t": "2026-12-02T14:01",
+    "len": 12,
+    "v": 212,
+    "k": "reel",
+    "x": "Luke 18:42 (KJV) On today's episode of Walking w",
+    "ty": "nature",
+    "up": false
+   },
+   {
     "t": "2026-12-01T14:03",
     "len": 22,
-    "v": 270,
+    "v": 271,
     "k": "reel",
     "x": "Jesus asked one question that still matters: \"Bu",
     "ty": "promo",
@@ -1837,15 +1855,6 @@
     "x": "Matthew 14:31 (KJV) On today's episode of Walkin",
     "ty": "nature",
     "up": false
-   },
-   {
-    "t": "2026-11-11T17:03",
-    "len": 17,
-    "v": 85,
-    "k": "reel",
-    "x": "Luke 9:62 (KJV) On today's episode of Walking wi",
-    "ty": "nature",
-    "up": false
    }
   ]
  },
@@ -1855,27 +1864,37 @@
    {
     "t": "2026-11-30T17:00",
     "len": 15,
-    "v": 2,
+    "v": 11,
     "k": "short",
     "x": "Luke 10:16 KJV \u2014 Hear Jesus here | Walking with Jesus",
-    "wp": 109.78000000000002,
+    "wp": 77.06,
     "ty": "hear",
+    "up": false
+   },
+   {
+    "t": "2026-11-30T04:00",
+    "len": 875,
+    "v": 2,
+    "k": "video",
+    "x": "With God All Things Are Possible \u2014 Matthew 19-20; Mark 10; L",
+    "wp": 0,
+    "ty": "episode",
     "up": false
    },
    {
     "t": "2026-11-29T09:00",
     "len": 15,
-    "v": 49,
+    "v": 54,
     "k": "short",
     "x": "Where to Start Reading the Bible (Start With Jesus) \u2014 Walkin",
-    "wp": 58.29,
+    "wp": 60.41,
     "ty": "promo",
     "up": false
    },
    {
     "t": "2026-11-28T09:00",
     "len": 15,
-    "v": 46,
+    "v": 47,
     "k": "short",
     "x": "Vitamins for Your Body. This, for Your Soul. \u2014 Walking with ",
     "wp": 73.57,
@@ -1885,10 +1904,10 @@
    {
     "t": "2026-11-27T14:00",
     "len": 13,
-    "v": 38,
+    "v": 39,
     "k": "short",
     "x": "Mark 10:9 KJV \u2014 A Great Gulf Fixed | Walking with Jesus",
-    "wp": 58.79,
+    "wp": 58.98,
     "ty": "nature",
     "up": false
    },
@@ -1945,10 +1964,10 @@
    {
     "t": "2026-11-25T09:00",
     "len": 15,
-    "v": 45,
+    "v": 46,
     "k": "short",
     "x": "Luke 12:32 KJV \u2014 Except Ye Repent, Ye Shall All Likewise Per",
-    "wp": 71.99,
+    "wp": 66.56,
     "ty": "nature",
     "up": false
    },
@@ -2045,7 +2064,7 @@
    {
     "t": "2026-11-21T09:00",
     "len": 14,
-    "v": 306,
+    "v": 307,
     "k": "short",
     "x": "Why This Bible Plan Is Five Days, Not Seven \u2014 Walking with J",
     "wp": 66.06,
@@ -2135,7 +2154,7 @@
    {
     "t": "2026-11-18T04:00",
     "len": 880,
-    "v": 18,
+    "v": 19,
     "k": "video",
     "x": "Except Ye Become as Little Children \u2014 Matthew 17-18; Mark 9;",
     "wp": 25.14,
@@ -2352,7 +2371,7 @@
      "types": {
       "nature": {
        "n": 23,
-       "tot": 786,
+       "tot": 788,
        "med": 24
       },
       "hear": {
@@ -2362,7 +2381,7 @@
       },
       "promo": {
        "n": 13,
-       "tot": 1616,
+       "tot": 1623,
        "med": 89
       }
      }
@@ -2382,7 +2401,7 @@
       },
       "promo": {
        "n": 41,
-       "tot": 5697,
+       "tot": 5700,
        "med": 71
       }
      }
@@ -2527,7 +2546,7 @@
       },
       "promo": {
        "n": 13,
-       "tot": 283,
+       "tot": 284,
        "med": 11
       }
      }
@@ -2561,91 +2580,159 @@
   "views": 1450000
  },
  "rss": {
-  "as_of": "2026-11-22",
+  "as_of": "2026-12-02",
   "downloads": {
-   "h24": 13,
-   "d7": 226,
-   "d30": 376,
-   "d30_change_pct": 69,
-   "all": 1032
+   "h24": 6,
+   "d7": 59,
+   "d30": 452,
+   "d30_change_pct": 95,
+   "all": 1165
   },
   "ras_last3": 4,
   "countries": [
    [
     "United States",
-    94.25
+    91.36
    ],
    [
     "Canada",
-    5.31
+    5.18
+   ],
+   [
+    "Japan",
+    1.08
+   ],
+   [
+    "Serbia",
+    0.65
+   ],
+   [
+    "South Korea",
+    0.65
    ],
    [
     "Other",
-    0.44
+    1.08
    ]
   ],
-  "country_count": 3,
-  "city_count": 26,
+  "country_count": 9,
+  "city_count": 54,
   "devices": [
    [
     "Mobile",
-    69.03
+    71.49
    ],
    [
     "Computer",
-    30.97
+    28.51
    ]
   ],
   "age": [
    [
     "0\u20137 days",
-    43
+    41
    ],
    [
     "8\u201330 days",
-    17
+    16
    ],
    [
     "31\u201390 days",
-    15
+    14
    ],
    [
     "90+ days",
-    24
+    29
    ]
   ],
   "top30": {
    "title": "Before Time Began",
-   "n": 51
+   "n": 83
   },
   "episodes": [
+   {
+    "code": "S04 - E33",
+    "title": "This Day Is Salvation Come to This House",
+    "date": "2026-12-02",
+    "dur": "12:53",
+    "n": 3
+   },
+   {
+    "code": "S04 - E32",
+    "title": "Lazarus, Come Forth",
+    "date": "2026-12-01",
+    "dur": "11:42",
+    "n": 6
+   },
+   {
+    "code": "S04 - E31",
+    "title": "With God All Things Are Possible",
+    "date": "2026-11-30",
+    "dur": "14:05",
+    "n": 5
+   },
+   {
+    "code": "S04 - E30",
+    "title": "A Great Gulf Fixed",
+    "date": "2026-11-27",
+    "dur": "14:18",
+    "n": 7
+   },
+   {
+    "code": "S04 - E29",
+    "title": "This My Son Was Dead, and Is Alive Again",
+    "date": "2026-11-26",
+    "dur": "13:20",
+    "n": 8
+   },
+   {
+    "code": "S04 - E28",
+    "title": "Except Ye Repent, Ye Shall All Likewise Perish",
+    "date": "2026-11-25",
+    "dur": "12:43",
+    "n": 8
+   },
+   {
+    "code": "S04 - E27",
+    "title": "Go, and Do Thou Likewise",
+    "date": "2026-11-24",
+    "dur": "13:15",
+    "n": 8
+   },
+   {
+    "code": "S04 - E26",
+    "title": "One Thing I Know: I Was Blind, Now I See",
+    "date": "2026-11-23",
+    "dur": "13:47",
+    "n": 12
+   },
    {
     "code": "S04 - E25",
     "title": "Neither Do I Condemn Thee",
     "date": "2026-11-20",
     "dur": "12:29",
-    "n": 7
+    "n": 12
    },
    {
     "code": "S04 - E24",
     "title": "Where Two or Three Are Gathered Together",
     "date": "2026-11-19",
     "dur": "10:55",
-    "n": 8
+    "n": 11
    },
    {
     "code": "S04 - E23",
     "title": "Except Ye Become as Little Children",
     "date": "2026-11-18",
     "dur": "14:06",
-    "n": 7
+    "n": 11
    },
    {
     "code": "S04 - E22",
     "title": "Thou Art the Christ",
     "date": "2026-11-17",
     "dur": "12:56",
-    "n": 9
+    "n": 10
    },
    {
     "code": "S04 - E21",
@@ -2667,90 +2754,6 @@
     "date": "2026-11-12",
     "dur": "13:14",
     "n": 9
-   },
-   {
-    "code": "S04 - E18",
-    "title": "Freely Ye Have Received, Freely Give",
-    "date": "2026-11-11",
-    "dur": "12:35",
-    "n": 7
-   },
-   {
-    "code": "S04 - E17",
-    "title": "Damsel, I Say Unto Thee, Arise",
-    "date": "2026-11-10",
-    "dur": "11:22",
-    "n": 7
-   },
-   {
-    "code": "S04 - E16",
-    "title": "My Name Is Legion",
-    "date": "2026-11-09",
-    "dur": "11:39",
-    "n": 9
-   },
-   {
-    "code": "S04 - E15",
-    "title": "Even the Wind and Sea Obey Him",
-    "date": "2026-11-06",
-    "dur": "12:35",
-    "n": 9
-   },
-   {
-    "code": "S04 - E14",
-    "title": "He That Hath Ears to Hear, Let Him Hear",
-    "date": "2026-11-05",
-    "dur": "13:08",
-    "n": 8
-   },
-   {
-    "code": "S04 - E13",
-    "title": "A House Divided Against Itself",
-    "date": "2026-11-04",
-    "dur": "13:19",
-    "n": 19
-   },
-   {
-    "code": "S04 - E12",
-    "title": "Young Man, I Say Unto Thee, Arise",
-    "date": "2026-11-03",
-    "dur": "12:36",
-    "n": 10
-   },
-   {
-    "code": "S04 - E11",
-    "title": "Seek Ye First the Kingdom of God",
-    "date": "2026-11-02",
-    "dur": "13:29",
-    "n": 10
-   },
-   {
-    "code": "S04 - E10",
-    "title": "Our Father Which Art in Heaven",
-    "date": "2026-10-30",
-    "dur": "11:28",
-    "n": 8
-   },
-   {
-    "code": "S04 - E09",
-    "title": "Ye Are the Salt of the Earth",
-    "date": "2026-10-29",
-    "dur": "10:52",
-    "n": 8
-   },
-   {
-    "code": "S04 - E08",
-    "title": "Rise, Take Up Thy Bed, and Walk",
-    "date": "2026-10-28",
-    "dur": "13:24",
-    "n": 8
-   },
-   {
-    "code": "S04 - E07",
-    "title": "Thy Sins Be Forgiven Thee",
-    "date": "2026-10-27",
-    "dur": "12:56",
-    "n": 7
    }
   ],
   "note": "Read from the RSS.com dashboard in a signed-in browser. Episode counts are what the Episodes tab shows beside each episode.",
@@ -2760,6 +2763,12 @@
     "d7": 226,
     "d30": 376,
     "h24": 13
+   },
+   "2026-12-02": {
+    "all": 1165,
+    "d7": 59,
+    "d30": 452,
+    "h24": 6
    }
   },
   "daily": [
@@ -2885,13 +2894,53 @@
    ],
    [
     "2026-11-21",
-    2
+    6
+   ],
+   [
+    "2026-11-22",
+    26
+   ],
+   [
+    "2026-11-23",
+    23
+   ],
+   [
+    "2026-11-24",
+    21
+   ],
+   [
+    "2026-11-25",
+    12
+   ],
+   [
+    "2026-11-26",
+    14
+   ],
+   [
+    "2026-11-27",
+    7
+   ],
+   [
+    "2026-11-28",
+    3
+   ],
+   [
+    "2026-11-29",
+    11
+   ],
+   [
+    "2026-11-30",
+    6
+   ],
+   [
+    "2026-12-01",
+    6
    ]
   ],
   "top_posts": [
    {
     "title": "Before Time Began",
-    "n": 51,
+    "n": 83,
     "date": null,
     "posts": []
    }

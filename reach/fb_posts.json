@@ -1,5 +1,5 @@
 {
- "updated": "Wed 12/2 1:33 PM",
+ "updated": "Wed 12/2 6:18 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -8,10 +8,18 @@
  "errors": [],
  "days": [
   {
+   "d": "2026-12-02",
+   "short": 2,
+   "long": 0,
+   "short_views": 220,
+   "long_views": 0,
+   "unknown": 0
+  },
+  {
    "d": "2026-12-01",
    "short": 1,
    "long": 0,
-   "short_views": 270,
+   "short_views": 271,
    "long_views": 0,
    "unknown": 0
   },
@@ -158,24 +166,42 @@
    "short_views": 402,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-11-11",
-   "short": 1,
-   "long": 0,
-   "short_views": 85,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "1548654853766209",
+   "type": "reel",
+   "at": "2026-12-02 17:03",
+   "live": "2026-12-02 17:03",
+   "len": 17,
+   "views": 8,
+   "src": "fb_reels_total_plays",
+   "text": "Luke 8:18 (KJV) Hear Jesus here. Make hearing Jesus a daily ",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":9522011},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-02T23:03:36+00",
+   "sched": null
+  },
+  {
+   "id": "30152151641058675",
+   "type": "reel",
+   "at": "2026-12-02 14:01",
+   "live": "2026-12-02 14:01",
+   "len": 12,
+   "views": 212,
+   "src": "fb_reels_total_plays",
+   "text": "Luke 18:42 (KJV) On today's episode of Walking with Jesus: T",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":3922091},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-02T20:01:46+00",
+   "sched": null
+  },
   {
    "id": "3253754378147063",
    "type": "reel",
    "at": "2026-12-01 14:03",
    "live": "2026-12-01 14:03",
    "len": 22,
-   "views": 270,
+   "views": 271,
    "src": "fb_reels_total_plays",
    "text": "Jesus asked one question that still matters: \"But whom say y",
    "pub": true,
@@ -648,19 +674,6 @@
    "text": "Matthew 14:31 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":3054751},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-12T15:06:06+00",
-   "sched": null
-  },
-  {
-   "id": "1495600019107988",
-   "type": "reel",
-   "at": "2026-11-11 17:03",
-   "live": "2026-11-11 17:03",
-   "len": 17,
-   "views": 85,
-   "src": "fb_reels_total_plays",
-   "text": "Luke 9:62 (KJV) On today's episode of Walking with Jesus: Fr",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":8507093},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-11T23:03:42+00",
    "sched": null
   }
  ]
