@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/3 7:50 AM",
+ "updated": "Thu 12/3 1:31 PM",
  "updated_date": "2026-12-03",
  "platforms": [
   {
@@ -686,7 +686,7 @@
     },
     {
      "d": "2026-11-28",
-     "v": 318,
+     "v": 319,
      "e": 1
     },
     {
@@ -838,7 +838,7 @@
     },
     {
      "d": "2026-11-26",
-     "v": 4925,
+     "v": 4926,
      "e": 85
     }
    ],
@@ -1497,9 +1497,9 @@
   "YouTube split since 2026-09-15: shorts 18365 + long-form 290 of 18660 total views; 119 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 287; saved with numbers: 315",
-  "Facebook posts, last 21 days: 40 reels, 0 other videos, 0 over 90s; views known for 40 of 40, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 619 posts; YouTube per-video: 192 videos, titles from Data API for 192, public-title/first-view lookups 0; Facebook per-post: 40 saved"
+  "Buffer posts read: 289; saved with numbers: 316",
+  "Facebook posts, last 21 days: 39 reels, 0 other videos, 0 over 90s; views known for 39 of 39, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 620 posts; YouTube per-video: 192 videos, titles from Data API for 192, public-title/first-view lookups 0; Facebook per-post: 39 saved"
  ],
  "fb_posts": {
   "long_over": 90,
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-12-02T19:01",
     "len": 15,
-    "v": 326,
+    "v": 674,
     "k": "reel",
     "x": "Luke 19:10 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1526,7 +1526,7 @@
    {
     "t": "2026-12-02T14:01",
     "len": 12,
-    "v": 214,
+    "v": 216,
     "k": "reel",
     "x": "Luke 18:42 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1535,7 +1535,7 @@
    {
     "t": "2026-12-01T14:03",
     "len": 22,
-    "v": 271,
+    "v": 272,
     "k": "reel",
     "x": "Jesus asked one question that still matters: \"Bu",
     "ty": "promo",
@@ -1625,7 +1625,7 @@
    {
     "t": "2026-11-26T09:07",
     "len": 14,
-    "v": 2292,
+    "v": 2293,
     "k": "reel",
     "x": "Luke 14:11 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1853,15 +1853,6 @@
     "v": 356,
     "k": "reel",
     "x": "John 6:35 (KJV) On today's episode of Walking wi",
-    "ty": "nature",
-    "up": false
-   },
-   {
-    "t": "2026-11-12T09:06",
-    "len": 17,
-    "v": 46,
-    "k": "reel",
-    "x": "Matthew 14:31 (KJV) On today's episode of Walkin",
     "ty": "nature",
     "up": false
    }
@@ -2395,7 +2386,7 @@
      "types": {
       "nature": {
        "n": 23,
-       "tot": 5171,
+       "tot": 5172,
        "med": 99
       },
       "hear": {

@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/3 7:50 AM",
+ "updated": "Thu 12/3 1:31 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-02",
    "short": 3,
    "long": 0,
-   "short_views": 695,
+   "short_views": 1045,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-01",
    "short": 1,
    "long": 0,
-   "short_views": 271,
+   "short_views": 272,
    "long_views": 0,
    "unknown": 0
   },
@@ -59,7 +59,7 @@
    "d": "2026-11-26",
    "short": 4,
    "long": 0,
-   "short_views": 2920,
+   "short_views": 2921,
    "long_views": 0,
    "unknown": 0
   },
@@ -161,9 +161,9 @@
   },
   {
    "d": "2026-11-12",
-   "short": 2,
+   "short": 1,
    "long": 0,
-   "short_views": 402,
+   "short_views": 356,
    "long_views": 0,
    "unknown": 0
   }
@@ -175,7 +175,7 @@
    "at": "2026-12-02 19:01",
    "live": "2026-12-02 19:01",
    "len": 15,
-   "views": 326,
+   "views": 674,
    "src": "fb_reels_total_plays",
    "text": "Luke 19:10 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -201,7 +201,7 @@
    "at": "2026-12-02 14:01",
    "live": "2026-12-02 14:01",
    "len": 12,
-   "views": 214,
+   "views": 216,
    "src": "fb_reels_total_plays",
    "text": "Luke 18:42 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -214,7 +214,7 @@
    "at": "2026-12-01 14:03",
    "live": "2026-12-01 14:03",
    "len": 22,
-   "views": 271,
+   "views": 272,
    "src": "fb_reels_total_plays",
    "text": "Jesus asked one question that still matters: \"But whom say y",
    "pub": true,
@@ -344,7 +344,7 @@
    "at": "2026-11-26 09:07",
    "live": "2026-11-26 09:07",
    "len": 14,
-   "views": 2292,
+   "views": 2293,
    "src": "fb_reels_total_plays",
    "text": "Luke 14:11 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -674,19 +674,6 @@
    "text": "John 6:35 (KJV) On today's episode of Walking with Jesus: It",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":9248277},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-12T23:02:47+00",
-   "sched": null
-  },
-  {
-   "id": "1193350653061240",
-   "type": "reel",
-   "at": "2026-11-12 09:06",
-   "live": "2026-11-12 09:06",
-   "len": 17,
-   "views": 46,
-   "src": "fb_reels_total_plays",
-   "text": "Matthew 14:31 (KJV) On today's episode of Walking with Jesus",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":3054751},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-12T15:06:06+00",
    "sched": null
   }
  ]
