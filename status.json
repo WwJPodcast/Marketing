@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-03T13:30:01-06:00",
- "updated_label": "Thu 12/3 1:30 PM",
- "window_start": "2026-12-03",
+ "updated": "2026-12-04T02:52:01-06:00",
+ "updated_label": "Fri 12/4 2:52 AM",
+ "window_start": "2026-12-04",
  "window_days": 21,
  "goal_days": 14,
  "types": [
@@ -11,10 +11,10 @@
    "rate": "5/wk",
    "per_week": 5,
    "builds": "Mon night",
-   "reported": "12/3",
+   "reported": "12/4",
    "queued": {
     "through": "2026-12-04",
-    "count": 2
+    "count": 1
    },
    "ready": {
     "through": "2026-12-04",
@@ -37,10 +37,10 @@
    "rate": "5–9/wk",
    "per_week": 7,
    "builds": "Mon night",
-   "reported": "12/3",
+   "reported": "12/4",
    "queued": {
     "through": "2026-12-04",
-    "count": 4
+    "count": 2
    },
    "ready": {
     "through": "2026-12-04",
@@ -63,7 +63,7 @@
    "rate": "4/wk",
    "per_week": 4,
    "builds": "Thu night",
-   "reported": "12/3",
+   "reported": "12/4",
    "queued": {
     "count": 0
    },
@@ -85,36 +85,36 @@
   }
  ],
  "buffer": {
-  "youtube": 5,
-  "instagram": 5,
-  "facebook": 6,
-  "tiktok": 5,
+  "youtube": 3,
+  "instagram": 3,
+  "facebook": 3,
+  "tiktok": 3,
   "through_label": "Fri 12/4 5 PM",
-  "posted_7d": 13
+  "posted_7d": 14
  },
  "needs_you": [
   {
-   "what": "Pick Nature-Hear verses 12/7–24",
+   "what": "Review 9 nature cards 12/7–11",
    "due": "now",
    "urgent": true
   },
   {
-   "what": "Review 9 nature cards 12/7–11",
-   "due": "by Fri",
+   "what": "Review 8 Nature-Hear posts 12/8–11",
+   "due": "now",
    "urgent": true
   },
   {
-   "what": "Review 8 Nature-Hear posts 12/8–11",
-   "due": "by Fri",
+   "what": "Pick Nature-Hear verses 12/7–25",
+   "due": "now",
    "urgent": true
   },
   {
    "what": "Approve 4 more promos for 12/5–8",
-   "due": "by Fri",
+   "due": "now",
    "urgent": true
   },
   {
-   "what": "Pick nature verses 12/14–24 (S4E41–S4E47)",
+   "what": "Pick nature verses 12/14–25 (S4E41–S4E47)",
    "due": "by Mon",
    "urgent": true
   }
