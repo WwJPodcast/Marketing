@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T10:37:35-06:00",
- "updated_label": "Fri 12/4 10:37 AM",
+ "updated": "2026-12-04T13:30:02-06:00",
+ "updated_label": "Fri 12/4 1:30 PM",
  "window_start": "2026-12-04",
  "window_days": 21,
  "goal_days": 14,
@@ -39,12 +39,12 @@
    "builds": "Mon night",
    "reported": "12/4",
    "queued": {
-    "through": "2026-12-04",
-    "count": 2
+    "through": "2026-12-08",
+    "count": 5
    },
    "ready": {
     "through": "2026-12-11",
-    "count": 9
+    "count": 6
    },
    "review": {
     "through": "2026-12-11",
@@ -65,10 +65,10 @@
    "builds": "Thu night",
    "reported": "12/4",
    "queued": {
-    "count": 0
+    "count": 2
    },
    "ready": {
-    "count": 2
+    "count": 0
    },
    "review": {
     "count": 0,
@@ -78,17 +78,17 @@
     "count": 0
    },
    "holes": [
-    "2026-12-06",
+    "2026-12-05",
     "2026-12-08"
    ]
   }
  ],
  "buffer": {
-  "youtube": 5,
-  "instagram": 5,
-  "facebook": 6,
-  "tiktok": 5,
-  "through_label": "Sun 12/6 12 PM",
+  "youtube": 8,
+  "instagram": 10,
+  "facebook": 10,
+  "tiktok": 10,
+  "through_label": "Mon 12/7 7 PM",
   "posted_7d": 14
  },
  "needs_you": [
@@ -98,7 +98,7 @@
    "urgent": true
   },
   {
-   "what": "Approve 2 more promos for 12/6–8",
+   "what": "Approve 2 more promos for 12/5–8",
    "due": "now",
    "urgent": true
   },
@@ -123,5 +123,5 @@
   "held": 0,
   "note": "Fri noon"
  },
- "next_run": "Fri 11:52 AM"
+ "next_run": "Sun 11:52 AM"
 }
