@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T02:52:01-06:00",
- "updated_label": "Fri 12/4 2:52 AM",
+ "updated": "2026-12-04T10:37:35-06:00",
+ "updated_label": "Fri 12/4 10:37 AM",
  "window_start": "2026-12-04",
  "window_days": 21,
  "goal_days": 14,
@@ -21,13 +21,13 @@
     "count": 0
    },
    "review": {
-    "through": "2026-12-11",
-    "count": 8,
-    "fix": 8
+    "through": "2026-12-04",
+    "count": 12,
+    "fix": 0
    },
    "picked": {
-    "through": "2026-12-11",
-    "count": 0
+    "through": "2026-12-18",
+    "count": 8
    },
    "holes": []
   },
@@ -43,12 +43,12 @@
     "count": 2
    },
    "ready": {
-    "through": "2026-12-04",
-    "count": 0
+    "through": "2026-12-11",
+    "count": 9
    },
    "review": {
     "through": "2026-12-11",
-    "count": 9,
+    "count": 0,
     "fix": 0
    },
    "picked": {
@@ -68,7 +68,7 @@
     "count": 0
    },
    "ready": {
-    "count": 0
+    "count": 2
    },
    "review": {
     "count": 0,
@@ -78,38 +78,27 @@
     "count": 0
    },
    "holes": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-08"
    ]
   }
  ],
  "buffer": {
-  "youtube": 3,
-  "instagram": 3,
-  "facebook": 3,
-  "tiktok": 3,
-  "through_label": "Fri 12/4 5 PM",
+  "youtube": 5,
+  "instagram": 5,
+  "facebook": 6,
+  "tiktok": 5,
+  "through_label": "Sun 12/6 12 PM",
   "posted_7d": 14
  },
  "needs_you": [
   {
-   "what": "Review 9 nature cards 12/7–11",
+   "what": "Review 12 Nature-Hear posts 12/11–18",
    "due": "now",
    "urgent": true
   },
   {
-   "what": "Review 8 Nature-Hear posts 12/8–11",
-   "due": "now",
-   "urgent": true
-  },
-  {
-   "what": "Pick Nature-Hear verses 12/7–25",
-   "due": "now",
-   "urgent": true
-  },
-  {
-   "what": "Approve 4 more promos for 12/5–8",
+   "what": "Approve 2 more promos for 12/6–8",
    "due": "now",
    "urgent": true
   },
@@ -117,11 +106,16 @@
    "what": "Pick nature verses 12/14–25 (S4E41–S4E47)",
    "due": "by Mon",
    "urgent": true
+  },
+  {
+   "what": "Pick Nature-Hear verses 12/21–25",
+   "due": "by Mon 12/14",
+   "urgent": false
   }
  ],
  "waiting_on_builders": {
-  "build": 0,
-  "fix": 8
+  "build": 8,
+  "fix": 0
  },
  "last_run": {
   "ok": true,
