@@ -1,5 +1,5 @@
 {
- "updated": "Fri 12/4 2:52 AM",
+ "updated": "Fri 12/4 9:55 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-03",
    "short": 3,
    "long": 0,
-   "short_views": 514,
+   "short_views": 533,
    "long_views": 0,
    "unknown": 0
   },
@@ -175,7 +175,7 @@
    "at": "2026-12-03 19:02",
    "live": "2026-12-03 19:02",
    "len": 14,
-   "views": 152,
+   "views": 171,
    "src": "fb_reels_total_plays",
    "text": "Matthew 21:22 (KJV) On today's episode of Walking with Jesus",
    "pub": true,

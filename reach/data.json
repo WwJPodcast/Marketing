@@ -1,5 +1,5 @@
 {
- "updated": "Fri 12/4 2:52 AM",
+ "updated": "Fri 12/4 9:55 AM",
  "updated_date": "2026-12-04",
  "platforms": [
   {
@@ -1497,9 +1497,9 @@
   "YouTube split since 2026-09-15: shorts 18420 + long-form 307 of 18731 total views; 121 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 293; saved with numbers: 321",
+  "Buffer posts read: 295; saved with numbers: 322",
   "Facebook posts, last 21 days: 41 reels, 0 other videos, 0 over 90s; views known for 41 of 41, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 631 posts; YouTube per-video: 195 videos, titles from Data API for 195, public-title/first-view lookups 0; Facebook per-post: 41 saved"
+  "posts.json: 632 posts; YouTube per-video: 195 videos, titles from Data API for 195, public-title/first-view lookups 0; Facebook per-post: 41 saved"
  ],
  "fb_posts": {
   "long_over": 90,
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-12-03T19:02",
     "len": 14,
-    "v": 152,
+    "v": 171,
     "k": "reel",
     "x": "Matthew 21:22 (KJV) On today's episode of Walkin",
     "ty": "nature",
