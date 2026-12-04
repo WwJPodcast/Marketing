@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/3 1:31 PM",
+ "updated": "Fri 12/4 2:52 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -8,10 +8,18 @@
  "errors": [],
  "days": [
   {
+   "d": "2026-12-03",
+   "short": 3,
+   "long": 0,
+   "short_views": 514,
+   "long_views": 0,
+   "unknown": 0
+  },
+  {
    "d": "2026-12-02",
    "short": 3,
    "long": 0,
-   "short_views": 1045,
+   "short_views": 1154,
    "long_views": 0,
    "unknown": 0
   },
@@ -59,7 +67,7 @@
    "d": "2026-11-26",
    "short": 4,
    "long": 0,
-   "short_views": 2921,
+   "short_views": 2922,
    "long_views": 0,
    "unknown": 0
   },
@@ -158,24 +166,55 @@
    "short_views": 419,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-11-12",
-   "short": 1,
-   "long": 0,
-   "short_views": 356,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "1655049949652972",
+   "type": "reel",
+   "at": "2026-12-03 19:02",
+   "live": "2026-12-03 19:02",
+   "len": 14,
+   "views": 152,
+   "src": "fb_reels_total_plays",
+   "text": "Matthew 21:22 (KJV) On today's episode of Walking with Jesus",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6019509},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-04T01:02:07+00",
+   "sched": null
+  },
+  {
+   "id": "1708712657465769",
+   "type": "reel",
+   "at": "2026-12-03 17:03",
+   "live": "2026-12-03 17:03",
+   "len": 16,
+   "views": 218,
+   "src": "fb_reels_total_plays",
+   "text": "Luke 14:35 (KJV) Hear Jesus here. Make hearing Jesus a daily",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":19093976},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-03T23:03:29+0",
+   "sched": null
+  },
+  {
+   "id": "1177187544963302",
+   "type": "reel",
+   "at": "2026-12-03 14:02",
+   "live": "2026-12-03 14:02",
+   "len": 12,
+   "views": 144,
+   "src": "fb_reels_total_plays",
+   "text": "Mark 11:22 (KJV) On today's episode of Walking with Jesus: H",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5919431},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-03T20:02:43+00",
+   "sched": null
+  },
   {
    "id": "1145627295127954",
    "type": "reel",
    "at": "2026-12-02 19:01",
    "live": "2026-12-02 19:01",
    "len": 15,
-   "views": 674,
+   "views": 781,
    "src": "fb_reels_total_plays",
    "text": "Luke 19:10 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -188,7 +227,7 @@
    "at": "2026-12-02 17:03",
    "live": "2026-12-02 17:03",
    "len": 17,
-   "views": 155,
+   "views": 157,
    "src": "fb_reels_total_plays",
    "text": "Luke 8:18 (KJV) Hear Jesus here. Make hearing Jesus a daily ",
    "pub": true,
@@ -344,7 +383,7 @@
    "at": "2026-11-26 09:07",
    "live": "2026-11-26 09:07",
    "len": 14,
-   "views": 2293,
+   "views": 2294,
    "src": "fb_reels_total_plays",
    "text": "Luke 14:11 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -661,19 +700,6 @@
    "text": "That study plan isn't gone. It's just not the first step any",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":887994},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-14T15:03:09+000",
-   "sched": null
-  },
-  {
-   "id": "2414460052716768",
-   "type": "reel",
-   "at": "2026-11-12 17:02",
-   "live": "2026-11-12 17:02",
-   "len": 18,
-   "views": 356,
-   "src": "fb_reels_total_plays",
-   "text": "John 6:35 (KJV) On today's episode of Walking with Jesus: It",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":9248277},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-12T23:02:47+00",
    "sched": null
   }
  ]
