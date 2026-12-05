@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 08:54",
+ "updated": "2026-12-05 10:21",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -18,9 +18,33 @@
  },
  "notes": [
   "YouTube per-video: 199 videos, titles from Data API for 199, public-title/first-view lookups 0",
-  "Facebook per-post: 44 saved"
+  "Facebook per-post: 43 saved"
  ],
  "posts": [
+  {
+   "p": "tt",
+   "id": "6b12fe459220c29b36e64c82",
+   "t": "2026-12-05T09:03",
+   "type": "promo",
+   "tag_by": "caption",
+   "opening": null,
+   "len": 23,
+   "x": "Which voice do you need today? Matthew, the eyewitness. Mark",
+   "url": "https://tiktok.com/@walking.with.jesu838/video/7715835404380835086",
+   "age": 0,
+   "v": 0,
+   "e": 0,
+   "v1": null,
+   "v7": null,
+   "e7": null,
+   "watch": 0,
+   "watch_pct": null,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": null,
+   "reach": 0
+  },
   {
    "p": "fb",
    "id": "1863395248308781",
@@ -470,7 +494,7 @@
    "x": "Luke 19:10 (KJV) On today's episode of Walking with Jesus: T",
    "url": "/reel/1145627295127954/",
    "age": 3,
-   "v": 784,
+   "v": 785,
    "e": 19,
    "v1": 781,
    "v7": null,
@@ -3353,7 +3377,7 @@
    "x": "Matthew 13:9 (KJV) Hear Jesus here. Make hearing Jesus a dai",
    "url": "/reel/2350157172489886/",
    "age": 17,
-   "v": 4187,
+   "v": 4188,
    "e": 83,
    "v1": 4163,
    "v7": 4184,
@@ -15613,7 +15637,7 @@
    {
     "key": "fb/hear",
     "posts": 12,
-    "views": 6584,
+    "views": 6585,
     "engaged": 103,
     "eng_rate_pct": 1.56,
     "median_views": 225.5,
@@ -15625,7 +15649,7 @@
    {
     "key": "fb/nature",
     "posts": 54,
-    "views": 15390,
+    "views": 15391,
     "engaged": 165,
     "eng_rate_pct": 1.07,
     "median_views": 46.0,
@@ -15780,15 +15804,15 @@
    },
    {
     "key": "tt/promo",
-    "posts": 20,
+    "posts": 21,
     "views": 682,
     "engaged": 37,
     "eng_rate_pct": 5.43,
-    "median_views": 19.0,
+    "median_views": 18,
     "median_views_day1": 18.0,
     "median_views_day7": 20.5,
     "with_day7": 16,
-    "median_watch_s": 2.5
+    "median_watch_s": 1.8
    },
    {
     "key": "tt/tomorrow",
@@ -15953,7 +15977,7 @@
    {
     "key": "fb/2026-11-16",
     "posts": 13,
-    "views": 6054,
+    "views": 6055,
     "engaged": 99,
     "eng_rate_pct": 1.64,
     "median_views": 204,
@@ -15977,7 +16001,7 @@
    {
     "key": "fb/2026-11-30",
     "posts": 11,
-    "views": 2867,
+    "views": 2868,
     "engaged": 44,
     "eng_rate_pct": 1.53,
     "median_views": 216,
@@ -16312,11 +16336,11 @@
    },
    {
     "key": "tt/2026-11-30",
-    "posts": 12,
+    "posts": 13,
     "views": 242,
     "engaged": 10,
     "eng_rate_pct": 4.13,
-    "median_views": 17.0,
+    "median_views": 16,
     "median_views_day1": 19,
     "median_views_day7": null,
     "with_day7": 0,
@@ -16543,7 +16567,7 @@
    {
     "key": "fb/14",
     "posts": 30,
-    "views": 14961,
+    "views": 14962,
     "engaged": 148,
     "eng_rate_pct": 0.99,
     "median_views": 168.0,
@@ -16603,7 +16627,7 @@
    {
     "key": "fb/19",
     "posts": 3,
-    "views": 1200,
+    "views": 1201,
     "engaged": 30,
     "eng_rate_pct": 2.5,
     "median_views": 244,
@@ -16818,15 +16842,15 @@
    },
    {
     "key": "tt/09",
-    "posts": 35,
+    "posts": 36,
     "views": 815,
     "engaged": 68,
     "eng_rate_pct": 8.34,
-    "median_views": 11,
+    "median_views": 11.0,
     "median_views_day1": 11.5,
     "median_views_day7": 12.5,
     "with_day7": 30,
-    "median_watch_s": 2.1
+    "median_watch_s": 2.0
    },
    {
     "key": "tt/11",

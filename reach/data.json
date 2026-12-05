@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/5 8:54 AM",
+ "updated": "Sat 12/5 10:21 AM",
  "updated_date": "2026-12-05",
  "platforms": [
   {
@@ -1497,14 +1497,23 @@
   "YouTube split since 2026-09-15: shorts 18525 + long-form 316 of 18845 total views; 123 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 299; saved with numbers: 327",
+  "Buffer posts read: 301; saved with numbers: 328",
   "Facebook posts, last 21 days: 44 reels, 0 other videos, 0 over 90s; views known for 44 of 44, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 644 posts; YouTube per-video: 199 videos, titles from Data API for 199, public-title/first-view lookups 0; Facebook per-post: 44 saved"
+  "posts.json: 645 posts; YouTube per-video: 199 videos, titles from Data API for 199, public-title/first-view lookups 0; Facebook per-post: 43 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
+   {
+    "t": "2026-12-05T09:01",
+    "len": 23,
+    "v": 4,
+    "k": "reel",
+    "x": "Which voice do you need today? Matthew, the eyew",
+    "ty": "promo",
+    "up": false
+   },
    {
     "t": "2026-12-04T19:02",
     "len": 14,
@@ -1562,7 +1571,7 @@
    {
     "t": "2026-12-02T19:01",
     "len": 15,
-    "v": 784,
+    "v": 785,
     "k": "reel",
     "x": "Luke 19:10 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1805,7 +1814,7 @@
    {
     "t": "2026-11-18T14:03",
     "len": 12,
-    "v": 4187,
+    "v": 4188,
     "k": "reel",
     "x": "Matthew 13:9 (KJV) Hear Jesus here. Make hearing",
     "ty": "hear",
@@ -1889,15 +1898,6 @@
     "v": 256,
     "k": "reel",
     "x": "The entire life of Jesus can be heard in about t",
-    "ty": "promo",
-    "up": false
-   },
-   {
-    "t": "2026-11-14T09:03",
-    "len": 16,
-    "v": 163,
-    "k": "reel",
-    "x": "That study plan isn't gone. It's just not the fi",
     "ty": "promo",
     "up": false
    }
@@ -2451,12 +2451,12 @@
      "types": {
       "nature": {
        "n": 25,
-       "tot": 6173,
+       "tot": 6174,
        "med": 100
       },
       "hear": {
        "n": 10,
-       "tot": 6171,
+       "tot": 6172,
        "med": 234
       },
       "tomorrow": {

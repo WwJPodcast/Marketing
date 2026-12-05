@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/5 8:54 AM",
+ "updated": "Sat 12/5 10:21 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -7,6 +7,14 @@
  },
  "errors": [],
  "days": [
+  {
+   "d": "2026-12-05",
+   "short": 1,
+   "long": 0,
+   "short_views": 4,
+   "long_views": 0,
+   "unknown": 0
+  },
   {
    "d": "2026-12-04",
    "short": 3,
@@ -27,7 +35,7 @@
    "d": "2026-12-02",
    "short": 3,
    "long": 0,
-   "short_views": 1157,
+   "short_views": 1158,
    "long_views": 0,
    "unknown": 0
   },
@@ -139,7 +147,7 @@
    "d": "2026-11-18",
    "short": 2,
    "long": 0,
-   "short_views": 4227,
+   "short_views": 4228,
    "long_views": 0,
    "unknown": 0
   },
@@ -169,14 +177,27 @@
   },
   {
    "d": "2026-11-14",
-   "short": 2,
+   "short": 1,
    "long": 0,
-   "short_views": 419,
+   "short_views": 256,
    "long_views": 0,
    "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "1514081933433155",
+   "type": "reel",
+   "at": "2026-12-05 09:01",
+   "live": "2026-12-05 09:01",
+   "len": 23,
+   "views": 4,
+   "src": "fb_reels_total_plays",
+   "text": "Which voice do you need today? Matthew, the eyewitness. Mark",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":1073135},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-05T15:01:54+00",
+   "sched": null
+  },
   {
    "id": "1863395248308781",
    "type": "reel",
@@ -261,7 +282,7 @@
    "at": "2026-12-02 19:01",
    "live": "2026-12-02 19:01",
    "len": 15,
-   "views": 784,
+   "views": 785,
    "src": "fb_reels_total_plays",
    "text": "Luke 19:10 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -612,7 +633,7 @@
    "at": "2026-11-18 14:03",
    "live": "2026-11-18 14:03",
    "len": 12,
-   "views": 4187,
+   "views": 4188,
    "src": "fb_reels_total_plays",
    "text": "Matthew 13:9 (KJV) Hear Jesus here. Make hearing Jesus a dai",
    "pub": true,
@@ -734,19 +755,6 @@
    "text": "The entire life of Jesus can be heard in about twelve and a ",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":850241},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-14T21:01:31+000",
-   "sched": null
-  },
-  {
-   "id": "1142852754886108",
-   "type": "reel",
-   "at": "2026-11-14 09:03",
-   "live": "2026-11-14 09:03",
-   "len": 16,
-   "views": 163,
-   "src": "fb_reels_total_plays",
-   "text": "That study plan isn't gone. It's just not the first step any",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":887994},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-14T15:03:09+000",
    "sched": null
   }
  ]
