@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/5 10:21 AM",
+ "updated": "Sat 12/5 1:29 PM",
  "updated_date": "2026-12-05",
  "platforms": [
   {
@@ -1497,18 +1497,27 @@
   "YouTube split since 2026-09-15: shorts 18525 + long-form 316 of 18845 total views; 123 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 301; saved with numbers: 328",
-  "Facebook posts, last 21 days: 44 reels, 0 other videos, 0 over 90s; views known for 44 of 44, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 645 posts; YouTube per-video: 199 videos, titles from Data API for 199, public-title/first-view lookups 0; Facebook per-post: 43 saved"
+  "Buffer posts read: 303; saved with numbers: 329",
+  "Facebook posts, last 21 days: 45 reels, 0 other videos, 0 over 90s; views known for 45 of 45, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 646 posts; YouTube per-video: 199 videos, titles from Data API for 199, public-title/first-view lookups 0; Facebook per-post: 43 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
    {
+    "t": "2026-12-05T12:02",
+    "len": 16,
+    "v": 8,
+    "k": "reel",
+    "x": "Matthew 19:26 (KJV) From this week's episodes of",
+    "ty": "nature",
+    "up": false
+   },
+   {
     "t": "2026-12-05T09:01",
     "len": 23,
-    "v": 4,
+    "v": 87,
     "k": "reel",
     "x": "Which voice do you need today? Matthew, the eyew",
     "ty": "promo",
@@ -1517,7 +1526,7 @@
    {
     "t": "2026-12-04T19:02",
     "len": 14,
-    "v": 244,
+    "v": 245,
     "k": "reel",
     "x": "Matthew 22:14 (KJV) On today's episode of Walkin",
     "ty": "nature",
@@ -1562,7 +1571,7 @@
    {
     "t": "2026-12-03T14:02",
     "len": 12,
-    "v": 147,
+    "v": 148,
     "k": "reel",
     "x": "Mark 11:22 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1625,7 +1634,7 @@
    {
     "t": "2026-11-28T15:01",
     "len": 19,
-    "v": 207,
+    "v": 208,
     "k": "reel",
     "x": "You wouldn't skip a day of eating. Why skip a da",
     "ty": "promo",
@@ -2466,7 +2475,7 @@
       },
       "promo": {
        "n": 14,
-       "tot": 2629,
+       "tot": 2630,
        "med": 206
       }
      }

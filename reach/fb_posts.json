@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/5 10:21 AM",
+ "updated": "Sat 12/5 1:29 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-05",
-   "short": 1,
+   "short": 2,
    "long": 0,
-   "short_views": 4,
+   "short_views": 95,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-04",
    "short": 3,
    "long": 0,
-   "short_views": 685,
+   "short_views": 686,
    "long_views": 0,
    "unknown": 0
   },
@@ -27,7 +27,7 @@
    "d": "2026-12-03",
    "short": 3,
    "long": 0,
-   "short_views": 537,
+   "short_views": 538,
    "long_views": 0,
    "unknown": 0
   },
@@ -67,7 +67,7 @@
    "d": "2026-11-28",
    "short": 2,
    "long": 0,
-   "short_views": 299,
+   "short_views": 300,
    "long_views": 0,
    "unknown": 0
   },
@@ -186,12 +186,25 @@
  ],
  "items": [
   {
+   "id": "1674279730896339",
+   "type": "reel",
+   "at": "2026-12-05 12:02",
+   "live": "2026-12-05 12:02",
+   "len": 16,
+   "views": 8,
+   "src": "fb_reels_total_plays",
+   "text": "Matthew 19:26 (KJV) From this week's episodes of Walking wit",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":7643304},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-05T18:02:46+00",
+   "sched": null
+  },
+  {
    "id": "1514081933433155",
    "type": "reel",
    "at": "2026-12-05 09:01",
    "live": "2026-12-05 09:01",
    "len": 23,
-   "views": 4,
+   "views": 87,
    "src": "fb_reels_total_plays",
    "text": "Which voice do you need today? Matthew, the eyewitness. Mark",
    "pub": true,
@@ -204,7 +217,7 @@
    "at": "2026-12-04 19:02",
    "live": "2026-12-04 19:02",
    "len": 14,
-   "views": 244,
+   "views": 245,
    "src": "fb_reels_total_plays",
    "text": "Matthew 22:14 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -269,7 +282,7 @@
    "at": "2026-12-03 14:02",
    "live": "2026-12-03 14:02",
    "len": 12,
-   "views": 147,
+   "views": 148,
    "src": "fb_reels_total_plays",
    "text": "Mark 11:22 (KJV) On today's episode of Walking with Jesus: H",
    "pub": true,
@@ -360,7 +373,7 @@
    "at": "2026-11-28 15:01",
    "live": "2026-11-28 15:01",
    "len": 19,
-   "views": 207,
+   "views": 208,
    "src": "fb_reels_total_plays",
    "text": "You wouldn't skip a day of eating. Why skip a day with Jesus",
    "pub": true,

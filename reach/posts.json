@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 10:21",
+ "updated": "2026-12-05 13:29",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -21,6 +21,30 @@
   "Facebook per-post: 43 saved"
  ],
  "posts": [
+  {
+   "p": "tt",
+   "id": "6b12cbf189e9db00188811ad",
+   "t": "2026-12-05T12:03",
+   "type": "nature",
+   "tag_by": "caption",
+   "opening": null,
+   "len": 16,
+   "x": "Matthew 19:26 (KJV) From this week's episodes of Walking wit",
+   "url": "https://tiktok.com/@walking.with.jesu838/video/7715881903223541006",
+   "age": 0,
+   "v": 0,
+   "e": 0,
+   "v1": null,
+   "v7": null,
+   "e7": null,
+   "watch": 0,
+   "watch_pct": null,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": null,
+   "reach": 0
+  },
   {
    "p": "tt",
    "id": "6b12fe459220c29b36e64c82",
@@ -56,7 +80,7 @@
    "x": "Matthew 22:14 (KJV) On today's episode of Walking with Jesus",
    "url": "/reel/1863395248308781/",
    "age": 1,
-   "v": 244,
+   "v": 245,
    "e": 6,
    "v1": null,
    "v7": null,
@@ -421,9 +445,9 @@
    "x": "Mark 11:22 (KJV) On today's episode of Walking with Jesus: H",
    "url": "/reel/1177187544963302/",
    "age": 2,
-   "v": 147,
+   "v": 148,
    "e": 3,
-   "v1": 147,
+   "v1": 148,
    "v7": null,
    "e7": null,
    "watch": null,
@@ -1268,7 +1292,7 @@
    "x": "You wouldn't skip a day of eating. Why skip a day with Jesus",
    "url": "/reel/2027669297911884/",
    "age": 7,
-   "v": 207,
+   "v": 208,
    "e": 1,
    "v1": 207,
    "v7": null,
@@ -15649,7 +15673,7 @@
    {
     "key": "fb/nature",
     "posts": 54,
-    "views": 15391,
+    "views": 15393,
     "engaged": 165,
     "eng_rate_pct": 1.07,
     "median_views": 46.0,
@@ -15661,7 +15685,7 @@
    {
     "key": "fb/promo",
     "posts": 26,
-    "views": 4002,
+    "views": 4003,
     "engaged": 21,
     "eng_rate_pct": 0.52,
     "median_views": 182.0,
@@ -15792,15 +15816,15 @@
    },
    {
     "key": "tt/nature",
-    "posts": 45,
+    "posts": 46,
     "views": 1034,
     "engaged": 71,
     "eng_rate_pct": 6.87,
-    "median_views": 17,
+    "median_views": 16.5,
     "median_views_day1": 17,
     "median_views_day7": 17,
     "with_day7": 39,
-    "median_watch_s": 2.1
+    "median_watch_s": 2.0
    },
    {
     "key": "tt/promo",
@@ -15989,7 +16013,7 @@
    {
     "key": "fb/2026-11-23",
     "posts": 16,
-    "views": 5408,
+    "views": 5409,
     "engaged": 83,
     "eng_rate_pct": 1.53,
     "median_views": 213.0,
@@ -16001,7 +16025,7 @@
    {
     "key": "fb/2026-11-30",
     "posts": 11,
-    "views": 2868,
+    "views": 2870,
     "engaged": 44,
     "eng_rate_pct": 1.53,
     "median_views": 216,
@@ -16336,15 +16360,15 @@
    },
    {
     "key": "tt/2026-11-30",
-    "posts": 13,
+    "posts": 14,
     "views": 242,
     "engaged": 10,
     "eng_rate_pct": 4.13,
-    "median_views": 16,
+    "median_views": 15.5,
     "median_views_day1": 19,
     "median_views_day7": null,
     "with_day7": 0,
-    "median_watch_s": 2.0
+    "median_watch_s": 1.9
    },
    {
     "key": "yt/2026-09-14",
@@ -16567,7 +16591,7 @@
    {
     "key": "fb/14",
     "posts": 30,
-    "views": 14962,
+    "views": 14963,
     "engaged": 148,
     "eng_rate_pct": 0.99,
     "median_views": 168.0,
@@ -16579,7 +16603,7 @@
    {
     "key": "fb/15",
     "posts": 6,
-    "views": 1432,
+    "views": 1433,
     "engaged": 7,
     "eng_rate_pct": 0.49,
     "median_views": 263.0,
@@ -16627,10 +16651,10 @@
    {
     "key": "fb/19",
     "posts": 3,
-    "views": 1201,
+    "views": 1202,
     "engaged": 30,
     "eng_rate_pct": 2.5,
-    "median_views": 244,
+    "median_views": 245,
     "median_views_day1": 476.5,
     "median_views_day7": null,
     "with_day7": 0,
@@ -16863,6 +16887,18 @@
     "median_views_day7": 101,
     "with_day7": 1,
     "median_watch_s": 1.3
+   },
+   {
+    "key": "tt/12",
+    "posts": 1,
+    "views": 0,
+    "engaged": 0,
+    "eng_rate_pct": null,
+    "median_views": 0,
+    "median_views_day1": null,
+    "median_views_day7": null,
+    "with_day7": 0,
+    "median_watch_s": 0
    },
    {
     "key": "tt/14",
