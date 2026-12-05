@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/5 6:52 AM",
+ "updated": "Sat 12/5 8:54 AM",
  "updated_date": "2026-12-05",
  "platforms": [
   {
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-12-04T19:02",
     "len": 14,
-    "v": 243,
+    "v": 244,
     "k": "reel",
     "x": "Matthew 22:14 (KJV) On today's episode of Walkin",
     "ty": "nature",
@@ -1517,7 +1517,7 @@
    {
     "t": "2026-12-04T17:02",
     "len": 22,
-    "v": 193,
+    "v": 195,
     "k": "reel",
     "x": "Matthew 13:16 (KJV) Hear Jesus here. Draw closer",
     "ty": "hear",
@@ -1526,7 +1526,7 @@
    {
     "t": "2026-12-04T14:02",
     "len": 14,
-    "v": 245,
+    "v": 246,
     "k": "reel",
     "x": "Mark 12:10 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1553,7 +1553,7 @@
    {
     "t": "2026-12-03T14:02",
     "len": 12,
-    "v": 146,
+    "v": 147,
     "k": "reel",
     "x": "Mark 11:22 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1562,7 +1562,7 @@
    {
     "t": "2026-12-02T19:01",
     "len": 15,
-    "v": 782,
+    "v": 784,
     "k": "reel",
     "x": "Luke 19:10 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -2451,7 +2451,7 @@
      "types": {
       "nature": {
        "n": 25,
-       "tot": 6171,
+       "tot": 6173,
        "med": 100
       },
       "hear": {
@@ -2615,30 +2615,26 @@
   "views": 1450000
  },
  "rss": {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-05",
   "downloads": {
-   "h24": 6,
-   "d7": 59,
-   "d30": 452,
-   "d30_change_pct": 95,
-   "all": 1165
+   "h24": 8,
+   "d7": 44,
+   "d30": 450,
+   "d30_change_pct": 94,
+   "all": 1183
   },
-  "ras_last3": 4,
+  "ras_last3": 2,
   "countries": [
    [
     "United States",
-    91.36
+    91.72
    ],
    [
     "Canada",
-    5.18
+    5.23
    ],
    [
     "Japan",
-    1.08
-   ],
-   [
-    "Serbia",
     0.65
    ],
    [
@@ -2646,20 +2642,24 @@
     0.65
    ],
    [
+    "Serbia",
+    0.65
+   ],
+   [
     "Other",
-    1.08
+    1.09
    ]
   ],
   "country_count": 9,
-  "city_count": 54,
+  "city_count": 53,
   "devices": [
    [
     "Mobile",
-    71.49
+    72.98
    ],
    [
     "Computer",
-    28.51
+    27.02
    ]
   ],
   "age": [
@@ -2673,7 +2673,7 @@
    ],
    [
     "31\u201390 days",
-    14
+    13
    ],
    [
     "90+ days",
@@ -2682,22 +2682,36 @@
   ],
   "top30": {
    "title": "Before Time Began",
-   "n": 83
+   "n": 84
   },
   "episodes": [
+   {
+    "code": "S04 - E35",
+    "title": "The Stone Which the Builders Rejected",
+    "date": "2026-12-04",
+    "dur": "15:52",
+    "n": 3
+   },
+   {
+    "code": "S04 - E34",
+    "title": "Hosanna to the Son of David",
+    "date": "2026-12-03",
+    "dur": "13:57",
+    "n": 4
+   },
    {
     "code": "S04 - E33",
     "title": "This Day Is Salvation Come to This House",
     "date": "2026-12-02",
     "dur": "12:53",
-    "n": 3
+    "n": 4
    },
    {
     "code": "S04 - E32",
     "title": "Lazarus, Come Forth",
     "date": "2026-12-01",
     "dur": "11:42",
-    "n": 6
+    "n": 7
    },
    {
     "code": "S04 - E31",
@@ -2746,7 +2760,7 @@
     "title": "Neither Do I Condemn Thee",
     "date": "2026-11-20",
     "dur": "12:29",
-    "n": 12
+    "n": 14
    },
    {
     "code": "S04 - E24",
@@ -2767,27 +2781,13 @@
     "title": "Thou Art the Christ",
     "date": "2026-11-17",
     "dur": "12:56",
-    "n": 10
+    "n": 12
    },
    {
     "code": "S04 - E21",
     "title": "Even the Dogs Eat of the Crumbs",
     "date": "2026-11-16",
     "dur": "12:25",
-    "n": 9
-   },
-   {
-    "code": "S04 - E20",
-    "title": "I Am the Bread of Life",
-    "date": "2026-11-13",
-    "dur": "15:34",
-    "n": 9
-   },
-   {
-    "code": "S04 - E19",
-    "title": "It Is I; Be Not Afraid",
-    "date": "2026-11-12",
-    "dur": "13:14",
     "n": 9
    }
   ],
@@ -2804,6 +2804,12 @@
     "d7": 59,
     "d30": 452,
     "h24": 6
+   },
+   "2026-12-05": {
+    "all": 1183,
+    "d7": 44,
+    "d30": 450,
+    "h24": 8
    }
   },
   "daily": [
@@ -2970,12 +2976,24 @@
    [
     "2026-12-01",
     6
+   ],
+   [
+    "2026-12-02",
+    4
+   ],
+   [
+    "2026-12-03",
+    9
+   ],
+   [
+    "2026-12-04",
+    5
    ]
   ],
   "top_posts": [
    {
     "title": "Before Time Began",
-    "n": 83,
+    "n": 84,
     "date": null,
     "posts": []
    }
