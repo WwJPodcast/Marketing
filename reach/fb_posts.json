@@ -1,5 +1,5 @@
 {
- "updated": "Fri 12/4 1:53 PM",
+ "updated": "Sat 12/5 6:52 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -8,10 +8,18 @@
  "errors": [],
  "days": [
   {
+   "d": "2026-12-04",
+   "short": 3,
+   "long": 0,
+   "short_views": 681,
+   "long_views": 0,
+   "unknown": 0
+  },
+  {
    "d": "2026-12-03",
    "short": 3,
    "long": 0,
-   "short_views": 533,
+   "short_views": 536,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +27,7 @@
    "d": "2026-12-02",
    "short": 3,
    "long": 0,
-   "short_views": 1154,
+   "short_views": 1155,
    "long_views": 0,
    "unknown": 0
   },
@@ -131,7 +139,7 @@
    "d": "2026-11-18",
    "short": 2,
    "long": 0,
-   "short_views": 4226,
+   "short_views": 4227,
    "long_views": 0,
    "unknown": 0
   },
@@ -139,7 +147,7 @@
    "d": "2026-11-17",
    "short": 3,
    "long": 0,
-   "short_views": 451,
+   "short_views": 452,
    "long_views": 0,
    "unknown": 0
   },
@@ -170,12 +178,51 @@
  ],
  "items": [
   {
+   "id": "1863395248308781",
+   "type": "reel",
+   "at": "2026-12-04 19:02",
+   "live": "2026-12-04 19:02",
+   "len": 14,
+   "views": 243,
+   "src": "fb_reels_total_plays",
+   "text": "Matthew 22:14 (KJV) On today's episode of Walking with Jesus",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5999924},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-05T01:02:17+00",
+   "sched": null
+  },
+  {
+   "id": "2239412570788603",
+   "type": "reel",
+   "at": "2026-12-04 17:02",
+   "live": "2026-12-04 17:02",
+   "len": 22,
+   "views": 193,
+   "src": "fb_reels_total_plays",
+   "text": "Matthew 13:16 (KJV) Hear Jesus here. Draw closer to Him, and",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":15186150},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-04T23:02:34+0",
+   "sched": null
+  },
+  {
+   "id": "1787948228927533",
+   "type": "reel",
+   "at": "2026-12-04 14:02",
+   "live": "2026-12-04 14:02",
+   "len": 14,
+   "views": 245,
+   "src": "fb_reels_total_plays",
+   "text": "Mark 12:10 (KJV) On today's episode of Walking with Jesus: T",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":14891112},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-04T20:02:57+0",
+   "sched": null
+  },
+  {
    "id": "1655049949652972",
    "type": "reel",
    "at": "2026-12-03 19:02",
    "live": "2026-12-03 19:02",
    "len": 14,
-   "views": 171,
+   "views": 172,
    "src": "fb_reels_total_plays",
    "text": "Matthew 21:22 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -201,7 +248,7 @@
    "at": "2026-12-03 14:02",
    "live": "2026-12-03 14:02",
    "len": 12,
-   "views": 144,
+   "views": 146,
    "src": "fb_reels_total_plays",
    "text": "Mark 11:22 (KJV) On today's episode of Walking with Jesus: H",
    "pub": true,
@@ -214,7 +261,7 @@
    "at": "2026-12-02 19:01",
    "live": "2026-12-02 19:01",
    "len": 15,
-   "views": 781,
+   "views": 782,
    "src": "fb_reels_total_plays",
    "text": "Luke 19:10 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -565,7 +612,7 @@
    "at": "2026-11-18 14:03",
    "live": "2026-11-18 14:03",
    "len": 12,
-   "views": 4186,
+   "views": 4187,
    "src": "fb_reels_total_plays",
    "text": "Matthew 13:9 (KJV) Hear Jesus here. Make hearing Jesus a dai",
    "pub": true,
@@ -591,7 +638,7 @@
    "at": "2026-11-17 17:02",
    "live": "2026-11-17 17:02",
    "len": 12,
-   "views": 232,
+   "views": 233,
    "src": "fb_reels_total_plays",
    "text": "Matthew 11:15 (KJV) Hear Jesus here. Make hearing Jesus a da",
    "pub": true,
