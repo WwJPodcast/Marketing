@@ -1,28 +1,24 @@
 {
- "as_of": "2026-12-02",
+ "as_of": "2026-12-05",
  "downloads": {
-  "h24": 6,
-  "d7": 59,
-  "d30": 452,
-  "d30_change_pct": 95,
-  "all": 1165
+  "h24": 8,
+  "d7": 44,
+  "d30": 450,
+  "d30_change_pct": 94,
+  "all": 1183
  },
- "ras_last3": 4,
+ "ras_last3": 2,
  "countries": [
   [
    "United States",
-   91.36
+   91.72
   ],
   [
    "Canada",
-   5.18
+   5.23
   ],
   [
    "Japan",
-   1.08
-  ],
-  [
-   "Serbia",
    0.65
   ],
   [
@@ -30,20 +26,24 @@
    0.65
   ],
   [
+   "Serbia",
+   0.65
+  ],
+  [
    "Other",
-   1.08
+   1.09
   ]
  ],
  "country_count": 9,
- "city_count": 54,
+ "city_count": 53,
  "devices": [
   [
    "Mobile",
-   71.49
+   72.98
   ],
   [
    "Computer",
-   28.51
+   27.02
   ]
  ],
  "age": [
@@ -57,7 +57,7 @@
   ],
   [
    "31\u201390 days",
-   14
+   13
   ],
   [
    "90+ days",
@@ -66,22 +66,36 @@
  ],
  "top30": {
   "title": "Before Time Began",
-  "n": 83
+  "n": 84
  },
  "episodes": [
+  {
+   "code": "S04 - E35",
+   "title": "The Stone Which the Builders Rejected",
+   "date": "2026-12-04",
+   "dur": "15:52",
+   "n": 3
+  },
+  {
+   "code": "S04 - E34",
+   "title": "Hosanna to the Son of David",
+   "date": "2026-12-03",
+   "dur": "13:57",
+   "n": 4
+  },
   {
    "code": "S04 - E33",
    "title": "This Day Is Salvation Come to This House",
    "date": "2026-12-02",
    "dur": "12:53",
-   "n": 3
+   "n": 4
   },
   {
    "code": "S04 - E32",
    "title": "Lazarus, Come Forth",
    "date": "2026-12-01",
    "dur": "11:42",
-   "n": 6
+   "n": 7
   },
   {
    "code": "S04 - E31",
@@ -130,7 +144,7 @@
    "title": "Neither Do I Condemn Thee",
    "date": "2026-11-20",
    "dur": "12:29",
-   "n": 12
+   "n": 14
   },
   {
    "code": "S04 - E24",
@@ -151,27 +165,13 @@
    "title": "Thou Art the Christ",
    "date": "2026-11-17",
    "dur": "12:56",
-   "n": 10
+   "n": 12
   },
   {
    "code": "S04 - E21",
    "title": "Even the Dogs Eat of the Crumbs",
    "date": "2026-11-16",
    "dur": "12:25",
-   "n": 9
-  },
-  {
-   "code": "S04 - E20",
-   "title": "I Am the Bread of Life",
-   "date": "2026-11-13",
-   "dur": "15:34",
-   "n": 9
-  },
-  {
-   "code": "S04 - E19",
-   "title": "It Is I; Be Not Afraid",
-   "date": "2026-11-12",
-   "dur": "13:14",
    "n": 9
   }
  ],
