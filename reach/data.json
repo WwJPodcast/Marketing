@@ -1,5 +1,5 @@
 {
- "updated": "Sun 12/6 2:53 AM",
+ "updated": "Sun 12/6 10:21 AM",
  "updated_date": "2026-12-06",
  "platforms": [
   {
@@ -921,7 +921,7 @@
     },
     {
      "d": "2026-12-05",
-     "v": 5,
+     "v": 9,
      "e": 0
     }
    ],
@@ -1053,7 +1053,7 @@
     },
     {
      "d": "2026-11-29",
-     "v": 49,
+     "v": 53,
      "e": 0
     }
    ],
@@ -1136,7 +1136,7 @@
     },
     {
      "d": "2026-12-05",
-     "v": 85,
+     "v": 145,
      "e": 0
     }
    ],
@@ -1268,7 +1268,7 @@
     },
     {
      "d": "2026-11-29",
-     "v": 355,
+     "v": 415,
      "e": 25
     }
    ],
@@ -1497,14 +1497,23 @@
   "YouTube split since 2026-09-15: shorts 18824 + long-form 325 of 19151 total views; 125 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 305; saved with numbers: 332",
+  "Buffer posts read: 307; saved with numbers: 334",
   "Facebook posts, last 21 days: 45 reels, 0 other videos, 0 over 90s; views known for 45 of 45, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 656 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 45 saved"
+  "posts.json: 658 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 44 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
+   {
+    "t": "2026-12-06T09:02",
+    "len": 18,
+    "v": 23,
+    "k": "reel",
+    "x": "Why are there four Gospels? Hear them as one. Ma",
+    "ty": "promo",
+    "up": false
+   },
    {
     "t": "2026-12-05T18:01",
     "len": 13,
@@ -1535,7 +1544,7 @@
    {
     "t": "2026-12-04T19:02",
     "len": 14,
-    "v": 247,
+    "v": 248,
     "k": "reel",
     "x": "Matthew 22:14 (KJV) On today's episode of Walkin",
     "ty": "nature",
@@ -1688,7 +1697,7 @@
    {
     "t": "2026-11-26T14:03",
     "len": 13,
-    "v": 216,
+    "v": 217,
     "k": "reel",
     "x": "Luke 14:27 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1898,15 +1907,6 @@
     "v": 210,
     "k": "reel",
     "x": "Hear Jesus here. Make hearing Jesus a daily prac",
-    "ty": "promo",
-    "up": false
-   },
-   {
-    "t": "2026-11-15T09:03",
-    "len": 23,
-    "v": 147,
-    "k": "reel",
-    "x": "You've quoted it. You've heard it preached. But ",
     "ty": "promo",
     "up": false
    }
@@ -2470,7 +2470,7 @@
      "types": {
       "nature": {
        "n": 27,
-       "tot": 6498,
+       "tot": 6499,
        "med": 134
       },
       "hear": {
@@ -2540,7 +2540,7 @@
      "types": {
       "nature": {
        "n": 26,
-       "tot": 154,
+       "tot": 155,
        "med": 2
       },
       "hear": {
@@ -2585,7 +2585,7 @@
      "types": {
       "nature": {
        "n": 25,
-       "tot": 554,
+       "tot": 555,
        "med": 11
       },
       "hear": {

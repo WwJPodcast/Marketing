@@ -1,5 +1,5 @@
 {
- "updated": "Sun 12/6 2:53 AM",
+ "updated": "Sun 12/6 10:21 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -7,6 +7,14 @@
  },
  "errors": [],
  "days": [
+  {
+   "d": "2026-12-06",
+   "short": 1,
+   "long": 0,
+   "short_views": 23,
+   "long_views": 0,
+   "unknown": 0
+  },
   {
    "d": "2026-12-05",
    "short": 3,
@@ -19,7 +27,7 @@
    "d": "2026-12-04",
    "short": 3,
    "long": 0,
-   "short_views": 688,
+   "short_views": 689,
    "long_views": 0,
    "unknown": 0
   },
@@ -83,7 +91,7 @@
    "d": "2026-11-26",
    "short": 4,
    "long": 0,
-   "short_views": 2922,
+   "short_views": 2923,
    "long_views": 0,
    "unknown": 0
   },
@@ -169,14 +177,27 @@
   },
   {
    "d": "2026-11-15",
-   "short": 2,
+   "short": 1,
    "long": 0,
-   "short_views": 357,
+   "short_views": 210,
    "long_views": 0,
    "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "1181663891171742",
+   "type": "reel",
+   "at": "2026-12-06 09:02",
+   "live": "2026-12-06 09:02",
+   "len": 18,
+   "views": 23,
+   "src": "fb_reels_total_plays",
+   "text": "Why are there four Gospels? Hear them as one. Matthew, Mark,",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":927937},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-06T15:02:15+000",
+   "sched": null
+  },
   {
    "id": "1168928868952579",
    "type": "reel",
@@ -222,7 +243,7 @@
    "at": "2026-12-04 19:02",
    "live": "2026-12-04 19:02",
    "len": 14,
-   "views": 247,
+   "views": 248,
    "src": "fb_reels_total_plays",
    "text": "Matthew 22:14 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -443,7 +464,7 @@
    "at": "2026-11-26 14:03",
    "live": "2026-11-26 14:03",
    "len": 13,
-   "views": 216,
+   "views": 217,
    "src": "fb_reels_total_plays",
    "text": "Luke 14:27 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -747,19 +768,6 @@
    "text": "Hear Jesus here. Make hearing Jesus a daily practice. Walkin",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":556657},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-15T23:19:47+000",
-   "sched": null
-  },
-  {
-   "id": "1500124888845405",
-   "type": "reel",
-   "at": "2026-11-15 09:03",
-   "live": "2026-11-15 09:03",
-   "len": 23,
-   "views": 147,
-   "src": "fb_reels_total_plays",
-   "text": "You've quoted it. You've heard it preached. But do you know ",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":1271334},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-15T15:03:30+00",
    "sched": null
   }
  ]
