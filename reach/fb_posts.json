@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/5 1:31 PM",
+ "updated": "Sun 12/6 2:53 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-05",
-   "short": 2,
+   "short": 3,
    "long": 0,
-   "short_views": 95,
+   "short_views": 560,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-04",
    "short": 3,
    "long": 0,
-   "short_views": 686,
+   "short_views": 688,
    "long_views": 0,
    "unknown": 0
   },
@@ -27,7 +27,7 @@
    "d": "2026-12-03",
    "short": 3,
    "long": 0,
-   "short_views": 538,
+   "short_views": 539,
    "long_views": 0,
    "unknown": 0
   },
@@ -35,7 +35,7 @@
    "d": "2026-12-02",
    "short": 3,
    "long": 0,
-   "short_views": 1158,
+   "short_views": 1161,
    "long_views": 0,
    "unknown": 0
   },
@@ -147,7 +147,7 @@
    "d": "2026-11-18",
    "short": 2,
    "long": 0,
-   "short_views": 4228,
+   "short_views": 4230,
    "long_views": 0,
    "unknown": 0
   },
@@ -174,24 +174,29 @@
    "short_views": 357,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-11-14",
-   "short": 1,
-   "long": 0,
-   "short_views": 256,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "1168928868952579",
+   "type": "reel",
+   "at": "2026-12-05 18:01",
+   "live": "2026-12-05 18:01",
+   "len": 13,
+   "views": 240,
+   "src": "fb_reels_total_plays",
+   "text": "Matthew 20:16 (KJV) From this week's episodes of Walking wit",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6746365},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-06T00:01:34+00",
+   "sched": null
+  },
   {
    "id": "1674279730896339",
    "type": "reel",
    "at": "2026-12-05 12:02",
    "live": "2026-12-05 12:02",
    "len": 16,
-   "views": 8,
+   "views": 206,
    "src": "fb_reels_total_plays",
    "text": "Matthew 19:26 (KJV) From this week's episodes of Walking wit",
    "pub": true,
@@ -204,7 +209,7 @@
    "at": "2026-12-05 09:01",
    "live": "2026-12-05 09:01",
    "len": 23,
-   "views": 87,
+   "views": 114,
    "src": "fb_reels_total_plays",
    "text": "Which voice do you need today? Matthew, the eyewitness. Mark",
    "pub": true,
@@ -217,7 +222,7 @@
    "at": "2026-12-04 19:02",
    "live": "2026-12-04 19:02",
    "len": 14,
-   "views": 245,
+   "views": 247,
    "src": "fb_reels_total_plays",
    "text": "Matthew 22:14 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -256,7 +261,7 @@
    "at": "2026-12-03 19:02",
    "live": "2026-12-03 19:02",
    "len": 14,
-   "views": 172,
+   "views": 173,
    "src": "fb_reels_total_plays",
    "text": "Matthew 21:22 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -295,7 +300,7 @@
    "at": "2026-12-02 19:01",
    "live": "2026-12-02 19:01",
    "len": 15,
-   "views": 785,
+   "views": 787,
    "src": "fb_reels_total_plays",
    "text": "Luke 19:10 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -321,7 +326,7 @@
    "at": "2026-12-02 14:01",
    "live": "2026-12-02 14:01",
    "len": 12,
-   "views": 216,
+   "views": 217,
    "src": "fb_reels_total_plays",
    "text": "Luke 18:42 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -646,7 +651,7 @@
    "at": "2026-11-18 14:03",
    "live": "2026-11-18 14:03",
    "len": 12,
-   "views": 4188,
+   "views": 4190,
    "src": "fb_reels_total_plays",
    "text": "Matthew 13:9 (KJV) Hear Jesus here. Make hearing Jesus a dai",
    "pub": true,
@@ -755,19 +760,6 @@
    "text": "You've quoted it. You've heard it preached. But do you know ",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":1271334},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-15T15:03:30+00",
-   "sched": null
-  },
-  {
-   "id": "1287388453575752",
-   "type": "reel",
-   "at": "2026-11-14 15:01",
-   "live": "2026-11-14 15:01",
-   "len": 14,
-   "views": 256,
-   "src": "fb_reels_total_plays",
-   "text": "The entire life of Jesus can be heard in about twelve and a ",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":850241},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-14T21:01:31+000",
    "sched": null
   }
  ]
