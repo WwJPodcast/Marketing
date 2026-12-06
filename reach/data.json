@@ -1,5 +1,5 @@
 {
- "updated": "Sun 12/6 10:21 AM",
+ "updated": "Sun 12/6 1:30 PM",
  "updated_date": "2026-12-06",
  "platforms": [
   {
@@ -71,7 +71,7 @@
     },
     {
      "d": "2026-12-02",
-     "v": 114,
+     "v": 110,
      "e": 11
     },
     {
@@ -208,7 +208,7 @@
     },
     {
      "d": "2026-11-27",
-     "v": 718,
+     "v": 714,
      "e": 74
     }
    ],
@@ -696,7 +696,7 @@
     },
     {
      "d": "2026-12-03",
-     "v": 1065,
+     "v": 1066,
      "e": 24
     },
     {
@@ -838,7 +838,7 @@
     },
     {
      "d": "2026-11-29",
-     "v": 3702,
+     "v": 3703,
      "e": 74
     }
    ],
@@ -1494,21 +1494,30 @@
   }
  ],
  "notes": [
-  "YouTube split since 2026-09-15: shorts 18824 + long-form 325 of 19151 total views; 125 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
+  "YouTube split since 2026-09-15: shorts 18824 + long-form 325 of 19147 total views; 125 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 307; saved with numbers: 334",
-  "Facebook posts, last 21 days: 45 reels, 0 other videos, 0 over 90s; views known for 45 of 45, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 658 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 44 saved"
+  "Buffer posts read: 309; saved with numbers: 335",
+  "Facebook posts, last 21 days: 46 reels, 0 other videos, 0 over 90s; views known for 46 of 46, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 659 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 44 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
    {
+    "t": "2026-12-06T12:03",
+    "len": 14,
+    "v": 41,
+    "k": "reel",
+    "x": "John 11:43 (KJV) From this week's episodes of Wa",
+    "ty": "nature",
+    "up": false
+   },
+   {
     "t": "2026-12-06T09:02",
     "len": 18,
-    "v": 23,
+    "v": 210,
     "k": "reel",
     "x": "Why are there four Gospels? Hear them as one. Ma",
     "ty": "promo",
@@ -1517,7 +1526,7 @@
    {
     "t": "2026-12-05T18:01",
     "len": 13,
-    "v": 240,
+    "v": 243,
     "k": "reel",
     "x": "Matthew 20:16 (KJV) From this week's episodes of",
     "ty": "nature",
@@ -1526,7 +1535,7 @@
    {
     "t": "2026-12-05T12:02",
     "len": 16,
-    "v": 206,
+    "v": 207,
     "k": "reel",
     "x": "Matthew 19:26 (KJV) From this week's episodes of",
     "ty": "nature",

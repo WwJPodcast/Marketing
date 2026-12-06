@@ -1,5 +1,5 @@
 {
- "updated": "Sun 12/6 10:21 AM",
+ "updated": "Sun 12/6 1:30 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-06",
-   "short": 1,
+   "short": 2,
    "long": 0,
-   "short_views": 23,
+   "short_views": 251,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-05",
    "short": 3,
    "long": 0,
-   "short_views": 560,
+   "short_views": 564,
    "long_views": 0,
    "unknown": 0
   },
@@ -186,12 +186,25 @@
  ],
  "items": [
   {
+   "id": "2342610736523670",
+   "type": "reel",
+   "at": "2026-12-06 12:03",
+   "live": "2026-12-06 12:03",
+   "len": 14,
+   "views": 41,
+   "src": "fb_reels_total_plays",
+   "text": "John 11:43 (KJV) From this week's episodes of Walking with J",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":12450017},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-06T18:03:06+0",
+   "sched": null
+  },
+  {
    "id": "1181663891171742",
    "type": "reel",
    "at": "2026-12-06 09:02",
    "live": "2026-12-06 09:02",
    "len": 18,
-   "views": 23,
+   "views": 210,
    "src": "fb_reels_total_plays",
    "text": "Why are there four Gospels? Hear them as one. Matthew, Mark,",
    "pub": true,
@@ -204,7 +217,7 @@
    "at": "2026-12-05 18:01",
    "live": "2026-12-05 18:01",
    "len": 13,
-   "views": 240,
+   "views": 243,
    "src": "fb_reels_total_plays",
    "text": "Matthew 20:16 (KJV) From this week's episodes of Walking wit",
    "pub": true,
@@ -217,7 +230,7 @@
    "at": "2026-12-05 12:02",
    "live": "2026-12-05 12:02",
    "len": 16,
-   "views": 206,
+   "views": 207,
    "src": "fb_reels_total_plays",
    "text": "Matthew 19:26 (KJV) From this week's episodes of Walking wit",
    "pub": true,
