@@ -1,5 +1,5 @@
 {
- "updated": "Mon 12/7 2:53 AM",
+ "updated": "Mon 12/7 2:45 PM",
  "updated_date": "2026-12-07",
  "platforms": [
   {
@@ -9,11 +9,6 @@
    "views": "views",
    "since": "Sep 2026",
    "daily": [
-    {
-     "d": "2026-11-21",
-     "v": 541,
-     "e": 35
-    },
     {
      "d": "2026-11-22",
      "v": 275,
@@ -78,141 +73,146 @@
      "d": "2026-12-04",
      "v": 91,
      "e": 4
+    },
+    {
+     "d": "2026-12-05",
+     "v": 192,
+     "e": 26
     }
    ],
    "weekly": [
     {
-     "d": "2026-06-06",
+     "d": "2026-06-07",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-06-13",
+     "d": "2026-06-14",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-06-20",
+     "d": "2026-06-21",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-06-27",
+     "d": "2026-06-28",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-07-04",
+     "d": "2026-07-05",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-07-11",
+     "d": "2026-07-12",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-07-18",
+     "d": "2026-07-19",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-07-25",
+     "d": "2026-07-26",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-08-01",
+     "d": "2026-08-02",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-08-08",
+     "d": "2026-08-09",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-08-15",
+     "d": "2026-08-16",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-08-22",
+     "d": "2026-08-23",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-08-29",
+     "d": "2026-08-30",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-09-05",
+     "d": "2026-09-06",
      "v": null,
      "e": null
     },
     {
-     "d": "2026-09-12",
-     "v": 117,
+     "d": "2026-09-13",
+     "v": 128,
      "e": 9
     },
     {
-     "d": "2026-09-19",
-     "v": 2388,
-     "e": 363
+     "d": "2026-09-20",
+     "v": 2622,
+     "e": 401
     },
     {
-     "d": "2026-09-26",
-     "v": 1440,
-     "e": 238
+     "d": "2026-09-27",
+     "v": 1438,
+     "e": 245
     },
     {
-     "d": "2026-10-03",
-     "v": 2012,
-     "e": 441
+     "d": "2026-10-04",
+     "v": 2290,
+     "e": 481
     },
     {
-     "d": "2026-10-10",
-     "v": 4608,
-     "e": 681
+     "d": "2026-10-11",
+     "v": 4604,
+     "e": 637
     },
     {
-     "d": "2026-10-17",
-     "v": 1297,
-     "e": 164
+     "d": "2026-10-18",
+     "v": 1125,
+     "e": 150
     },
     {
-     "d": "2026-10-24",
-     "v": 1777,
-     "e": 270
+     "d": "2026-10-25",
+     "v": 1492,
+     "e": 256
     },
     {
-     "d": "2026-10-31",
-     "v": 1669,
-     "e": 149
+     "d": "2026-11-01",
+     "v": 1985,
+     "e": 155
     },
     {
-     "d": "2026-11-07",
-     "v": 855,
-     "e": 76
+     "d": "2026-11-08",
+     "v": 956,
+     "e": 92
     },
     {
-     "d": "2026-11-14",
-     "v": 1110,
+     "d": "2026-11-15",
+     "v": 1174,
      "e": 95
     },
     {
-     "d": "2026-11-21",
-     "v": 1223,
-     "e": 96
+     "d": "2026-11-22",
+     "v": 744,
+     "e": 63
     },
     {
-     "d": "2026-11-28",
-     "v": 742,
-     "e": 63
+     "d": "2026-11-29",
+     "v": 872,
+     "e": 87
     }
    ],
-   "through": "2026-12-04",
+   "through": "2026-12-05",
    "before": {
     "v": 0,
     "e": 0
@@ -220,11 +220,6 @@
    "split": {
     "shorts": {
      "daily": [
-      {
-       "d": "2026-11-21",
-       "v": 527,
-       "e": 35
-      },
       {
        "d": "2026-11-22",
        "v": 256,
@@ -262,7 +257,7 @@
       },
       {
        "d": "2026-11-29",
-       "v": 63,
+       "v": 62,
        "e": 4
       },
       {
@@ -272,7 +267,7 @@
       },
       {
        "d": "2026-12-01",
-       "v": 55,
+       "v": 54,
        "e": 0
       },
       {
@@ -282,155 +277,155 @@
       },
       {
        "d": "2026-12-03",
-       "v": 297,
+       "v": 303,
        "e": 35
       },
       {
        "d": "2026-12-04",
        "v": 88,
        "e": 4
+      },
+      {
+       "d": "2026-12-05",
+       "v": 188,
+       "e": 26
       }
      ],
      "weekly": [
       {
-       "d": "2026-06-06",
+       "d": "2026-06-07",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-06-13",
+       "d": "2026-06-14",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-06-20",
+       "d": "2026-06-21",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-06-27",
+       "d": "2026-06-28",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-07-04",
+       "d": "2026-07-05",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-07-11",
+       "d": "2026-07-12",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-07-18",
+       "d": "2026-07-19",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-07-25",
+       "d": "2026-07-26",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-01",
+       "d": "2026-08-02",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-08",
+       "d": "2026-08-09",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-15",
+       "d": "2026-08-16",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-22",
+       "d": "2026-08-23",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-29",
+       "d": "2026-08-30",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-09-05",
+       "d": "2026-09-06",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-09-12",
-       "v": 117,
+       "d": "2026-09-13",
+       "v": 128,
        "e": 9
       },
       {
-       "d": "2026-09-19",
-       "v": 2385,
-       "e": 363
+       "d": "2026-09-20",
+       "v": 2619,
+       "e": 401
       },
       {
-       "d": "2026-09-26",
-       "v": 1434,
-       "e": 238
+       "d": "2026-09-27",
+       "v": 1432,
+       "e": 245
       },
       {
-       "d": "2026-10-03",
-       "v": 2012,
-       "e": 441
+       "d": "2026-10-04",
+       "v": 2290,
+       "e": 481
       },
       {
-       "d": "2026-10-10",
-       "v": 4604,
-       "e": 680
+       "d": "2026-10-11",
+       "v": 4600,
+       "e": 636
       },
       {
-       "d": "2026-10-17",
-       "v": 1253,
-       "e": 161
+       "d": "2026-10-18",
+       "v": 1080,
+       "e": 147
       },
       {
-       "d": "2026-10-24",
-       "v": 1754,
-       "e": 267
+       "d": "2026-10-25",
+       "v": 1470,
+       "e": 253
       },
       {
-       "d": "2026-10-31",
-       "v": 1654,
-       "e": 149
+       "d": "2026-11-01",
+       "v": 1968,
+       "e": 155
       },
       {
-       "d": "2026-11-07",
-       "v": 843,
-       "e": 76
-      },
-      {
-       "d": "2026-11-14",
-       "v": 1022,
-       "e": 93
-      },
-      {
-       "d": "2026-11-21",
-       "v": 1148,
+       "d": "2026-11-08",
+       "v": 945,
        "e": 92
       },
       {
-       "d": "2026-11-28",
-       "v": 680,
-       "e": 56
+       "d": "2026-11-15",
+       "v": 1073,
+       "e": 93
+      },
+      {
+       "d": "2026-11-22",
+       "v": 677,
+       "e": 59
+      },
+      {
+       "d": "2026-11-29",
+       "v": 816,
+       "e": 80
       }
      ]
     },
     "long": {
      "daily": [
-      {
-       "d": "2026-11-21",
-       "v": 14,
-       "e": 0
-      },
       {
        "d": "2026-11-22",
        "v": 19,
@@ -495,137 +490,142 @@
        "d": "2026-12-04",
        "v": 3,
        "e": 0
+      },
+      {
+       "d": "2026-12-05",
+       "v": 4,
+       "e": 0
       }
      ],
      "weekly": [
       {
-       "d": "2026-06-06",
+       "d": "2026-06-07",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-06-13",
+       "d": "2026-06-14",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-06-20",
+       "d": "2026-06-21",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-06-27",
+       "d": "2026-06-28",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-07-04",
+       "d": "2026-07-05",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-07-11",
+       "d": "2026-07-12",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-07-18",
+       "d": "2026-07-19",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-07-25",
+       "d": "2026-07-26",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-01",
+       "d": "2026-08-02",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-08",
+       "d": "2026-08-09",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-15",
+       "d": "2026-08-16",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-22",
+       "d": "2026-08-23",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-08-29",
+       "d": "2026-08-30",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-09-05",
+       "d": "2026-09-06",
        "v": null,
        "e": null
       },
       {
-       "d": "2026-09-12",
+       "d": "2026-09-13",
        "v": 0,
        "e": 0
       },
       {
-       "d": "2026-09-19",
+       "d": "2026-09-20",
        "v": 3,
        "e": 0
       },
       {
-       "d": "2026-09-26",
+       "d": "2026-09-27",
        "v": 6,
        "e": 0
       },
       {
-       "d": "2026-10-03",
+       "d": "2026-10-04",
        "v": 0,
        "e": 0
       },
       {
-       "d": "2026-10-10",
+       "d": "2026-10-11",
        "v": 4,
        "e": 1
       },
       {
-       "d": "2026-10-17",
-       "v": 44,
+       "d": "2026-10-18",
+       "v": 45,
        "e": 3
       },
       {
-       "d": "2026-10-24",
-       "v": 23,
+       "d": "2026-10-25",
+       "v": 22,
        "e": 3
       },
       {
-       "d": "2026-10-31",
-       "v": 15,
+       "d": "2026-11-01",
+       "v": 17,
        "e": 0
       },
       {
-       "d": "2026-11-07",
-       "v": 12,
+       "d": "2026-11-08",
+       "v": 11,
        "e": 0
       },
       {
-       "d": "2026-11-14",
-       "v": 88,
+       "d": "2026-11-15",
+       "v": 101,
        "e": 2
       },
       {
-       "d": "2026-11-21",
-       "v": 75,
+       "d": "2026-11-22",
+       "v": 67,
        "e": 4
       },
       {
-       "d": "2026-11-28",
-       "v": 58,
+       "d": "2026-11-29",
+       "v": 56,
        "e": 7
       }
      ]
@@ -845,7 +845,8 @@
    "before": {
     "v": 0,
     "e": 0
-   }
+   },
+   "stale": "12/7"
   },
   {
    "key": "ig",
@@ -921,7 +922,7 @@
     },
     {
      "d": "2026-12-06",
-     "v": 1,
+     "v": 2,
      "e": 0
     }
    ],
@@ -1053,7 +1054,7 @@
     },
     {
      "d": "2026-11-30",
-     "v": 46,
+     "v": 47,
      "e": 0
     }
    ],
@@ -1494,21 +1495,31 @@
   }
  ],
  "notes": [
-  "YouTube split since 2026-09-15: shorts 18906 + long-form 328 of 19238 total views; 127 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
+  "YouTube split since 2026-09-15: shorts 19098 + long-form 332 of 19430 total views; 129 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 309; saved with numbers: 337",
-  "Facebook posts, last 21 days: 45 reels, 0 other videos, 0 over 90s; views known for 45 of 45, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 666 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 45 saved"
+  "Buffer posts read: 313; saved with numbers: 340",
+  "Facebook not updated: HTTP 429: Page Insights is temporarily rate limited. Please try again later.",
+  "Facebook posts, last 21 days: 44 reels, 0 other videos, 0 over 90s; views known for 44 of 44, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 671 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 43 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
    {
+    "t": "2026-12-07T14:03",
+    "len": 15,
+    "v": 0,
+    "k": "reel",
+    "x": "Matthew 22:37 (KJV) On today's episode of Walkin",
+    "ty": "nature",
+    "up": false
+   },
+   {
     "t": "2026-12-06T12:03",
     "len": 14,
-    "v": 240,
+    "v": 244,
     "k": "reel",
     "x": "John 11:43 (KJV) From this week's episodes of Wa",
     "ty": "nature",
@@ -1517,7 +1528,7 @@
    {
     "t": "2026-12-06T09:02",
     "len": 18,
-    "v": 213,
+    "v": 214,
     "k": "reel",
     "x": "Why are there four Gospels? Hear them as one. Ma",
     "ty": "promo",
@@ -1535,7 +1546,7 @@
    {
     "t": "2026-12-05T12:02",
     "len": 16,
-    "v": 207,
+    "v": 208,
     "k": "reel",
     "x": "Matthew 19:26 (KJV) From this week's episodes of",
     "ty": "nature",
@@ -1544,7 +1555,7 @@
    {
     "t": "2026-12-05T09:01",
     "len": 23,
-    "v": 114,
+    "v": 115,
     "k": "reel",
     "x": "Which voice do you need today? Matthew, the eyew",
     "ty": "promo",
@@ -1553,7 +1564,7 @@
    {
     "t": "2026-12-04T19:02",
     "len": 14,
-    "v": 248,
+    "v": 249,
     "k": "reel",
     "x": "Matthew 22:14 (KJV) On today's episode of Walkin",
     "ty": "nature",
@@ -1616,7 +1627,7 @@
    {
     "t": "2026-12-02T17:03",
     "len": 17,
-    "v": 157,
+    "v": 158,
     "k": "reel",
     "x": "Luke 8:18 (KJV) Hear Jesus here. Make hearing Je",
     "ty": "hear",
@@ -1891,24 +1902,6 @@
     "x": "Mark 8:36 (KJV) On today's episode of Walking wi",
     "ty": "nature",
     "up": false
-   },
-   {
-    "t": "2026-11-16T14:01",
-    "len": 12,
-    "v": 236,
-    "k": "reel",
-    "x": "John 10:27 (KJV) Hear Jesus here. Make hearing J",
-    "ty": "hear",
-    "up": false
-   },
-   {
-    "t": "2026-11-16T09:02",
-    "len": 15,
-    "v": 28,
-    "k": "reel",
-    "x": "Mark 8:18 (KJV) On today's episode of Walking wi",
-    "ty": "nature",
-    "up": false
    }
   ]
  },
@@ -1916,9 +1909,29 @@
   "days": 21,
   "items": [
    {
+    "t": "2026-12-05T17:59",
+    "len": 14,
+    "v": 155,
+    "k": "short",
+    "x": "Matthew 20:16 KJV \u2014 With God All Things Are Possible | Walki",
+    "wp": 57.41,
+    "ty": "nature",
+    "up": false
+   },
+   {
+    "t": "2026-12-05T11:59",
+    "len": 16,
+    "v": 3,
+    "k": "short",
+    "x": "Matthew 19:26 KJV \u2014 With God All Things Are Possible | Walki",
+    "wp": 0,
+    "ty": "nature",
+    "up": false
+   },
+   {
     "t": "2026-12-04T17:00",
     "len": 23,
-    "v": 37,
+    "v": 38,
     "k": "short",
     "x": "Matthew 13:16 KJV \u2014 Hear Jesus here | Walking with Jesus",
     "wp": 34,
@@ -1928,27 +1941,27 @@
    {
     "t": "2026-12-04T14:00",
     "len": 15,
-    "v": 23,
+    "v": 43,
     "k": "short",
     "x": "Mark 12:10 KJV \u2014 The Stone Which the Builders Rejected | Wal",
-    "wp": 106.87,
+    "wp": 276.28,
     "ty": "nature",
     "up": false
    },
    {
     "t": "2026-12-04T09:00",
     "len": 14,
-    "v": 2,
+    "v": 3,
     "k": "short",
     "x": "Matthew 22:14 KJV \u2014 The Stone Which the Builders Rejected | ",
-    "wp": 63.46000000000001,
+    "wp": 35.52,
     "ty": "nature",
     "up": false
    },
    {
     "t": "2026-12-03T16:59",
     "len": 16,
-    "v": 142,
+    "v": 147,
     "k": "short",
     "x": "Luke 14:35 KJV \u2014 Hear Jesus here | Walking with Jesus",
     "wp": 69.36,
@@ -1958,7 +1971,7 @@
    {
     "t": "2026-12-03T13:59",
     "len": 13,
-    "v": 112,
+    "v": 113,
     "k": "short",
     "x": "Mark 11:22 KJV \u2014 Hosanna to the Son of David | Walking with ",
     "wp": 206.21999999999997,
@@ -2098,7 +2111,7 @@
    {
     "t": "2026-11-27T14:00",
     "len": 13,
-    "v": 42,
+    "v": 43,
     "k": "short",
     "x": "Mark 10:9 KJV \u2014 A Great Gulf Fixed | Walking with Jesus",
     "wp": 58.98,
@@ -2228,10 +2241,10 @@
    {
     "t": "2026-11-23T04:00",
     "len": 856,
-    "v": 6,
+    "v": 8,
     "k": "video",
     "x": "One Thing I Know: I Was Blind, Now I See \u2014 Luke 9, 17; John ",
-    "wp": 0.6,
+    "wp": 20.22,
     "ty": "episode",
     "up": false
    },
@@ -2418,10 +2431,10 @@
    {
     "t": "2026-11-16T04:00",
     "len": 773,
-    "v": 7,
+    "v": 8,
     "k": "video",
     "x": "Even the Dogs Eat of the Crumbs \u2014 Matthew 15-16; Mark 7-8 KJ",
-    "wp": 56.25,
+    "wp": 65.31,
     "ty": "episode",
     "up": false
    }
@@ -2435,12 +2448,12 @@
      "types": {
       "nature": {
        "n": 29,
-       "tot": 1066,
+       "tot": 1090,
        "med": 26
       },
       "hear": {
        "n": 10,
-       "tot": 509,
+       "tot": 515,
        "med": 41
       },
       "promo": {
@@ -2480,12 +2493,12 @@
      "types": {
       "nature": {
        "n": 29,
-       "tot": 6995,
+       "tot": 6996,
        "med": 148
       },
       "hear": {
        "n": 12,
-       "tot": 6588,
+       "tot": 6589,
        "med": 226
       },
       "tomorrow": {

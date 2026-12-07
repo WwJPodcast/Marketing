@@ -1,5 +1,5 @@
 {
- "updated": "Mon 12/7 2:53 AM",
+ "updated": "Mon 12/7 2:45 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -8,10 +8,18 @@
  "errors": [],
  "days": [
   {
+   "d": "2026-12-07",
+   "short": 1,
+   "long": 0,
+   "short_views": 0,
+   "long_views": 0,
+   "unknown": 0
+  },
+  {
    "d": "2026-12-06",
    "short": 2,
    "long": 0,
-   "short_views": 453,
+   "short_views": 458,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +27,7 @@
    "d": "2026-12-05",
    "short": 3,
    "long": 0,
-   "short_views": 565,
+   "short_views": 567,
    "long_views": 0,
    "unknown": 0
   },
@@ -27,7 +35,7 @@
    "d": "2026-12-04",
    "short": 3,
    "long": 0,
-   "short_views": 689,
+   "short_views": 690,
    "long_views": 0,
    "unknown": 0
   },
@@ -43,7 +51,7 @@
    "d": "2026-12-02",
    "short": 3,
    "long": 0,
-   "short_views": 1162,
+   "short_views": 1163,
    "long_views": 0,
    "unknown": 0
   },
@@ -166,24 +174,29 @@
    "short_views": 452,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-11-16",
-   "short": 2,
-   "long": 0,
-   "short_views": 264,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "1684831173195431",
+   "type": "reel",
+   "at": "2026-12-07 14:03",
+   "live": "2026-12-07 14:03",
+   "len": 15,
+   "views": 0,
+   "src": "fb_reels_total_plays",
+   "text": "Matthew 22:37 (KJV) On today's episode of Walking with Jesus",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6666707},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-07T20:03:45+00",
+   "sched": null
+  },
   {
    "id": "2342610736523670",
    "type": "reel",
    "at": "2026-12-06 12:03",
    "live": "2026-12-06 12:03",
    "len": 14,
-   "views": 240,
+   "views": 244,
    "src": "fb_reels_total_plays",
    "text": "John 11:43 (KJV) From this week's episodes of Walking with J",
    "pub": true,
@@ -196,7 +209,7 @@
    "at": "2026-12-06 09:02",
    "live": "2026-12-06 09:02",
    "len": 18,
-   "views": 213,
+   "views": 214,
    "src": "fb_reels_total_plays",
    "text": "Why are there four Gospels? Hear them as one. Matthew, Mark,",
    "pub": true,
@@ -222,7 +235,7 @@
    "at": "2026-12-05 12:02",
    "live": "2026-12-05 12:02",
    "len": 16,
-   "views": 207,
+   "views": 208,
    "src": "fb_reels_total_plays",
    "text": "Matthew 19:26 (KJV) From this week's episodes of Walking wit",
    "pub": true,
@@ -235,7 +248,7 @@
    "at": "2026-12-05 09:01",
    "live": "2026-12-05 09:01",
    "len": 23,
-   "views": 114,
+   "views": 115,
    "src": "fb_reels_total_plays",
    "text": "Which voice do you need today? Matthew, the eyewitness. Mark",
    "pub": true,
@@ -248,7 +261,7 @@
    "at": "2026-12-04 19:02",
    "live": "2026-12-04 19:02",
    "len": 14,
-   "views": 248,
+   "views": 249,
    "src": "fb_reels_total_plays",
    "text": "Matthew 22:14 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -339,7 +352,7 @@
    "at": "2026-12-02 17:03",
    "live": "2026-12-02 17:03",
    "len": 17,
-   "views": 157,
+   "views": 158,
    "src": "fb_reels_total_plays",
    "text": "Luke 8:18 (KJV) Hear Jesus here. Make hearing Jesus a daily ",
    "pub": true,
@@ -734,32 +747,6 @@
    "text": "Mark 8:36 (KJV) On today's episode of Walking with Jesus: Th",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":3087458},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-17T15:04:52+00",
-   "sched": null
-  },
-  {
-   "id": "981721001226558",
-   "type": "reel",
-   "at": "2026-11-16 14:01",
-   "live": "2026-11-16 14:01",
-   "len": 12,
-   "views": 236,
-   "src": "fb_reels_total_plays",
-   "text": "John 10:27 (KJV) Hear Jesus here. Make hearing Jesus a daily",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":7043924},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-16T20:01:55+00",
-   "sched": null
-  },
-  {
-   "id": "29479094311722868",
-   "type": "reel",
-   "at": "2026-11-16 09:02",
-   "live": "2026-11-16 09:02",
-   "len": 15,
-   "views": 28,
-   "src": "fb_reels_total_plays",
-   "text": "Mark 8:18 (KJV) On today's episode of Walking with Jesus: Ev",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5197146},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-16T15:02:51+00",
    "sched": null
   }
  ]
