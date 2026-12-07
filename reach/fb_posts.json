@@ -1,5 +1,5 @@
 {
- "updated": "Sun 12/6 1:30 PM",
+ "updated": "Mon 12/7 2:53 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-06",
    "short": 2,
    "long": 0,
-   "short_views": 251,
+   "short_views": 453,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-05",
    "short": 3,
    "long": 0,
-   "short_views": 564,
+   "short_views": 565,
    "long_views": 0,
    "unknown": 0
   },
@@ -43,7 +43,7 @@
    "d": "2026-12-02",
    "short": 3,
    "long": 0,
-   "short_views": 1161,
+   "short_views": 1162,
    "long_views": 0,
    "unknown": 0
   },
@@ -91,7 +91,7 @@
    "d": "2026-11-26",
    "short": 4,
    "long": 0,
-   "short_views": 2923,
+   "short_views": 2924,
    "long_views": 0,
    "unknown": 0
   },
@@ -155,7 +155,7 @@
    "d": "2026-11-18",
    "short": 2,
    "long": 0,
-   "short_views": 4230,
+   "short_views": 4231,
    "long_views": 0,
    "unknown": 0
   },
@@ -174,14 +174,6 @@
    "short_views": 264,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-11-15",
-   "short": 1,
-   "long": 0,
-   "short_views": 210,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
@@ -191,7 +183,7 @@
    "at": "2026-12-06 12:03",
    "live": "2026-12-06 12:03",
    "len": 14,
-   "views": 41,
+   "views": 240,
    "src": "fb_reels_total_plays",
    "text": "John 11:43 (KJV) From this week's episodes of Walking with J",
    "pub": true,
@@ -204,7 +196,7 @@
    "at": "2026-12-06 09:02",
    "live": "2026-12-06 09:02",
    "len": 18,
-   "views": 210,
+   "views": 213,
    "src": "fb_reels_total_plays",
    "text": "Why are there four Gospels? Hear them as one. Matthew, Mark,",
    "pub": true,
@@ -217,7 +209,7 @@
    "at": "2026-12-05 18:01",
    "live": "2026-12-05 18:01",
    "len": 13,
-   "views": 243,
+   "views": 244,
    "src": "fb_reels_total_plays",
    "text": "Matthew 20:16 (KJV) From this week's episodes of Walking wit",
    "pub": true,
@@ -334,7 +326,7 @@
    "at": "2026-12-02 19:01",
    "live": "2026-12-02 19:01",
    "len": 15,
-   "views": 787,
+   "views": 788,
    "src": "fb_reels_total_plays",
    "text": "Luke 19:10 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -503,7 +495,7 @@
    "at": "2026-11-26 09:07",
    "live": "2026-11-26 09:07",
    "len": 14,
-   "views": 2294,
+   "views": 2295,
    "src": "fb_reels_total_plays",
    "text": "Luke 14:11 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -685,7 +677,7 @@
    "at": "2026-11-18 14:03",
    "live": "2026-11-18 14:03",
    "len": 12,
-   "views": 4190,
+   "views": 4191,
    "src": "fb_reels_total_plays",
    "text": "Matthew 13:9 (KJV) Hear Jesus here. Make hearing Jesus a dai",
    "pub": true,
@@ -768,19 +760,6 @@
    "text": "Mark 8:18 (KJV) On today's episode of Walking with Jesus: Ev",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5197146},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-16T15:02:51+00",
-   "sched": null
-  },
-  {
-   "id": "1448764490086557",
-   "type": "reel",
-   "at": "2026-11-15 17:19",
-   "live": "2026-11-15 17:19",
-   "len": 15,
-   "views": 210,
-   "src": "fb_reels_total_plays",
-   "text": "Hear Jesus here. Make hearing Jesus a daily practice. Walkin",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":556657},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-15T23:19:47+000",
    "sched": null
   }
  ]
