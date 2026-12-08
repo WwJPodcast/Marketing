@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T13:30:02-06:00",
- "updated_label": "Mon 12/7 1:30 PM",
- "window_start": "2026-12-07",
+ "updated": "2026-12-08T02:52:01-06:00",
+ "updated_label": "Tue 12/8 2:52 AM",
+ "window_start": "2026-12-08",
  "window_days": 21,
  "goal_days": 14,
  "types": [
@@ -11,10 +11,10 @@
    "rate": "5/wk",
    "per_week": 5,
    "builds": "Mon night",
-   "reported": "12/7",
+   "reported": "12/8",
    "queued": {
     "through": "2026-12-09",
-    "count": 3
+    "count": 2
    },
    "ready": {
     "through": "2026-12-10",
@@ -37,22 +37,22 @@
    "rate": "5–9/wk",
    "per_week": 7,
    "builds": "Mon night",
-   "reported": "12/7",
+   "reported": "12/8",
    "queued": {
     "through": "2026-12-10",
-    "count": 7
+    "count": 5
    },
    "ready": {
     "through": "2026-12-11",
     "count": 2
    },
    "review": {
-    "through": "2026-12-11",
-    "count": 0,
+    "through": "2026-12-18",
+    "count": 9,
     "fix": 0
    },
    "picked": {
-    "through": "2026-12-11",
+    "through": "2026-12-18",
     "count": 0
    },
    "holes": []
@@ -63,7 +63,7 @@
    "rate": "4/wk",
    "per_week": 4,
    "builds": "Thu night",
-   "reported": "12/7",
+   "reported": "12/8",
    "queued": {
     "count": 0
    },
@@ -85,19 +85,14 @@
   }
  ],
  "buffer": {
-  "youtube": 9,
-  "instagram": 8,
-  "facebook": 9,
-  "tiktok": 8,
+  "youtube": 7,
+  "instagram": 6,
+  "facebook": 6,
+  "tiktok": 6,
   "through_label": "Thu 12/10 9 AM",
-  "posted_7d": 18
+  "posted_7d": 19
  },
  "needs_you": [
-  {
-   "what": "Pick nature verses 12/14–28 (S4E41–S4E47)",
-   "due": "now",
-   "urgent": true
-  },
   {
    "what": "Review 12 Nature-Hear posts 12/11–18",
    "due": "now",
@@ -109,8 +104,18 @@
    "urgent": true
   },
   {
-   "what": "Pick Nature-Hear verses 12/21–28",
-   "due": "by Mon 12/14",
+   "what": "Review 9 nature cards 12/14–18",
+   "due": "by Fri",
+   "urgent": true
+  },
+  {
+   "what": "Pick nature verses 12/21–29 (S4E46–S4E50)",
+   "due": "by Mon",
+   "urgent": true
+  },
+  {
+   "what": "Pick Nature-Hear verses 12/21–29",
+   "due": "by Mon",
    "urgent": true
   }
  ],
