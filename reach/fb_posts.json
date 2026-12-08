@@ -1,5 +1,5 @@
 {
- "updated": "Mon 12/7 2:45 PM",
+ "updated": "Mon 12/7 6:46 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-07",
-   "short": 1,
+   "short": 2,
    "long": 0,
-   "short_views": 0,
+   "short_views": 186,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-06",
    "short": 2,
    "long": 0,
-   "short_views": 458,
+   "short_views": 459,
    "long_views": 0,
    "unknown": 0
   },
@@ -178,12 +178,25 @@
  ],
  "items": [
   {
+   "id": "1159666889898802",
+   "type": "reel",
+   "at": "2026-12-07 17:02",
+   "live": "2026-12-07 17:02",
+   "len": 21,
+   "views": 59,
+   "src": "fb_reels_total_plays",
+   "text": "Mark 8:18 (KJV) Hear Jesus here. Draw closer to Him, and let",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":4950617},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-07T23:02:33+00",
+   "sched": null
+  },
+  {
    "id": "1684831173195431",
    "type": "reel",
    "at": "2026-12-07 14:03",
    "live": "2026-12-07 14:03",
    "len": 15,
-   "views": 0,
+   "views": 127,
    "src": "fb_reels_total_plays",
    "text": "Matthew 22:37 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -209,7 +222,7 @@
    "at": "2026-12-06 09:02",
    "live": "2026-12-06 09:02",
    "len": 18,
-   "views": 214,
+   "views": 215,
    "src": "fb_reels_total_plays",
    "text": "Why are there four Gospels? Hear them as one. Matthew, Mark,",
    "pub": true,

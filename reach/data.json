@@ -1,5 +1,5 @@
 {
- "updated": "Mon 12/7 2:45 PM",
+ "updated": "Mon 12/7 6:46 PM",
  "updated_date": "2026-12-07",
  "platforms": [
   {
@@ -66,7 +66,7 @@
     },
     {
      "d": "2026-12-03",
-     "v": 312,
+     "v": 306,
      "e": 36
     },
     {
@@ -208,7 +208,7 @@
     },
     {
      "d": "2026-11-29",
-     "v": 872,
+     "v": 866,
      "e": 87
     }
    ],
@@ -845,8 +845,7 @@
    "before": {
     "v": 0,
     "e": 0
-   },
-   "stale": "12/7"
+   }
   },
   {
    "key": "ig",
@@ -1137,7 +1136,7 @@
     },
     {
      "d": "2026-12-06",
-     "v": 56,
+     "v": 94,
      "e": 1
     }
    ],
@@ -1269,7 +1268,7 @@
     },
     {
      "d": "2026-11-30",
-     "v": 466,
+     "v": 504,
      "e": 26
     }
    ],
@@ -1495,22 +1494,30 @@
   }
  ],
  "notes": [
-  "YouTube split since 2026-09-15: shorts 19098 + long-form 332 of 19430 total views; 129 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
+  "YouTube split since 2026-09-15: shorts 19098 + long-form 332 of 19424 total views; 129 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 313; saved with numbers: 340",
-  "Facebook not updated: HTTP 429: Page Insights is temporarily rate limited. Please try again later.",
-  "Facebook posts, last 21 days: 44 reels, 0 other videos, 0 over 90s; views known for 44 of 44, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 671 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 43 saved"
+  "Buffer posts read: 315; saved with numbers: 341",
+  "Facebook posts, last 21 days: 45 reels, 0 other videos, 0 over 90s; views known for 45 of 45, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 672 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 43 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
    {
+    "t": "2026-12-07T17:02",
+    "len": 21,
+    "v": 59,
+    "k": "reel",
+    "x": "Mark 8:18 (KJV) Hear Jesus here. Draw closer to ",
+    "ty": "hear",
+    "up": false
+   },
+   {
     "t": "2026-12-07T14:03",
     "len": 15,
-    "v": 0,
+    "v": 127,
     "k": "reel",
     "x": "Matthew 22:37 (KJV) On today's episode of Walkin",
     "ty": "nature",
@@ -1528,7 +1535,7 @@
    {
     "t": "2026-12-06T09:02",
     "len": 18,
-    "v": 214,
+    "v": 215,
     "k": "reel",
     "x": "Why are there four Gospels? Hear them as one. Ma",
     "ty": "promo",
@@ -2608,13 +2615,13 @@
      "types": {
       "nature": {
        "n": 27,
-       "tot": 587,
+       "tot": 588,
        "med": 11
       },
       "hear": {
        "n": 13,
-       "tot": 208,
-       "med": 15
+       "tot": 211,
+       "med": 16
       },
       "tomorrow": {
        "n": 1,
