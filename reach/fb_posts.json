@@ -1,5 +1,5 @@
 {
- "updated": "Tue 12/8 2:53 AM",
+ "updated": "Tue 12/8 1:30 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-07",
    "short": 3,
    "long": 0,
-   "short_views": 302,
+   "short_views": 308,
    "long_views": 0,
    "unknown": 0
   },
@@ -99,7 +99,7 @@
    "d": "2026-11-26",
    "short": 4,
    "long": 0,
-   "short_views": 2924,
+   "short_views": 2925,
    "long_views": 0,
    "unknown": 0
   },
@@ -169,9 +169,9 @@
   },
   {
    "d": "2026-11-17",
-   "short": 3,
+   "short": 2,
    "long": 0,
-   "short_views": 452,
+   "short_views": 437,
    "long_views": 0,
    "unknown": 0
   }
@@ -183,7 +183,7 @@
    "at": "2026-12-07 19:02",
    "live": "2026-12-07 19:02",
    "len": 14,
-   "views": 3,
+   "views": 5,
    "src": "fb_reels_total_plays",
    "text": "Matthew 22:39 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -196,7 +196,7 @@
    "at": "2026-12-07 17:02",
    "live": "2026-12-07 17:02",
    "len": 21,
-   "views": 149,
+   "views": 151,
    "src": "fb_reels_total_plays",
    "text": "Mark 8:18 (KJV) Hear Jesus here. Draw closer to Him, and let",
    "pub": true,
@@ -209,7 +209,7 @@
    "at": "2026-12-07 14:03",
    "live": "2026-12-07 14:03",
    "len": 15,
-   "views": 150,
+   "views": 152,
    "src": "fb_reels_total_plays",
    "text": "Matthew 22:37 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -534,7 +534,7 @@
    "at": "2026-11-26 09:07",
    "live": "2026-11-26 09:07",
    "len": 14,
-   "views": 2295,
+   "views": 2296,
    "src": "fb_reels_total_plays",
    "text": "Luke 14:11 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -760,19 +760,6 @@
    "text": "The dishes. The commute. The dog walk. Bring Jesus into the ",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":899213},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-17T20:03:33+000",
-   "sched": null
-  },
-  {
-   "id": "1437795887978930",
-   "type": "reel",
-   "at": "2026-11-17 09:04",
-   "live": "2026-11-17 09:04",
-   "len": 15,
-   "views": 15,
-   "src": "fb_reels_total_plays",
-   "text": "Mark 8:36 (KJV) On today's episode of Walking with Jesus: Th",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":3087458},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-17T15:04:52+00",
    "sched": null
   }
  ]
