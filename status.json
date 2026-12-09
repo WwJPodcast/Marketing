@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T13:30:02-06:00",
- "updated_label": "Tue 12/8 1:30 PM",
- "window_start": "2026-12-08",
+ "updated": "2026-12-09T02:52:01-06:00",
+ "updated_label": "Wed 12/9 2:52 AM",
+ "window_start": "2026-12-09",
  "window_days": 21,
  "goal_days": 14,
  "types": [
@@ -11,14 +11,14 @@
    "rate": "5/wk",
    "per_week": 5,
    "builds": "Mon night",
-   "reported": "12/8",
+   "reported": "12/9",
    "queued": {
-    "through": "2026-12-09",
+    "through": "2026-12-10",
     "count": 2
    },
    "ready": {
     "through": "2026-12-10",
-    "count": 1
+    "count": 0
    },
    "review": {
     "through": "2026-12-18",
@@ -37,14 +37,14 @@
    "rate": "5–9/wk",
    "per_week": 7,
    "builds": "Mon night",
-   "reported": "12/8",
+   "reported": "12/9",
    "queued": {
-    "through": "2026-12-10",
-    "count": 5
+    "through": "2026-12-11",
+    "count": 6
    },
    "ready": {
     "through": "2026-12-11",
-    "count": 2
+    "count": 0
    },
    "review": {
     "through": "2026-12-18",
@@ -63,12 +63,12 @@
    "rate": "4/wk",
    "per_week": 4,
    "builds": "Thu night",
-   "reported": "12/8",
+   "reported": "12/9",
    "queued": {
-    "count": 0
+    "count": 2
    },
    "ready": {
-    "count": 0
+    "count": 6
    },
    "review": {
     "count": 0,
@@ -77,29 +77,20 @@
    "picked": {
     "count": 0
    },
-   "holes": [
-    "2026-12-08",
-    "2026-12-12",
-    "2026-12-13"
-   ]
+   "holes": []
   }
  ],
  "buffer": {
-  "youtube": 6,
-  "instagram": 5,
-  "facebook": 6,
-  "tiktok": 5,
-  "through_label": "Thu 12/10 9 AM",
-  "posted_7d": 20
+  "youtube": 8,
+  "instagram": 10,
+  "facebook": 10,
+  "tiktok": 10,
+  "through_label": "Sat 12/12 3 PM",
+  "posted_7d": 19
  },
  "needs_you": [
   {
    "what": "Review 12 Nature-Hear posts 12/11–18",
-   "due": "now",
-   "urgent": true
-  },
-  {
-   "what": "Approve 4 more promos for 12/8–13",
    "due": "now",
    "urgent": true
   },
@@ -109,12 +100,12 @@
    "urgent": true
   },
   {
-   "what": "Pick nature verses 12/21–29 (S4E46–S4E50)",
+   "what": "Pick nature verses 12/21–30 (S4E46–S4E50)",
    "due": "by Mon",
    "urgent": true
   },
   {
-   "what": "Pick Nature-Hear verses 12/21–29",
+   "what": "Pick Nature-Hear verses 12/21–30",
    "due": "by Mon",
    "urgent": true
   }
@@ -129,5 +120,5 @@
   "held": 0,
   "note": "Fri noon"
  },
- "next_run": "Tue 8:52 PM"
+ "next_run": "Fri 11:52 AM"
 }
