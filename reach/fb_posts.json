@@ -1,5 +1,5 @@
 {
- "updated": "Wed 12/9 1:31 PM",
+ "updated": "Wed 12/9 4:25 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -7,6 +7,14 @@
  },
  "errors": [],
  "days": [
+  {
+   "d": "2026-12-09",
+   "short": 1,
+   "long": 0,
+   "short_views": 121,
+   "long_views": 0,
+   "unknown": 0
+  },
   {
    "d": "2026-12-08",
    "short": 2,
@@ -166,17 +174,22 @@
    "short_views": 338,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-11-18",
-   "short": 1,
-   "long": 0,
-   "short_views": 4191,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "1171548992236859",
+   "type": "reel",
+   "at": "2026-12-09 14:03",
+   "live": "2026-12-09 14:03",
+   "len": 13,
+   "views": 121,
+   "src": "fb_reels_total_plays",
+   "text": "Matthew 24:4 (KJV) On today's episode of Walking with Jesus:",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6226213},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-09T20:03:13+00",
+   "sched": null
+  },
   {
    "id": "2088651928471409",
    "type": "reel",
@@ -734,19 +747,6 @@
    "text": "Matthew 18:20 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":7430173},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-19T15:06:26+00",
-   "sched": null
-  },
-  {
-   "id": "2350157172489886",
-   "type": "reel",
-   "at": "2026-11-18 14:03",
-   "live": "2026-11-18 14:03",
-   "len": 12,
-   "views": 4191,
-   "src": "fb_reels_total_plays",
-   "text": "Matthew 13:9 (KJV) Hear Jesus here. Make hearing Jesus a dai",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5507863},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-18T20:03:12+00",
    "sched": null
   }
  ]
