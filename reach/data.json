@@ -1,5 +1,5 @@
 {
- "updated": "Wed 12/9 2:53 AM",
+ "updated": "Wed 12/9 1:31 PM",
  "updated_date": "2026-12-09",
  "platforms": [
   {
@@ -71,7 +71,7 @@
     },
     {
      "d": "2026-12-05",
-     "v": 192,
+     "v": 182,
      "e": 26
     },
     {
@@ -208,7 +208,7 @@
     },
     {
      "d": "2026-11-30",
-     "v": 829,
+     "v": 819,
      "e": 90
     }
    ],
@@ -921,7 +921,7 @@
     },
     {
      "d": "2026-12-08",
-     "v": 0,
+     "v": 3,
      "e": 0
     }
    ],
@@ -1053,7 +1053,7 @@
     },
     {
      "d": "2026-12-02",
-     "v": 28,
+     "v": 31,
      "e": 0
     }
    ],
@@ -1494,12 +1494,12 @@
   }
  ],
  "notes": [
-  "YouTube split since 2026-09-15: shorts 19122 + long-form 337 of 19459 total views; 131 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
+  "YouTube split since 2026-09-15: shorts 19122 + long-form 337 of 19449 total views; 131 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 319; saved with numbers: 346",
-  "Facebook posts, last 21 days: 45 reels, 0 other videos, 0 over 90s; views known for 45 of 45, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 682 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 45 saved"
+  "Buffer posts read: 321; saved with numbers: 349",
+  "Facebook posts, last 21 days: 44 reels, 0 other videos, 0 over 90s; views known for 44 of 44, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 685 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 44 saved"
  ],
  "fb_posts": {
   "long_over": 90,
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-12-08T19:02",
     "len": 14,
-    "v": 133,
+    "v": 134,
     "k": "reel",
     "x": "Matthew 23:11 (KJV) On today's episode of Walkin",
     "ty": "nature",
@@ -1517,7 +1517,7 @@
    {
     "t": "2026-12-08T17:02",
     "len": 22,
-    "v": 218,
+    "v": 219,
     "k": "reel",
     "x": "Matthew 13:18 (KJV) Hear Jesus here. Draw closer",
     "ty": "hear",
@@ -1625,7 +1625,7 @@
    {
     "t": "2026-12-03T19:02",
     "len": 14,
-    "v": 173,
+    "v": 174,
     "k": "reel",
     "x": "Matthew 21:22 (KJV) On today's episode of Walkin",
     "ty": "nature",
@@ -1670,7 +1670,7 @@
    {
     "t": "2026-12-02T14:01",
     "len": 12,
-    "v": 217,
+    "v": 218,
     "k": "reel",
     "x": "Luke 18:42 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1899,15 +1899,6 @@
     "k": "reel",
     "x": "Matthew 13:9 (KJV) Hear Jesus here. Make hearing",
     "ty": "hear",
-    "up": false
-   },
-   {
-    "t": "2026-11-18T09:05",
-    "len": 15,
-    "v": 40,
-    "k": "reel",
-    "x": "Mark 9:23 (KJV) On today's episode of Walking wi",
-    "ty": "nature",
     "up": false
    }
   ]
@@ -2430,7 +2421,7 @@
      "types": {
       "nature": {
        "n": 32,
-       "tot": 7695,
+       "tot": 7697,
        "med": 178
       },
       "hear": {
