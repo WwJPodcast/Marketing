@@ -1,5 +1,5 @@
 {
- "updated": "Tue 12/8 4:37 PM",
+ "updated": "Wed 12/9 2:53 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -8,10 +8,18 @@
  "errors": [],
  "days": [
   {
+   "d": "2026-12-08",
+   "short": 2,
+   "long": 0,
+   "short_views": 351,
+   "long_views": 0,
+   "unknown": 0
+  },
+  {
    "d": "2026-12-07",
    "short": 3,
    "long": 0,
-   "short_views": 309,
+   "short_views": 310,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +27,7 @@
    "d": "2026-12-06",
    "short": 2,
    "long": 0,
-   "short_views": 459,
+   "short_views": 461,
    "long_views": 0,
    "unknown": 0
   },
@@ -166,17 +174,35 @@
    "short_views": 4231,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-11-17",
-   "short": 1,
-   "long": 0,
-   "short_views": 233,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "2088651928471409",
+   "type": "reel",
+   "at": "2026-12-08 19:02",
+   "live": "2026-12-08 19:02",
+   "len": 14,
+   "views": 133,
+   "src": "fb_reels_total_plays",
+   "text": "Matthew 23:11 (KJV) On today's episode of Walking with Jesus",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5038635},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-09T01:02:50+00",
+   "sched": null
+  },
+  {
+   "id": "1801556367567704",
+   "type": "reel",
+   "at": "2026-12-08 17:02",
+   "live": "2026-12-08 17:02",
+   "len": 22,
+   "views": 218,
+   "src": "fb_reels_total_plays",
+   "text": "Matthew 13:18 (KJV) Hear Jesus here. Draw closer to Him, and",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":9768844},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-08T23:02:31+00",
+   "sched": null
+  },
   {
    "id": "4664866660439322",
    "type": "reel",
@@ -196,7 +222,7 @@
    "at": "2026-12-07 17:02",
    "live": "2026-12-07 17:02",
    "len": 21,
-   "views": 151,
+   "views": 152,
    "src": "fb_reels_total_plays",
    "text": "Mark 8:18 (KJV) Hear Jesus here. Draw closer to Him, and let",
    "pub": true,
@@ -235,7 +261,7 @@
    "at": "2026-12-06 09:02",
    "live": "2026-12-06 09:02",
    "len": 18,
-   "views": 215,
+   "views": 217,
    "src": "fb_reels_total_plays",
    "text": "Why are there four Gospels? Hear them as one. Matthew, Mark,",
    "pub": true,
@@ -734,19 +760,6 @@
    "text": "Mark 9:23 (KJV) On today's episode of Walking with Jesus: Ex",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":8138251},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-18T15:05:06+00",
-   "sched": null
-  },
-  {
-   "id": "1117183597864221",
-   "type": "reel",
-   "at": "2026-11-17 17:02",
-   "live": "2026-11-17 17:02",
-   "len": 12,
-   "views": 233,
-   "src": "fb_reels_total_plays",
-   "text": "Matthew 11:15 (KJV) Hear Jesus here. Make hearing Jesus a da",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":4472749},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-17T23:02:34+00",
    "sched": null
   }
  ]
