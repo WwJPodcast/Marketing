@@ -1,5 +1,5 @@
 {
- "updated": "Wed 12/9 4:25 PM",
+ "updated": "Wed 12/9 7:44 PM",
  "updated_date": "2026-12-09",
  "platforms": [
   {
@@ -1497,18 +1497,36 @@
   "YouTube split since 2026-09-15: shorts 19170 + long-form 341 of 19501 total views; 133 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 323; saved with numbers: 350",
-  "Facebook posts, last 21 days: 44 reels, 0 other videos, 0 over 90s; views known for 44 of 44, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 688 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 43 saved"
+  "Buffer posts read: 325; saved with numbers: 351",
+  "Facebook posts, last 21 days: 46 reels, 0 other videos, 0 over 90s; views known for 46 of 46, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 689 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 43 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
    {
+    "t": "2026-12-09T19:02",
+    "len": 14,
+    "v": 2,
+    "k": "reel",
+    "x": "Matthew 24:13 (KJV) On today's episode of Walkin",
+    "ty": "nature",
+    "up": false
+   },
+   {
+    "t": "2026-12-09T17:02",
+    "len": 21,
+    "v": 163,
+    "k": "reel",
+    "x": "Luke 9:35 (KJV) Hear Jesus here. Draw closer to ",
+    "ty": "hear",
+    "up": false
+   },
+   {
     "t": "2026-12-09T14:03",
     "len": 13,
-    "v": 121,
+    "v": 172,
     "k": "reel",
     "x": "Matthew 24:4 (KJV) On today's episode of Walking",
     "ty": "nature",
@@ -1929,7 +1947,7 @@
    {
     "t": "2026-12-05T17:59",
     "len": 14,
-    "v": 170,
+    "v": 162,
     "k": "short",
     "x": "Matthew 20:16 KJV \u2014 With God All Things Are Possible | Walki",
     "wp": 58.79,
@@ -1959,7 +1977,7 @@
    {
     "t": "2026-12-04T14:00",
     "len": 15,
-    "v": 46,
+    "v": 44,
     "k": "short",
     "x": "Mark 12:10 KJV \u2014 The Stone Which the Builders Rejected | Wal",
     "wp": 276.28,
@@ -2396,7 +2414,7 @@
      "types": {
       "nature": {
        "n": 31,
-       "tot": 1267,
+       "tot": 1257,
        "med": 26
       },
       "hear": {

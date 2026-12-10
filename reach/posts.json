@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 16:25",
+ "updated": "2026-12-09 19:44",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -22,6 +22,30 @@
   "Facebook per-post: 43 saved"
  ],
  "posts": [
+  {
+   "p": "tt",
+   "id": "6b15a155d2f760b7338e5336",
+   "t": "2026-12-09T17:03",
+   "type": "hear",
+   "tag_by": "caption",
+   "opening": null,
+   "len": 21,
+   "x": "Luke 9:35 (KJV) Hear Jesus here. Draw closer to Him, and let",
+   "url": "https://tiktok.com/@walking.with.jesu838/video/7717443550656433422",
+   "age": 0,
+   "v": 0,
+   "e": 0,
+   "v1": null,
+   "v7": null,
+   "e7": null,
+   "watch": 0,
+   "watch_pct": null,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": null,
+   "reach": 0
+  },
   {
    "p": "tt",
    "id": "6b15a155584d9bf481e3be1d",
@@ -737,7 +761,7 @@
    "x": "Matthew 20:16 KJV \u2014 With God All Things Are Possible | Walki",
    "url": "https://youtube.com/shorts/n56e09mSTyk",
    "age": 4,
-   "v": 170,
+   "v": 162,
    "e": 23,
    "v1": 155,
    "v7": null,
@@ -1126,7 +1150,7 @@
    "x": "Mark 12:10 KJV \u2014 The Stone Which the Builders Rejected | Wal",
    "url": "https://youtube.com/shorts/gf2g1JfM5ZQ",
    "age": 5,
-   "v": 46,
+   "v": 44,
    "e": 6,
    "v1": null,
    "v7": null,
@@ -16823,15 +16847,15 @@
    },
    {
     "key": "tt/hear",
-    "posts": 15,
+    "posts": 16,
     "views": 249,
     "engaged": 7,
     "eng_rate_pct": 2.81,
-    "median_views": 16,
+    "median_views": 15.5,
     "median_views_day1": 14.5,
     "median_views_day7": 14.5,
     "with_day7": 10,
-    "median_watch_s": 2.7
+    "median_watch_s": 2.4
    },
    {
     "key": "tt/nature",
@@ -16896,9 +16920,9 @@
    {
     "key": "yt/nature",
     "posts": 80,
-    "views": 9479,
+    "views": 9469,
     "engaged": 1494,
-    "eng_rate_pct": 15.76,
+    "eng_rate_pct": 15.78,
     "median_views": 49.0,
     "median_views_day1": 14.5,
     "median_views_day7": 31.5,
@@ -17415,15 +17439,15 @@
    },
    {
     "key": "tt/2026-12-07",
-    "posts": 7,
+    "posts": 8,
     "views": 75,
     "engaged": 4,
     "eng_rate_pct": 5.33,
-    "median_views": 12,
+    "median_views": 11.5,
     "median_views_day1": 13,
     "median_views_day7": null,
     "with_day7": 0,
-    "median_watch_s": 6.0
+    "median_watch_s": 5.2
    },
    {
     "key": "yt/2026-09-14",
@@ -17560,9 +17584,9 @@
    {
     "key": "yt/2026-11-30",
     "posts": 18,
-    "views": 733,
+    "views": 723,
     "engaged": 82,
-    "eng_rate_pct": 11.19,
+    "eng_rate_pct": 11.34,
     "median_views": 22.0,
     "median_views_day1": 7.0,
     "median_views_day7": 4,
@@ -17993,15 +18017,15 @@
    },
    {
     "key": "tt/17",
-    "posts": 27,
+    "posts": 28,
     "views": 527,
     "engaged": 19,
     "eng_rate_pct": 3.61,
-    "median_views": 16,
+    "median_views": 16.0,
     "median_views_day1": 15.0,
     "median_views_day7": 15.5,
     "with_day7": 22,
-    "median_watch_s": 1.9
+    "median_watch_s": 1.8
    },
    {
     "key": "tt/18",
@@ -18138,10 +18162,10 @@
    {
     "key": "yt/14",
     "posts": 38,
-    "views": 2811,
+    "views": 2809,
     "engaged": 479,
-    "eng_rate_pct": 17.04,
-    "median_views": 47.5,
+    "eng_rate_pct": 17.05,
+    "median_views": 47.0,
     "median_views_day1": 21.0,
     "median_views_day7": 39.5,
     "with_day7": 18,
@@ -18174,9 +18198,9 @@
    {
     "key": "yt/17",
     "posts": 45,
-    "views": 2665,
+    "views": 2657,
     "engaged": 380,
-    "eng_rate_pct": 14.26,
+    "eng_rate_pct": 14.3,
     "median_views": 46,
     "median_views_day1": 41,
     "median_views_day7": 42,
