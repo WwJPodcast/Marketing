@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/10 2:53 AM",
+ "updated": "Thu 12/10 1:31 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-09",
    "short": 3,
    "long": 0,
-   "short_views": 609,
+   "short_views": 611,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-08",
    "short": 2,
    "long": 0,
-   "short_views": 353,
+   "short_views": 354,
    "long_views": 0,
    "unknown": 0
   },
@@ -27,7 +27,7 @@
    "d": "2026-12-07",
    "short": 3,
    "long": 0,
-   "short_views": 310,
+   "short_views": 311,
    "long_views": 0,
    "unknown": 0
   },
@@ -67,7 +67,7 @@
    "d": "2026-12-02",
    "short": 3,
    "long": 0,
-   "short_views": 1164,
+   "short_views": 1165,
    "long_views": 0,
    "unknown": 0
   },
@@ -169,9 +169,9 @@
   },
   {
    "d": "2026-11-19",
-   "short": 2,
+   "short": 1,
    "long": 0,
-   "short_views": 338,
+   "short_views": 239,
    "long_views": 0,
    "unknown": 0
   }
@@ -183,7 +183,7 @@
    "at": "2026-12-09 19:02",
    "live": "2026-12-09 19:02",
    "len": 14,
-   "views": 250,
+   "views": 251,
    "src": "fb_reels_total_plays",
    "text": "Matthew 24:13 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -209,7 +209,7 @@
    "at": "2026-12-09 14:03",
    "live": "2026-12-09 14:03",
    "len": 13,
-   "views": 183,
+   "views": 184,
    "src": "fb_reels_total_plays",
    "text": "Matthew 24:4 (KJV) On today's episode of Walking with Jesus:",
    "pub": true,
@@ -222,7 +222,7 @@
    "at": "2026-12-08 19:02",
    "live": "2026-12-08 19:02",
    "len": 14,
-   "views": 134,
+   "views": 135,
    "src": "fb_reels_total_plays",
    "text": "Matthew 23:11 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -274,7 +274,7 @@
    "at": "2026-12-07 14:03",
    "live": "2026-12-07 14:03",
    "len": 15,
-   "views": 153,
+   "views": 154,
    "src": "fb_reels_total_plays",
    "text": "Matthew 22:37 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -430,7 +430,7 @@
    "at": "2026-12-02 19:01",
    "live": "2026-12-02 19:01",
    "len": 15,
-   "views": 788,
+   "views": 789,
    "src": "fb_reels_total_plays",
    "text": "Luke 19:10 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -760,19 +760,6 @@
    "text": "Mark 4:9 (KJV) Hear Jesus here. Make hearing Jesus a daily p",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":4778045},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-19T20:03:09+00",
-   "sched": null
-  },
-  {
-   "id": "1129171330091438",
-   "type": "reel",
-   "at": "2026-11-19 09:06",
-   "live": "2026-11-19 09:06",
-   "len": 15,
-   "views": 99,
-   "src": "fb_reels_total_plays",
-   "text": "Matthew 18:20 (KJV) On today's episode of Walking with Jesus",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":7430173},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-19T15:06:26+00",
    "sched": null
   }
  ]
