@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/10 10:44 PM",
+ "updated": "Fri 12/11 2:53 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-10",
    "short": 3,
    "long": 0,
-   "short_views": 515,
+   "short_views": 523,
    "long_views": 0,
    "unknown": 0
   },
@@ -67,7 +67,7 @@
    "d": "2026-12-03",
    "short": 3,
    "long": 0,
-   "short_views": 540,
+   "short_views": 541,
    "long_views": 0,
    "unknown": 0
   },
@@ -183,7 +183,7 @@
    "at": "2026-12-10 19:02",
    "live": "2026-12-10 19:02",
    "len": 14,
-   "views": 162,
+   "views": 166,
    "src": "fb_reels_total_plays",
    "text": "Matthew 24:42 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -196,7 +196,7 @@
    "at": "2026-12-10 17:02",
    "live": "2026-12-10 17:02",
    "len": 24,
-   "views": 116,
+   "views": 120,
    "src": "fb_reels_total_plays",
    "text": "Mark 7:14 (KJV) Hear Jesus here. Draw closer to Him, and let",
    "pub": true,
@@ -456,7 +456,7 @@
    "at": "2026-12-03 14:02",
    "live": "2026-12-03 14:02",
    "len": 12,
-   "views": 148,
+   "views": 149,
    "src": "fb_reels_total_plays",
    "text": "Mark 11:22 (KJV) On today's episode of Walking with Jesus: H",
    "pub": true,
