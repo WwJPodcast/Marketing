@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/10 1:31 PM",
+ "updated": "Thu 12/10 6:06 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -7,6 +7,14 @@
  },
  "errors": [],
  "days": [
+  {
+   "d": "2026-12-10",
+   "short": 2,
+   "long": 0,
+   "short_views": 241,
+   "long_views": 0,
+   "unknown": 0
+  },
   {
    "d": "2026-12-09",
    "short": 3,
@@ -19,7 +27,7 @@
    "d": "2026-12-08",
    "short": 2,
    "long": 0,
-   "short_views": 354,
+   "short_views": 355,
    "long_views": 0,
    "unknown": 0
   },
@@ -43,7 +51,7 @@
    "d": "2026-12-05",
    "short": 3,
    "long": 0,
-   "short_views": 570,
+   "short_views": 571,
    "long_views": 0,
    "unknown": 0
   },
@@ -139,7 +147,7 @@
    "d": "2026-11-23",
    "short": 2,
    "long": 0,
-   "short_views": 731,
+   "short_views": 732,
    "long_views": 0,
    "unknown": 0
   },
@@ -166,17 +174,35 @@
    "short_views": 279,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-11-19",
-   "short": 1,
-   "long": 0,
-   "short_views": 239,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "1804483301468188",
+   "type": "reel",
+   "at": "2026-12-10 17:02",
+   "live": "2026-12-10 17:02",
+   "len": 24,
+   "views": 6,
+   "src": "fb_reels_total_plays",
+   "text": "Mark 7:14 (KJV) Hear Jesus here. Draw closer to Him, and let",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":10562901},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-10T23:02:15+0",
+   "sched": null
+  },
+  {
+   "id": "1781805213301546",
+   "type": "reel",
+   "at": "2026-12-10 14:03",
+   "live": "2026-12-10 14:03",
+   "len": 12,
+   "views": 235,
+   "src": "fb_reels_total_plays",
+   "text": "Mark 13:37 (KJV) On today's episode of Walking with Jesus: I",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5809120},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-10T20:03:56+00",
+   "sched": null
+  },
   {
    "id": "1693267732342450",
    "type": "reel",
@@ -235,7 +261,7 @@
    "at": "2026-12-08 17:02",
    "live": "2026-12-08 17:02",
    "len": 22,
-   "views": 219,
+   "views": 220,
    "src": "fb_reels_total_plays",
    "text": "Matthew 13:18 (KJV) Hear Jesus here. Draw closer to Him, and",
    "pub": true,
@@ -326,7 +352,7 @@
    "at": "2026-12-05 12:02",
    "live": "2026-12-05 12:02",
    "len": 16,
-   "views": 208,
+   "views": 209,
    "src": "fb_reels_total_plays",
    "text": "Matthew 19:26 (KJV) From this week's episodes of Walking wit",
    "pub": true,
@@ -677,7 +703,7 @@
    "at": "2026-11-23 14:02",
    "live": "2026-11-23 14:02",
    "len": 13,
-   "views": 216,
+   "views": 217,
    "src": "fb_reels_total_plays",
    "text": "Luke 17:17 (KJV) On today's episode of Walking with Jesus: O",
    "pub": true,
@@ -747,19 +773,6 @@
    "text": "John 8:47 (KJV) Hear Jesus here. Make hearing Jesus a daily ",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":7359854},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-20T20:02:59+00",
-   "sched": null
-  },
-  {
-   "id": "29741826715409460",
-   "type": "reel",
-   "at": "2026-11-19 14:03",
-   "live": "2026-11-19 14:03",
-   "len": 13,
-   "views": 239,
-   "src": "fb_reels_total_plays",
-   "text": "Mark 4:9 (KJV) Hear Jesus here. Make hearing Jesus a daily p",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":4778045},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-19T20:03:09+00",
    "sched": null
   }
  ]
