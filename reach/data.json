@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/10 6:06 PM",
+ "updated": "Thu 12/10 10:44 PM",
  "updated_date": "2026-12-10",
  "platforms": [
   {
@@ -1498,7 +1498,7 @@
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
   "Buffer posts read: 331; saved with numbers: 357",
-  "Facebook posts, last 21 days: 46 reels, 0 other videos, 0 over 90s; views known for 46 of 46, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "Facebook posts, last 21 days: 47 reels, 0 other videos, 0 over 90s; views known for 47 of 47, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
   "posts.json: 701 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 44 saved"
  ],
  "fb_posts": {
@@ -1506,9 +1506,18 @@
   "days": 21,
   "items": [
    {
+    "t": "2026-12-10T19:02",
+    "len": 14,
+    "v": 162,
+    "k": "reel",
+    "x": "Matthew 24:42 (KJV) On today's episode of Walkin",
+    "ty": "nature",
+    "up": false
+   },
+   {
     "t": "2026-12-10T17:02",
     "len": 24,
-    "v": 6,
+    "v": 116,
     "k": "reel",
     "x": "Mark 7:14 (KJV) Hear Jesus here. Draw closer to ",
     "ty": "hear",
@@ -1517,7 +1526,7 @@
    {
     "t": "2026-12-10T14:03",
     "len": 12,
-    "v": 235,
+    "v": 237,
     "k": "reel",
     "x": "Mark 13:37 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1553,7 +1562,7 @@
    {
     "t": "2026-12-08T19:02",
     "len": 14,
-    "v": 135,
+    "v": 136,
     "k": "reel",
     "x": "Matthew 23:11 (KJV) On today's episode of Walkin",
     "ty": "nature",

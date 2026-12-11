@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/10 6:06 PM",
+ "updated": "Thu 12/10 10:44 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-10",
-   "short": 2,
+   "short": 3,
    "long": 0,
-   "short_views": 241,
+   "short_views": 515,
    "long_views": 0,
    "unknown": 0
   },
@@ -27,7 +27,7 @@
    "d": "2026-12-08",
    "short": 2,
    "long": 0,
-   "short_views": 355,
+   "short_views": 356,
    "long_views": 0,
    "unknown": 0
   },
@@ -178,12 +178,25 @@
  ],
  "items": [
   {
+   "id": "1886240785888702",
+   "type": "reel",
+   "at": "2026-12-10 19:02",
+   "live": "2026-12-10 19:02",
+   "len": 14,
+   "views": 162,
+   "src": "fb_reels_total_plays",
+   "text": "Matthew 24:42 (KJV) On today's episode of Walking with Jesus",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6119706},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-11T01:02:27+00",
+   "sched": null
+  },
+  {
    "id": "1804483301468188",
    "type": "reel",
    "at": "2026-12-10 17:02",
    "live": "2026-12-10 17:02",
    "len": 24,
-   "views": 6,
+   "views": 116,
    "src": "fb_reels_total_plays",
    "text": "Mark 7:14 (KJV) Hear Jesus here. Draw closer to Him, and let",
    "pub": true,
@@ -196,7 +209,7 @@
    "at": "2026-12-10 14:03",
    "live": "2026-12-10 14:03",
    "len": 12,
-   "views": 235,
+   "views": 237,
    "src": "fb_reels_total_plays",
    "text": "Mark 13:37 (KJV) On today's episode of Walking with Jesus: I",
    "pub": true,
@@ -248,7 +261,7 @@
    "at": "2026-12-08 19:02",
    "live": "2026-12-08 19:02",
    "len": 14,
-   "views": 135,
+   "views": 136,
    "src": "fb_reels_total_plays",
    "text": "Matthew 23:11 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
