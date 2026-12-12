@@ -1,0 +1,107 @@
+// Shared logic for the task page (browser) and the Lock Screen renderer (Node).
+(function (root) {
+  const PAL = ['#3DD6D0', '#FF6B5A', '#FFC93C', '#8BE36A', '#B58CFF'];
+  const TRACK = 'rgba(255,255,255,0.10)';
+  const DOW = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
+  const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const DAYNAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
+  // Dates are plain 'YYYY-MM-DD' strings, handled at noon UTC so no time zone can shift the day.
+  const toD = (s) => new Date(s + 'T12:00:00Z');
+  const fromD = (d) => d.toISOString().slice(0, 10);
+  const addDays = (s, n) => { const d = toD(s); d.setUTCDate(d.getUTCDate() + n); return fromD(d); };
+  const dow = (s) => toD(s).getUTCDay();
+  const weekStart = (s) => addDays(s, -dow(s));
+  const todayIn = (tz) => new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  const shortDate = (s) => MONTHS[toD(s).getUTCMonth()].slice(0, 3) + ' ' + toD(s).getUTCDate();
+  const longDate = (s) => DAYNAMES[dow(s)] + ', ' + MONTHS[toD(s).getUTCMonth()] + ' ' + toD(s).getUTCDate();
+  const monthKey = (s) => s.slice(0, 7);
+  const monthName = (key) => MONTHS[Number(key.slice(5, 7)) - 1];
+
+  // Mon to Fri in the week just before the first Sunday of a month.
+  function isPrepDay(s) {
+    const w = dow(s);
+    if (w < 1 || w > 5) return false;
+    const nextSunday = addDays(s, 7 - w);
+    return toD(nextSunday).getUTCDate() <= 7;
+  }
+  function nextPrepWeek(from) {
+    let s = from;
+    for (let i = 0; i < 60; i++) { if (isPrepDay(s) && dow(s) === 1) return s; s = addDays(s, 1); }
+    return null;
+  }
+
+  // The tasks shown for one day: what was loaded for that date, or the weekly template, plus recurring items.
+  function tasksFor(data, s) {
+    const loaded = data.days && data.days[s];
+    const base = loaded || (data.template && data.template[DOW[dow(s)]]) || [];
+    const out = base.map((t, i) => ({ ...t, id: t.id || ('t' + i) }));
+    for (const r of data.recurring || []) {
+      if (r.rule === 'weekdays-before-first-sunday' && isPrepDay(s) && !out.some((t) => t.id === r.id)) {
+        out.push({ id: r.id, text: r.text, project: r.project, kids: r.kids });
+      }
+    }
+    return out;
+  }
+  const doneKey = (s, id) => s + ':' + id;
+  const isDone = (data, s, id) => !!(data.done && data.done[doneKey(s, id)]);
+
+  function weekStats(data, anyDay) {
+    const start = weekStart(anyDay);
+    const dates = [0, 1, 2, 3, 4, 5, 6].map((i) => addDays(start, i));
+    const habits = (data.habits || []).map((h) => ({ ...h, done: 0 }));
+    for (const s of dates) for (const t of tasksFor(data, s)) {
+      if (t.habit && isDone(data, s, t.id)) { const h = habits.find((x) => x.key === t.habit); if (h) h.done++; }
+    }
+    // Project bars count every ticked task with a number, on any date.
+    const adds = {};
+    for (const s of Object.keys(data.days || {})) for (const t of data.days[s]) {
+      if (t.project && t.adds && isDone(data, s, t.id || '')) adds[t.project] = (adds[t.project] || 0) + t.adds;
+    }
+    const projects = (data.projects || []).map((p) => ({ ...p, done: (p.base || 0) + (adds[p.key] || 0) }));
+    return { start, dates, week: shortDate(start) + ' to ' + shortDate(dates[6]), habits, projects };
+  }
+
+  const esc = (v) => String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const STAR = (fill, size, label) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24" ' +
+    (label ? 'role="img" aria-label="' + label + '"' : 'aria-hidden="true"') +
+    '><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="' + fill + '"></path></svg>';
+
+  // The Blocks dashboard, 393 x 450 points.
+  function blocksHTML(st) {
+    const habits = st.habits.map((h, i) => {
+      const color = PAL[i % PAL.length];
+      const met = h.done >= h.goal;
+      let segs = '';
+      for (let k = 0; k < h.goal; k++) segs += '<div style="flex:1;height:16px;border-radius:4px;background:' + (k < h.done ? color : TRACK) + '"></div>';
+      return '<div style="display:flex;align-items:center;gap:10px;height:20px">' +
+        '<div style="width:94px;font-size:13px;font-weight:600">' + esc(h.name) + '</div>' +
+        '<div style="flex:1;display:flex;gap:4px">' + segs + '</div>' +
+        '<div style="width:34px;text-align:right;font-size:13px;font-weight:700;color:' + color + '">' + h.done + '/' + h.goal + '</div>' +
+        '<div style="width:16px;height:16px;display:flex;align-items:center;justify-content:center">' + (met ? STAR(color, 16, 'Weekly goal met') : '') + '</div></div>';
+    }).join('');
+    const projects = st.projects.map((p, i) => {
+      const color = PAL[i % PAL.length];
+      const frac = Math.min(p.done / p.total, 1);
+      const filled = Math.round(frac * 10);
+      let segs = '';
+      for (let k = 0; k < 10; k++) segs += '<div style="flex:1;height:10px;border-radius:2px;background:' + (k < filled ? color : TRACK) + '"></div>';
+      const right = p.status ? esc(p.status) : p.done + ' of ' + p.total;
+      return '<div style="display:flex;flex-direction:column;gap:5px">' +
+        '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px"><span style="font-size:13px;font-weight:600">' + esc(p.name) + '</span>' +
+        '<span style="font-size:12px;font-weight:600;color:' + color + '">' + right + '</span></div>' +
+        '<div style="display:flex;gap:3px">' + segs + '</div></div>';
+    }).join('');
+    const stars = st.habits.filter((h) => h.done >= h.goal).length;
+    return '<div style="width:393px;height:450px;box-sizing:border-box;padding:20px;background:#141414;font-family:Inter,system-ui,sans-serif;color:#EDEDED;display:flex;flex-direction:column;gap:10px">' +
+      '<div style="display:flex;justify-content:space-between;align-items:baseline">' +
+      '<div style="font-size:12px;font-weight:700;letter-spacing:0.1em;color:#9A9A9A">THIS WEEK</div>' +
+      '<div style="display:flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:#9A9A9A">' + STAR('#FFC93C', 13) + '<span>' + stars + ' of ' + st.habits.length + ' goals met</span></div></div>' +
+      '<div style="display:flex;flex-direction:column;gap:7px">' + habits + '</div>' +
+      '<div style="margin-top:8px;font-size:12px;font-weight:700;letter-spacing:0.1em;color:#9A9A9A">PROJECTS</div>' +
+      '<div style="display:flex;flex-direction:column;gap:10px">' + projects + '</div></div>';
+  }
+
+  const api = { PAL, DOW, addDays, dow, weekStart, todayIn, shortDate, longDate, monthKey, monthName, isPrepDay, nextPrepWeek, tasksFor, doneKey, isDone, weekStats, blocksHTML, esc };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.Dash = api;
+})(typeof window !== 'undefined' ? window : globalThis);
