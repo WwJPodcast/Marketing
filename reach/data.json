@@ -1,5 +1,5 @@
 {
- "updated": "Fri 12/11 6:28 PM",
+ "updated": "Fri 12/11 10:30 PM",
  "updated_date": "2026-12-11",
  "platforms": [
   {
@@ -66,7 +66,7 @@
     },
     {
      "d": "2026-12-07",
-     "v": 52,
+     "v": 51,
      "e": 10
     },
     {
@@ -208,7 +208,7 @@
     },
     {
      "d": "2026-12-03",
-     "v": 820,
+     "v": 819,
      "e": 103
     }
    ],
@@ -273,11 +273,11 @@
       {
        "d": "2026-12-06",
        "v": 36,
-       "e": 6
+       "e": 7
       },
       {
        "d": "2026-12-07",
-       "v": 48,
+       "v": 47,
        "e": 10
       },
       {
@@ -419,8 +419,8 @@
       },
       {
        "d": "2026-12-03",
-       "v": 787,
-       "e": 100
+       "v": 786,
+       "e": 101
       }
      ]
     },
@@ -1494,11 +1494,11 @@
   }
  ],
  "notes": [
-  "YouTube split since 2026-09-15: shorts 19306 + long-form 349 of 19655 total views; 137 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
+  "YouTube split since 2026-09-15: shorts 19305 + long-form 349 of 19654 total views; 137 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
   "Buffer posts read: 337; saved with numbers: 363",
-  "Facebook posts, last 21 days: 48 reels, 0 other videos, 0 over 90s; views known for 48 of 48, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "Facebook posts, last 21 days: 49 reels, 0 other videos, 0 over 90s; views known for 49 of 49, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
   "posts.json: 713 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 46 saved"
  ],
  "fb_posts": {
@@ -1506,9 +1506,18 @@
   "days": 21,
   "items": [
    {
+    "t": "2026-12-11T19:02",
+    "len": 15,
+    "v": 255,
+    "k": "reel",
+    "x": "John 12:46 (KJV) On today's episode of Walking w",
+    "ty": "nature",
+    "up": false
+   },
+   {
     "t": "2026-12-11T17:00",
     "len": 24,
-    "v": 34,
+    "v": 228,
     "k": "reel",
     "x": "Mark 12:29 (KJV) Hear Jesus here. Draw closer to",
     "ty": "hear",
@@ -1985,7 +1994,7 @@
    {
     "t": "2026-12-07T16:59",
     "len": 22,
-    "v": 51,
+    "v": 50,
     "k": "short",
     "x": "Mark 8:18 KJV \u2014 Hear Jesus here | Walking with Jesus",
     "wp": 44.25,
@@ -2437,7 +2446,7 @@
       },
       "hear": {
        "n": 11,
-       "tot": 562,
+       "tot": 561,
        "med": 42
       },
       "promo": {

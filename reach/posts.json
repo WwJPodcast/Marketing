@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 18:28",
+ "updated": "2026-12-11 22:30",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -907,7 +907,7 @@
    "x": "Mark 8:18 KJV \u2014 Hear Jesus here | Walking with Jesus",
    "url": "https://youtube.com/shorts/uYM8YTKs2Tc",
    "age": 4,
-   "v": 51,
+   "v": 50,
    "e": 9,
    "v1": 39,
    "v7": null,
@@ -17490,9 +17490,9 @@
    {
     "key": "yt/hear",
     "posts": 12,
-    "views": 574,
+    "views": 573,
     "engaged": 63,
-    "eng_rate_pct": 10.98,
+    "eng_rate_pct": 10.99,
     "median_views": 41.0,
     "median_views_day1": 21.0,
     "median_views_day7": 40,
@@ -18178,9 +18178,9 @@
    {
     "key": "yt/2026-12-07",
     "posts": 6,
-    "views": 179,
+    "views": 178,
     "engaged": 26,
-    "eng_rate_pct": 14.53,
+    "eng_rate_pct": 14.61,
     "median_views": 26.0,
     "median_views_day1": 25.0,
     "median_views_day7": null,
@@ -18768,10 +18768,10 @@
    {
     "key": "yt/16",
     "posts": 3,
-    "views": 207,
+    "views": 206,
     "engaged": 26,
-    "eng_rate_pct": 12.56,
-    "median_views": 51,
+    "eng_rate_pct": 12.62,
+    "median_views": 50,
     "median_views_day1": 25.5,
     "median_views_day7": 144,
     "with_day7": 1,
