@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/12 2:53 AM",
+ "updated": "Sat 12/12 1:31 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -8,10 +8,18 @@
  "errors": [],
  "days": [
   {
+   "d": "2026-12-12",
+   "short": 1,
+   "long": 0,
+   "short_views": 228,
+   "long_views": 0,
+   "unknown": 0
+  },
+  {
    "d": "2026-12-11",
    "short": 3,
    "long": 0,
-   "short_views": 692,
+   "short_views": 698,
    "long_views": 0,
    "unknown": 0
   },
@@ -139,7 +147,7 @@
    "d": "2026-11-25",
    "short": 3,
    "long": 0,
-   "short_views": 628,
+   "short_views": 629,
    "long_views": 0,
    "unknown": 0
   },
@@ -169,21 +177,34 @@
   },
   {
    "d": "2026-11-21",
-   "short": 2,
+   "short": 1,
    "long": 0,
-   "short_views": 293,
+   "short_views": 285,
    "long_views": 0,
    "unknown": 0
   }
  ],
  "items": [
   {
+   "id": "1472167831759637",
+   "type": "reel",
+   "at": "2026-12-12 09:03",
+   "live": "2026-12-12 09:03",
+   "len": 12,
+   "views": 228,
+   "src": "fb_reels_total_plays",
+   "text": "Do you have a daily habit that puts Jesus first? The Walking",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":7273472},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-12T15:03:58+00",
+   "sched": null
+  },
+  {
    "id": "2243243186229639",
    "type": "reel",
    "at": "2026-12-11 19:02",
    "live": "2026-12-11 19:02",
    "len": 15,
-   "views": 255,
+   "views": 257,
    "src": "fb_reels_total_plays",
    "text": "John 12:46 (KJV) On today's episode of Walking with Jesus: E",
    "pub": true,
@@ -196,7 +217,7 @@
    "at": "2026-12-11 17:00",
    "live": "2026-12-11 17:00",
    "len": 24,
-   "views": 228,
+   "views": 230,
    "src": "fb_reels_total_plays",
    "text": "Mark 12:29 (KJV) Hear Jesus here. Draw closer to Him, and le",
    "pub": true,
@@ -209,7 +230,7 @@
    "at": "2026-12-11 14:04",
    "live": "2026-12-11 14:04",
    "len": 14,
-   "views": 209,
+   "views": 211,
    "src": "fb_reels_total_plays",
    "text": "John 12:44 (KJV) On today's episode of Walking with Jesus: E",
    "pub": true,
@@ -716,7 +737,7 @@
    "at": "2026-11-25 09:05",
    "live": "2026-11-25 09:05",
    "len": 15,
-   "views": 261,
+   "views": 262,
    "src": "fb_reels_total_plays",
    "text": "Luke 12:32 (KJV) On today's episode of Walking with Jesus: E",
    "pub": true,
@@ -799,19 +820,6 @@
    "text": "This is the opposite of scrolling. Fifteen quiet minutes wit",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":842122},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-21T21:01:08+000",
-   "sched": null
-  },
-  {
-   "id": "1692748962555497",
-   "type": "reel",
-   "at": "2026-11-21 09:01",
-   "live": "2026-11-21 09:01",
-   "len": 14,
-   "views": 8,
-   "src": "fb_reels_total_plays",
-   "text": "Five days, not seven. On purpose. Life happens \u2014 this was bu",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":803515},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-21T15:01:37+000",
    "sched": null
   }
  ]

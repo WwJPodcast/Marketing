@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/12 2:53 AM",
+ "updated": "Sat 12/12 1:31 PM",
  "updated_date": "2026-12-12",
  "platforms": [
   {
@@ -706,7 +706,7 @@
     },
     {
      "d": "2026-12-11",
-     "v": 703,
+     "v": 704,
      "e": 9
     }
    ],
@@ -838,7 +838,7 @@
     },
     {
      "d": "2026-12-05",
-     "v": 3585,
+     "v": 3586,
      "e": 58
     }
    ],
@@ -921,7 +921,7 @@
     },
     {
      "d": "2026-12-11",
-     "v": 0,
+     "v": 4,
      "e": 0
     }
    ],
@@ -1053,7 +1053,7 @@
     },
     {
      "d": "2026-12-05",
-     "v": 23,
+     "v": 27,
      "e": 0
     }
    ],
@@ -1136,7 +1136,7 @@
     },
     {
      "d": "2026-12-11",
-     "v": 0,
+     "v": 59,
      "e": 0
     }
    ],
@@ -1268,7 +1268,7 @@
     },
     {
      "d": "2026-12-05",
-     "v": 436,
+     "v": 495,
      "e": 5
     }
    ],
@@ -1497,18 +1497,27 @@
   "YouTube split since 2026-09-15: shorts 19305 + long-form 349 of 19654 total views; 137 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 337; saved with numbers: 363",
+  "Buffer posts read: 339; saved with numbers: 366",
   "Facebook posts, last 21 days: 49 reels, 0 other videos, 0 over 90s; views known for 49 of 49, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 716 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 49 saved"
+  "posts.json: 719 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 48 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
    {
+    "t": "2026-12-12T09:03",
+    "len": 12,
+    "v": 228,
+    "k": "reel",
+    "x": "Do you have a daily habit that puts Jesus first?",
+    "ty": "promo",
+    "up": false
+   },
+   {
     "t": "2026-12-11T19:02",
     "len": 15,
-    "v": 255,
+    "v": 257,
     "k": "reel",
     "x": "John 12:46 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1517,7 +1526,7 @@
    {
     "t": "2026-12-11T17:00",
     "len": 24,
-    "v": 228,
+    "v": 230,
     "k": "reel",
     "x": "Mark 12:29 (KJV) Hear Jesus here. Draw closer to",
     "ty": "hear",
@@ -1526,7 +1535,7 @@
    {
     "t": "2026-12-11T14:04",
     "len": 14,
-    "v": 209,
+    "v": 211,
     "k": "reel",
     "x": "John 12:44 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1877,7 +1886,7 @@
    {
     "t": "2026-11-25T09:05",
     "len": 15,
-    "v": 261,
+    "v": 262,
     "k": "reel",
     "x": "Luke 12:32 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1934,15 +1943,6 @@
     "v": 285,
     "k": "reel",
     "x": "This is the opposite of scrolling. Fifteen quiet",
-    "ty": "promo",
-    "up": false
-   },
-   {
-    "t": "2026-11-21T09:01",
-    "len": 14,
-    "v": 8,
-    "k": "reel",
-    "x": "Five days, not seven. On purpose. Life happens \u2014",
     "ty": "promo",
     "up": false
    }
@@ -2456,7 +2456,7 @@
      "types": {
       "nature": {
        "n": 37,
-       "tot": 8434,
+       "tot": 8435,
        "med": 174
       },
       "hear": {
