@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/12 1:31 PM",
+ "updated": "Sat 12/12 5:05 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-12",
-   "short": 1,
+   "short": 2,
    "long": 0,
-   "short_views": 228,
+   "short_views": 281,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-11",
    "short": 3,
    "long": 0,
-   "short_views": 698,
+   "short_views": 699,
    "long_views": 0,
    "unknown": 0
   },
@@ -59,7 +59,7 @@
    "d": "2026-12-06",
    "short": 2,
    "long": 0,
-   "short_views": 461,
+   "short_views": 462,
    "long_views": 0,
    "unknown": 0
   },
@@ -174,17 +174,22 @@
    "short_views": 201,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-11-21",
-   "short": 1,
-   "long": 0,
-   "short_views": 285,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "1951803465790256",
+   "type": "reel",
+   "at": "2026-12-12 15:02",
+   "live": "2026-12-12 15:02",
+   "len": 17,
+   "views": 53,
+   "src": "fb_reels_total_plays",
+   "text": "This is the opposite of scrolling. Fifteen quiet minutes wit",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":1370002},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-12T21:02:32+00",
+   "sched": null
+  },
   {
    "id": "1472167831759637",
    "type": "reel",
@@ -204,7 +209,7 @@
    "at": "2026-12-11 19:02",
    "live": "2026-12-11 19:02",
    "len": 15,
-   "views": 257,
+   "views": 258,
    "src": "fb_reels_total_plays",
    "text": "John 12:46 (KJV) On today's episode of Walking with Jesus: E",
    "pub": true,
@@ -399,7 +404,7 @@
    "at": "2026-12-06 09:02",
    "live": "2026-12-06 09:02",
    "len": 18,
-   "views": 217,
+   "views": 218,
    "src": "fb_reels_total_plays",
    "text": "Why are there four Gospels? Hear them as one. Matthew, Mark,",
    "pub": true,
@@ -807,19 +812,6 @@
    "text": "No commentary. No one telling you what to think. Just His wo",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":828172},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-22T15:02:14+000",
-   "sched": null
-  },
-  {
-   "id": "1655260519630891",
-   "type": "reel",
-   "at": "2026-11-21 15:01",
-   "live": "2026-11-21 15:01",
-   "len": 17,
-   "views": 285,
-   "src": "fb_reels_total_plays",
-   "text": "This is the opposite of scrolling. Fifteen quiet minutes wit",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":842122},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-21T21:01:08+000",
    "sched": null
   }
  ]
