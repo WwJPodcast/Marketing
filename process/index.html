@@ -54,12 +54,13 @@ button:focus-visible,input:focus-visible{outline:2px solid #2F6FEB;outline-offse
 <p class="sub" id="sub">Loading…</p>
 </div>
 <section class="card" id="setup" hidden>
-<h2>Connect your data</h2>
-<p class="note">Paste the access key for your private dashboard-2027 repo. It stays in this browser on this phone only.</p>
+<h2>Save your ticks</h2>
+<p class="note" id="setupnote">Paste your dashboard access key to save ticks. It stays in this browser only.</p>
 <form id="keyform" style="display:flex;flex-direction:column;gap:10px;margin-top:8px">
 <label for="key" class="count">Access key</label>
 <input id="key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…">
 <button class="btn" type="submit">Save key</button>
+<button class="link" id="cancelkey" type="button">Not now</button>
 </form>
 </section>
 <div id="app" hidden style="display:flex;flex-direction:column;gap:20px">
@@ -91,10 +92,10 @@ const b64dec = (s) => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\
 const b64enc = (s) => { const b = new TextEncoder().encode(s); let out = ''; for (const x of b) out += String.fromCharCode(x); return btoa(out); };
 
 async function gh(method, body) {
+  const headers = { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' };
+  if (getKey()) headers.Authorization = 'Bearer ' + getKey();
   const r = await fetch('https://api.github.com/repos/' + REPO + '/contents/' + FILE, {
-    method, cache: 'no-store',
-    headers: { Authorization: 'Bearer ' + getKey(), Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' },
-    body: body ? JSON.stringify(body) : undefined });
+    method, cache: 'no-store', headers, body: body ? JSON.stringify(body) : undefined });
   if (!r.ok) { const e = new Error('GitHub said ' + r.status); e.status = r.status; throw e; }
   return r.json();
 }
@@ -105,8 +106,13 @@ async function load() {
 }
 function status(msg, err) { const s = $('status'); s.textContent = msg; s.className = 'status' + (err ? ' err' : ''); }
 
+function askKey(msg) {
+  $('setupnote').textContent = msg || 'Paste your dashboard access key to save ticks. It stays in this browser only.';
+  $('setup').hidden = false; if ($('setup').scrollIntoView) $('setup').scrollIntoView({ block: 'center' }); $('key').focus();
+}
 async function flush() {
   if (saving || !Object.keys(pending).length) return;
+  if (!getKey()) { status('Not saved yet. Paste your access key above to save.'); askKey(); return; }
   saving = true; status('Saving…');
   const ops = { ...pending };
   try {
@@ -126,7 +132,8 @@ async function flush() {
       } catch (e) { if (e.status !== 409 || tries === 2) throw e; }
     }
   } catch (e) {
-    status(e.status === 401 || e.status === 403 || e.status === 404 ? 'The access key was refused. Forget it below and paste a new one.' : 'Couldn’t save just now. Tap the item again to retry.', true);
+    if (e.status === 401 || e.status === 403 || e.status === 404) { setKey(null); status('The access key was refused, so nothing saved. Paste a new key above.', true); askKey('That key didn\u2019t work. Paste a new one to save your ticks.'); }
+    else status('Couldn\u2019t save just now. Tap the item again to retry.', true);
   }
   saving = false; render();
   if (Object.keys(pending).length) setTimeout(flush, 300);
@@ -172,21 +179,23 @@ document.addEventListener('click', (ev) => {
 $('prev').onclick = () => { sel = Dash.addDays(sel, -7); render(); };
 $('next').onclick = () => { sel = Dash.addDays(sel, 7); render(); };
 $('forget').onclick = () => { setKey(null); location.reload(); };
-$('keyform').onsubmit = (ev) => { ev.preventDefault(); const v = $('key').value.trim(); if (v) { setKey(v); start(); } };
+$('keyform').onsubmit = (ev) => { ev.preventDefault(); const v = $('key').value.trim(); if (!v) return; setKey(v); $('key').value = ''; $('setup').hidden = true; $('forget').hidden = false; if (data) flush(); else start(); };
+$('cancelkey').onclick = () => { $('setup').hidden = true; };
 
 async function start() {
-  if (!getKey()) { $('setup').hidden = false; $('app').hidden = true; $('sub').textContent = 'One-time setup on this phone.'; return; }
-  $('setup').hidden = true; $('sub').textContent = 'Loading…';
+  $('sub').textContent = 'Loading…';
   try {
     await load();
     today = Dash.todayIn(data.timezone || 'America/Chicago'); sel = sel || today;
-    $('app').hidden = false; render();
+    $('app').hidden = false; $('forget').hidden = !getKey(); render();
   } catch (e) {
-    $('setup').hidden = false; $('app').hidden = true;
-    $('sub').textContent = e.status === 401 || e.status === 403 || e.status === 404 ? 'That access key didn’t open the repo. Paste it again.' : 'Couldn’t reach GitHub. Check the connection and reload.';
+    $('app').hidden = true;
+    if (e.status === 401 && getKey()) { setKey(null); $('sub').textContent = 'That access key was refused.'; askKey('Paste a new access key.'); }
+    else if (e.status === 404 && !getKey()) { $('sub').textContent = 'The dashboard data isn\u2019t public yet.'; askKey('Paste your access key to open it now.'); }
+    else $('sub').textContent = e.status === 403 ? 'GitHub is busy. Try again in a few minutes.' : 'Couldn\u2019t reach GitHub. Check the connection and reload.';
   }
 }
-document.addEventListener('visibilitychange', () => { if (!document.hidden && getKey() && !saving && !Object.keys(pending).length) load().then(() => { today = Dash.todayIn(data.timezone || 'America/Chicago'); render(); }).catch(() => {}); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden && data && !saving && !Object.keys(pending).length) load().then(() => { today = Dash.todayIn(data.timezone || 'America/Chicago'); render(); }).catch(() => {}); });
 start();
 }
 </script>
