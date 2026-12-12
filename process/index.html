@@ -79,14 +79,6 @@ button:focus-visible,input:focus-visible{outline:2px solid #2F6FEB;outline-offse
 const REPO = 'WwJPodcast/dashboard-2027';
 const FILE = 'data.json';
 const KEY = 'dash2027.key';
-const TAGS = {
-  bike: ['Bike', '#DCEEFF', '#0B4F8A'], strength: ['Strength', '#FFE6D8', '#8A3A0B'],
-  bible: ['Bible', '#FFF2C7', '#6E5300'], journal: ['Journal', '#DDF5E6', '#1F6B3C'],
-  affirm: ['Affirm', '#EFE3FF', '#5B2E99'],
-  blueprint: ['Blueprint', '#FFF2C7', '#6E5300'], paul: ['Paul', '#DCEEFF', '#0B4F8A'],
-  dads: ["Dad's book", '#DDF5E6', '#1F6B3C'], wwj: ['WWJ', '#FFE6D8', '#8A3A0B'],
-  house: ['500 Year House', '#ECEBE6', '#45474C'], songs: ['Songs', '#EFE3FF', '#5B2E99']
-};
 const CHECK = (n) => '<svg width="' + n + '" height="' + n + '" viewBox="0 0 24 24" fill="none" stroke="#FFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>';
 const $ = (id) => document.getElementById(id);
 const E = Dash.esc;
@@ -147,7 +139,7 @@ function toggle(k) {
 
 function row(t, s, k, isKid) {
   const on = !!data.done[k];
-  const tk = t.habit || t.project; const tag = tk && TAGS[tk];
+  const tk = t.habit || t.project; const tag = tk && (data.tags || {})[tk];
   return '<div class="' + (isKid ? 'kid' : 'row') + '"><button class="chk" type="button" data-k="' + E(k) + '" aria-pressed="' + on + '" aria-label="' + (on ? 'Mark not done: ' : 'Mark done: ') + E(t.text) + '">' + (on ? CHECK(isKid ? 11 : 14) : '') + '</button>' +
     '<span class="txt' + (on ? ' on' : '') + '">' + E(t.text) + '</span>' +
     (tag && !isKid ? '<span class="tag" style="background:' + tag[1] + ';color:' + tag[2] + '">' + E(tag[0] + (t.adds ? ' +' + t.adds : '')) + '</span>' : '') + '</div>';
