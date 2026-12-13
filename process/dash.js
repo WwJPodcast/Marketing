@@ -109,8 +109,8 @@
       if (t.project && t.adds && isDone(data, s, t.id || '')) adds[t.project] = (adds[t.project] || 0) + t.adds;
     }
     const projects = (data.projects || []).map((p) => ({ ...p, done: (p.base || 0) + (adds[p.key] || 0) }));
-      // Habits are counted above, so this row counts the day's other tasks: project work, pipeline items, one-offs.
-    const dayTasks = tasksFor(data, anyDay).filter((t) => !t.habit);
+      // Habits are counted above, so this row counts only the day's project tasks, pipeline items included.
+    const dayTasks = tasksFor(data, anyDay).filter((t) => !t.habit && t.project);
     const today = { date: anyDay, total: dayTasks.length, done: dayTasks.filter((t) => taskDone(data, anyDay, t)).length };
     return { start, dates, week: shortDate(start) + ' to ' + shortDate(dates[6]), habits, projects, today };
   }
