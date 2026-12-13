@@ -49,6 +49,20 @@
     }
     return out;
   }
+  // Added to-dos: the day keeps its own copy of the plan once something is added, so template ids (and ticks) carry over.
+  function addTask(data, s, task) {
+    data.days = data.days || {};
+    if (!data.days[s]) {
+      const base = (data.template && data.template[DOW[dow(s)]]) || [];
+      data.days[s] = base.map((t, i) => ({ ...t, id: t.id || ('t' + i) }));
+    }
+    if (!data.days[s].some((t) => t.id === task.id)) data.days[s].push(task);
+  }
+  function removeTask(data, s, id) {
+    if (data.days && data.days[s]) data.days[s] = data.days[s].filter((t) => !(t.id === id && t.added));
+    if (data.done) delete data.done[s + ':' + id];
+  }
+  function applyEdit(data, e) { if (e.op === 'add') addTask(data, e.day, e.task); else if (e.op === 'del') removeTask(data, e.day, e.id); }
   const doneKey = (s, id) => s + ':' + id;
   const isDone = (data, s, id) => !!(data.done && data.done[doneKey(s, id)]);
   // A task's tick is saved under its own date; a pipeline item carried forward keeps its due date.
@@ -150,6 +164,6 @@
       '<div style="margin-top:' + (today ? 4 : 8) + 'px;display:flex;flex-direction:column;gap:7px">' + projects + '</div></div>';
   }
 
-  const api = { PAL, DOW, addDays, dow, weekStart, todayIn, shortDate, longDate, monthKey, monthName, isPrepDay, nextPrepWeek, tasksFor, doneKey, isDone, keyFor, taskDone, setPipeline, dueDate, weekStats, blocksHTML, esc };
+  const api = { PAL, DOW, addDays, dow, weekStart, todayIn, shortDate, longDate, monthKey, monthName, isPrepDay, nextPrepWeek, tasksFor, doneKey, isDone, keyFor, taskDone, setPipeline, dueDate, applyEdit, weekStats, blocksHTML, esc };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.Dash = api;
 })(typeof window !== 'undefined' ? window : globalThis);

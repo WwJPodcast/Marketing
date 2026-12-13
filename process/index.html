@@ -46,6 +46,13 @@ h2{margin:0;font-size:18px;font-weight:700}
 .status.err{color:#B3261E}
 input{width:100%;font:16px Inter,system-ui,sans-serif;padding:12px;border:1px solid #CFCDC6;border-radius:10px;background:#FFF}
 .btn{min-height:44px;padding:0 16px;border:0;border-radius:10px;background:#1B1D21;color:#FFF;font:600 15px Inter,system-ui,sans-serif;cursor:pointer}
+.add{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 4px;border:0;border-top:1px solid #EFEEEA;background:none;width:100%;font:600 15px Inter,system-ui,sans-serif;color:#2F5FBF;cursor:pointer;text-align:left}
+.add span{width:26px;height:26px;border-radius:13px;border:2px dashed #9DB3E0;display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1}
+.addform{display:flex;flex-direction:column;gap:8px;padding:10px 4px 4px;border-top:1px solid #EFEEEA}
+.addform .two{display:flex;gap:8px}
+select{flex:1;font:16px Inter,system-ui,sans-serif;padding:11px 10px;border:1px solid #CFCDC6;border-radius:10px;background:#FFF;color:#1B1D21}
+.btn.ghost{background:#FFF;color:#1B1D21;border:1px solid #CFCDC6}
+.del{flex:none;width:32px;height:32px;border:0;background:none;color:#8A8D93;font-size:20px;line-height:1;cursor:pointer;border-radius:8px}
 .link{background:none;border:0;padding:0;font:13px Inter,system-ui,sans-serif;color:#5D6168;text-decoration:underline;cursor:pointer;align-self:flex-start;min-height:32px}
 button:focus-visible,input:focus-visible{outline:2px solid #2F6FEB;outline-offset:2px}
 </style>
@@ -71,7 +78,14 @@ button:focus-visible,input:focus-visible{outline:2px solid #2F6FEB;outline-offse
 <div class="status" id="status" role="status" aria-live="polite"></div>
 <div class="weeknav"><button class="navbtn" id="prev" type="button" aria-label="Previous week">‹</button><span id="weeklabel"></span><button class="navbtn" id="next" type="button" aria-label="Next week">›</button></div>
 <nav class="days" id="days" aria-label="Days"></nav>
-<section class="card"><div class="head"><h2 id="daytitle"></h2><span class="count" id="daycount"></span></div><div id="items"></div></section>
+<section class="card"><div class="head"><h2 id="daytitle"></h2><span class="count" id="daycount"></span></div><div id="items"></div>
+<button class="add" id="addbtn" type="button"><span aria-hidden="true">+</span>Add a to-do</button>
+<form class="addform" id="addform" hidden>
+<label for="addtext" class="count">New to-do</label>
+<input id="addtext" type="text" autocomplete="off" maxlength="120" placeholder="What needs doing?">
+<div class="two"><select id="addcat" aria-label="Project"></select><button class="btn" type="submit">Add</button></div>
+<button class="link" id="addcancel" type="button">Cancel</button>
+</form></section>
 <section class="card" id="wwj" hidden><div class="head"><h2>WWJ pipeline</h2><span class="count" id="wwjwhen"></span></div><div id="wwjitems"></div><p class="note" style="padding:8px 4px 0"><a href="../" style="color:#2F5FBF">Full pipeline status</a></p></section>
 <section class="card"><div class="head"><h2 id="goaltitle"></h2><span class="count" id="goalcount"></span></div><div id="goals"></div></section>
 <section class="card"><h2 style="font-size:16px">Coming up</h2><p class="note" id="coming"></p></section>
@@ -88,7 +102,7 @@ const CHECK = (n) => '<svg width="' + n + '" height="' + n + '" viewBox="0 0 24 
 const $ = (id) => document.getElementById(id);
 const E = Dash.esc;
 let data = null, sha = null, today = null, sel = null;
-const pending = {}; let saving = false;
+const pending = {}; const edits = []; let saving = false;
 
 const getKey = () => { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
 const setKey = (v) => { try { v ? localStorage.setItem(KEY, v) : localStorage.removeItem(KEY); } catch (e) {} };
@@ -115,20 +129,23 @@ function askKey(msg) {
   $('setup').hidden = false; if ($('setup').scrollIntoView) $('setup').scrollIntoView({ block: 'center' }); $('key').focus();
 }
 async function flush() {
-  if (saving || !Object.keys(pending).length) return;
+  if (saving || (!Object.keys(pending).length && !edits.length)) return;
   if (!getKey()) { status('Not saved yet. Paste your access key above to save.'); askKey(); return; }
   saving = true; status('Saving…');
-  const ops = { ...pending };
+  const ops = { ...pending }; const eds = edits.slice();
   try {
     for (let tries = 0; tries < 3; tries++) {
       try {
         const j = await gh('GET');
         const fresh = JSON.parse(b64dec(j.content)); fresh.done = fresh.done || {};
+        for (const e of eds) Dash.applyEdit(fresh, e);
         for (const k in ops) { if (ops[k]) fresh.done[k] = true; else delete fresh.done[k]; }
-        const n = Object.keys(ops).length;
-        const res = await gh('PUT', { message: 'Ticks: ' + n + ' change' + (n > 1 ? 's' : ''), content: b64enc(JSON.stringify(fresh, null, 1) + '\n'), sha: j.sha });
+        const n = Object.keys(ops).length + eds.length;
+        const res = await gh('PUT', { message: (eds.length ? 'To-dos and ticks: ' : 'Ticks: ') + n + ' change' + (n > 1 ? 's' : ''), content: b64enc(JSON.stringify(fresh, null, 1) + '\n'), sha: j.sha });
         sha = res.content.sha;
         for (const k in ops) if (pending[k] === ops[k]) delete pending[k];
+        edits.splice(0, eds.length);
+        for (const e of edits) Dash.applyEdit(fresh, e);
         for (const k in pending) { if (pending[k]) fresh.done[k] = true; else delete fresh.done[k]; }
         data = fresh;
         status('Saved. Your Lock Screen picture updates in a few minutes.');
@@ -140,7 +157,7 @@ async function flush() {
     else status('Couldn\u2019t save just now. Tap the item again to retry.', true);
   }
   saving = false; render();
-  if (Object.keys(pending).length) setTimeout(flush, 300);
+  if (Object.keys(pending).length || edits.length) setTimeout(flush, 300);
 }
 function toggle(k) {
   const now = !(data.done[k]);
@@ -154,6 +171,7 @@ function row(t, s, k, isKid) {
   return '<div class="' + (isKid ? 'kid' : 'row') + '"><button class="chk" type="button" data-k="' + E(k) + '" aria-pressed="' + on + '" aria-label="' + (on ? 'Mark not done: ' : 'Mark done: ') + E(t.text) + '">' + (on ? CHECK(isKid ? 11 : 14) : '') + '</button>' +
     '<span class="txt' + (on ? ' on' : '') + '">' + E(t.text) + '</span>' +
     (t.pipeline && t.dueLabel && !on ? '<span class="due' + (t.urgent || t.late ? ' urgent' : '') + '">' + E(t.late ? 'Was ' + t.dueLabel.replace(/^by /i, 'due ') : t.dueLabel) + '</span>' : '') +
+    (t.added && !isKid ? '<button class="del" type="button" data-del="' + E(t.id) + '" aria-label="Delete: ' + E(t.text) + '">\u00d7</button>' : '') +
     (tag && !isKid ? '<span class="tag" style="background:' + tag[1] + ';color:' + tag[2] + '">' + E(tag[0] + (t.adds ? ' +' + t.adds : '')) + '</span>' : '') + '</div>';
 }
 function render() {
@@ -179,12 +197,36 @@ function render() {
 
 document.addEventListener('click', (ev) => {
   const c = ev.target.closest('.chk'); if (c) return toggle(c.dataset.k);
+  const x = ev.target.closest('.del'); if (x) return delTask(x.dataset.del);
   const d = ev.target.closest('.day'); if (d) { sel = d.dataset.day; return render(); }
 });
 $('prev').onclick = () => { sel = Dash.addDays(sel, -7); render(); };
 $('next').onclick = () => { sel = Dash.addDays(sel, 7); render(); };
 $('forget').onclick = () => { setKey(null); location.reload(); };
 $('keyform').onsubmit = (ev) => { ev.preventDefault(); const v = $('key').value.trim(); if (!v) return; setKey(v); $('key').value = ''; $('setup').hidden = true; $('forget').hidden = false; if (data) flush(); else start(); };
+function edit(e) { Dash.applyEdit(data, e); edits.push(e); render(); flush(); }
+function delTask(id) {
+  const t = (data.days[sel] || []).find((x) => x.id === id); if (!t) return;
+  if (!confirm('Delete \u201c' + t.text + '\u201d?')) return;
+  delete pending[sel + ':' + id]; edit({ op: 'del', day: sel, id });
+}
+function fillCats() {
+  const tags = data.tags || {}; const habits = new Set((data.habits || []).map((h) => h.key));
+  const keys = (data.projects || []).map((p) => p.key).concat(Object.keys(tags).filter((k) => !habits.has(k)));
+  const seen = new Set();
+  $('addcat').innerHTML = '<option value="">No project</option>' + keys.filter((k) => !seen.has(k) && seen.add(k)).map((k) => {
+    const p = (data.projects || []).find((x) => x.key === k); return '<option value="' + E(k) + '">' + E(p ? p.name : (tags[k] || [k])[0]) + '</option>';
+  }).join('');
+}
+$('addbtn').onclick = () => { fillCats(); $('addbtn').hidden = true; $('addform').hidden = false; $('addtext').focus(); };
+$('addcancel').onclick = () => { $('addform').hidden = true; $('addbtn').hidden = false; $('addtext').value = ''; };
+$('addform').onsubmit = (ev) => {
+  ev.preventDefault(); const text = $('addtext').value.trim(); if (!text) return;
+  const task = { id: 'u' + Date.now().toString(36), text, added: true };
+  if ($('addcat').value) task.project = $('addcat').value;
+  $('addtext').value = ''; $('addtext').focus();
+  edit({ op: 'add', day: sel, task });
+};
 $('cancelkey').onclick = () => { $('setup').hidden = true; };
 
 // WWJ pipeline reminders come from the Marketing status page's status.json, next to this page.
