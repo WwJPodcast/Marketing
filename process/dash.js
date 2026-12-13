@@ -41,10 +41,46 @@
         out.push({ id: r.id, text: r.text, project: r.project, kids: r.kids });
       }
     }
+    // WWJ pipeline items: on their due day, and also on today while the pipeline still lists them after it.
+    for (const t of PIPE.items) {
+      if (out.some((x) => x.id === t.id)) continue;
+      const late = PIPE.today && t.due < PIPE.today && s === PIPE.today;
+      if (t.due === s || late) out.push({ ...t, late: !!late });
+    }
     return out;
   }
   const doneKey = (s, id) => s + ':' + id;
   const isDone = (data, s, id) => !!(data.done && data.done[doneKey(s, id)]);
+  // A task's tick is saved under its own date; a pipeline item carried forward keeps its due date.
+  const keyFor = (s, t) => doneKey(t.doneOn || s, t.id);
+  const taskDone = (data, s, t) => !!(data.done && data.done[keyFor(s, t)]);
+
+  // WWJ pipeline "Needs you" items from the Marketing site's status.json.
+  const PIPE = { items: [], today: null };
+  const WD = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
+  function dueDate(text, from) {
+    const t = String(text || '').toLowerCase();
+    if (/tomorrow/.test(t)) return addDays(from, 1);
+    const md = t.match(/(\d{1,2})\/(\d{1,2})(?:\/(\d{2,4}))?/);
+    if (md) {
+      let y = md[3] ? Number(md[3].length === 2 ? '20' + md[3] : md[3]) : Number(from.slice(0, 4));
+      let d = y + '-' + String(md[1]).padStart(2, '0') + '-' + String(md[2]).padStart(2, '0');
+      if (!md[3] && d < addDays(from, -60)) d = (y + 1) + d.slice(4);
+      return d;
+    }
+    const w = WD.findIndex((x) => new RegExp('\\b' + x).test(t));
+    if (w >= 0) { let d = from; while (dow(d) !== w) d = addDays(d, 1); return d; }
+    return from;
+  }
+  function hashId(str) { let h = 5381; for (const c of String(str)) h = ((h * 33) ^ c.charCodeAt(0)) >>> 0; return 'p' + h.toString(36); }
+  function setPipeline(status, today) {
+    const from = (status && status.updated ? String(status.updated).slice(0, 10) : null) || today;
+    PIPE.today = today || null;
+    PIPE.items = ((status && status.needs_you) || []).filter((n) => n && n.what).map((n) => {
+      const due = dueDate(n.due, from);
+      return { id: hashId(n.what), text: n.what, project: 'wwj', pipeline: true, due, doneOn: due, dueLabel: n.due || '', urgent: !!n.urgent };
+    });
+  }
 
   function weekStats(data, anyDay) {
     const start = weekStart(anyDay);
@@ -59,9 +95,9 @@
       if (t.project && t.adds && isDone(data, s, t.id || '')) adds[t.project] = (adds[t.project] || 0) + t.adds;
     }
     const projects = (data.projects || []).map((p) => ({ ...p, done: (p.base || 0) + (adds[p.key] || 0) }));
-    // Today's row: one block per task on the day itself, filled as each is ticked.
-    const dayTasks = tasksFor(data, anyDay);
-    const today = { date: anyDay, total: dayTasks.length, done: dayTasks.filter((t) => isDone(data, anyDay, t.id)).length };
+      // Habits are counted above, so this row counts the day's other tasks: project work, pipeline items, one-offs.
+    const dayTasks = tasksFor(data, anyDay).filter((t) => !t.habit);
+    const today = { date: anyDay, total: dayTasks.length, done: dayTasks.filter((t) => taskDone(data, anyDay, t)).length };
     return { start, dates, week: shortDate(start) + ' to ' + shortDate(dates[6]), habits, projects, today };
   }
 
@@ -114,6 +150,6 @@
       '<div style="margin-top:' + (today ? 4 : 8) + 'px;display:flex;flex-direction:column;gap:7px">' + projects + '</div></div>';
   }
 
-  const api = { PAL, DOW, addDays, dow, weekStart, todayIn, shortDate, longDate, monthKey, monthName, isPrepDay, nextPrepWeek, tasksFor, doneKey, isDone, weekStats, blocksHTML, esc };
+  const api = { PAL, DOW, addDays, dow, weekStart, todayIn, shortDate, longDate, monthKey, monthName, isPrepDay, nextPrepWeek, tasksFor, doneKey, isDone, keyFor, taskDone, setPipeline, dueDate, weekStats, blocksHTML, esc };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.Dash = api;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -153,6 +153,7 @@ function row(t, s, k, isKid) {
   const tk = t.habit || t.project; const tag = tk && (data.tags || {})[tk];
   return '<div class="' + (isKid ? 'kid' : 'row') + '"><button class="chk" type="button" data-k="' + E(k) + '" aria-pressed="' + on + '" aria-label="' + (on ? 'Mark not done: ' : 'Mark done: ') + E(t.text) + '">' + (on ? CHECK(isKid ? 11 : 14) : '') + '</button>' +
     '<span class="txt' + (on ? ' on' : '') + '">' + E(t.text) + '</span>' +
+    (t.pipeline && t.dueLabel && !on ? '<span class="due' + (t.urgent || t.late ? ' urgent' : '') + '">' + E(t.late ? 'Was ' + t.dueLabel.replace(/^by /i, 'due ') : t.dueLabel) + '</span>' : '') +
     (tag && !isKid ? '<span class="tag" style="background:' + tag[1] + ';color:' + tag[2] + '">' + E(tag[0] + (t.adds ? ' +' + t.adds : '')) + '</span>' : '') + '</div>';
 }
 function render() {
@@ -161,13 +162,13 @@ function render() {
   $('sub').textContent = 'Week of ' + Dash.longDate(st.start).replace(/^\w+, /, '');
   $('weeklabel').textContent = st.week;
   $('days').innerHTML = st.dates.map((s) => {
-    const ts = Dash.tasksFor(data, s); const n = ts.filter((t) => Dash.isDone(data, s, t.id)).length;
+    const ts = Dash.tasksFor(data, s); const n = ts.filter((t) => Dash.taskDone(data, s, t)).length;
     return '<button class="day' + (s === today ? ' today' : '') + '" type="button" data-day="' + s + '" aria-pressed="' + (s === sel) + '"><span>' + Dash.longDate(s).slice(0, 3) + '</span><b>' + Number(s.slice(8)) + '</b><small>' + n + '/' + ts.length + '</small></button>';
   }).join('');
   const ts = Dash.tasksFor(data, sel);
   $('daytitle').textContent = Dash.longDate(sel) + (sel === today ? ' (today)' : '');
-  $('daycount').textContent = ts.filter((t) => Dash.isDone(data, sel, t.id)).length + ' of ' + ts.length + ' done';
-  $('items').innerHTML = ts.length ? ts.map((t) => row(t, sel, Dash.doneKey(sel, t.id)) + (t.kids || []).map((kd) => row(kd, sel, Dash.doneKey(sel, kd.id), true)).join('')).join('') : '<p class="note" style="padding:0 4px">Nothing planned.</p>';
+  $('daycount').textContent = ts.filter((t) => Dash.taskDone(data, sel, t)).length + ' of ' + ts.length + ' done';
+  $('items').innerHTML = ts.length ? ts.map((t) => row(t, sel, Dash.keyFor(sel, t)) + (t.kids || []).map((kd) => row(kd, sel, Dash.doneKey(sel, kd.id), true)).join('')).join('') : '<p class="note" style="padding:0 4px">Nothing planned.</p>';
   const mk = Dash.monthKey(sel); const goals = ((data.months || {})[mk] || {}).goals || [];
   $('goaltitle').textContent = Dash.monthName(mk) + ' goals';
   $('goalcount').textContent = goals.filter((g) => data.done[mk + ':' + g.id]).length + ' of ' + goals.length + ' done';
@@ -189,6 +190,7 @@ $('cancelkey').onclick = () => { $('setup').hidden = true; };
 // WWJ pipeline reminders come from the Marketing status page's status.json, next to this page.
 function loadPipeline() {
   fetch('../status.json?' + Date.now(), { cache: 'no-store' }).then((r) => r.ok ? r.json() : Promise.reject(r.status)).then((S) => {
+    Dash.setPipeline(S, today); if (data) render();
     const items = S.needs_you || [];
     $('wwjwhen').textContent = S.updated_label ? 'As of ' + S.updated_label : '';
     $('wwjitems').innerHTML = items.length ? items.map((n) => '<div class="row"><span class="dot" aria-hidden="true"></span><span class="txt">' + E(n.what) + '</span>' +
