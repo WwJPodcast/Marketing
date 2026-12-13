@@ -175,7 +175,7 @@
       '<div style="display:flex;justify-content:space-between;align-items:baseline">' +
       '<div style="font-size:12px;font-weight:700;letter-spacing:0.1em;color:#9A9A9A">THIS WEEK</div>' +
       '<div style="display:flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:#9A9A9A">' + STAR('#FFC93C', 13) + '<span>' + stars + ' of ' + st.habits.length + ' goals met</span></div></div>' +
-      '<div style="display:flex;flex-direction:column;gap:7px">' + top + today + afterToday + projects + '</div></div>';
+      '<div style="display:flex;flex-direction:column;gap:5px">' + top + today + afterToday + projects + '</div></div>';
   }
 
   const api = { PAL, DOW, addDays, dow, weekStart, todayIn, shortDate, longDate, monthKey, monthName, isPrepDay, nextPrepWeek, tasksFor, doneKey, isDone, keyFor, taskDone, setPipeline, dueDate, applyEdit, weekStats, blocksHTML, esc };
