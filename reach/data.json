@@ -1,5 +1,5 @@
 {
- "updated": "Sun 12/13 2:53 AM",
+ "updated": "Sun 12/13 1:31 PM",
  "updated_date": "2026-12-13",
  "platforms": [
   {
@@ -71,7 +71,7 @@
     },
     {
      "d": "2026-12-09",
-     "v": 106,
+     "v": 102,
      "e": 15
     },
     {
@@ -208,7 +208,7 @@
     },
     {
      "d": "2026-12-04",
-     "v": 558,
+     "v": 554,
      "e": 70
     }
    ],
@@ -921,7 +921,7 @@
     },
     {
      "d": "2026-12-12",
-     "v": 0,
+     "v": 4,
      "e": 0
     }
    ],
@@ -1053,7 +1053,7 @@
     },
     {
      "d": "2026-12-06",
-     "v": 18,
+     "v": 22,
      "e": 0
     }
    ],
@@ -1136,8 +1136,8 @@
     },
     {
      "d": "2026-12-12",
-     "v": 0,
-     "e": 0
+     "v": 50,
+     "e": 1
     }
    ],
    "weekly": [
@@ -1268,8 +1268,8 @@
     },
     {
      "d": "2026-12-06",
-     "v": 350,
-     "e": 5
+     "v": 400,
+     "e": 6
     }
    ],
    "before": {
@@ -1494,17 +1494,26 @@
   }
  ],
  "notes": [
-  "YouTube split since 2026-09-15: shorts 19344 + long-form 355 of 19699 total views; 139 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
+  "YouTube split since 2026-09-15: shorts 19344 + long-form 355 of 19695 total views; 139 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 341; saved with numbers: 367",
+  "Buffer posts read: 343; saved with numbers: 370",
   "Facebook posts, last 21 days: 49 reels, 0 other videos, 0 over 90s; views known for 49 of 49, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 722 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 49 saved"
+  "posts.json: 725 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 48 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
+   {
+    "t": "2026-12-13T09:03",
+    "len": 17,
+    "v": 162,
+    "k": "reel",
+    "x": "You don't have to understand it yet. Just hear i",
+    "ty": "promo",
+    "up": false
+   },
    {
     "t": "2026-12-12T15:02",
     "len": 17,
@@ -1535,7 +1544,7 @@
    {
     "t": "2026-12-11T17:00",
     "len": 24,
-    "v": 230,
+    "v": 231,
     "k": "reel",
     "x": "Mark 12:29 (KJV) Hear Jesus here. Draw closer to",
     "ty": "hear",
@@ -1935,15 +1944,6 @@
     "k": "reel",
     "x": "John 10:11 (KJV) On today's episode of Walking w",
     "ty": "nature",
-    "up": false
-   },
-   {
-    "t": "2026-11-22T09:02",
-    "len": 13,
-    "v": 201,
-    "k": "reel",
-    "x": "No commentary. No one telling you what to think.",
-    "ty": "promo",
     "up": false
    }
   ]
@@ -2506,8 +2506,8 @@
      "types": {
       "nature": {
        "n": 38,
-       "tot": 168,
-       "med": 1
+       "tot": 170,
+       "med": 2
       },
       "hear": {
        "n": 17,
