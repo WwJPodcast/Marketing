@@ -1,6 +1,6 @@
 // Shared logic for the task page (browser) and the Lock Screen renderer (Node).
 (function (root) {
-  const PAL = ['#3DD6D0', '#FF6B5A', '#FFC93C', '#8BE36A', '#B58CFF'];
+  const PAL = ['#3DD6D0', '#FF6B5A', '#FFC93C', '#8BE36A', '#B58CFF', '#5AA9FF'];
   const TRACK = 'rgba(255,255,255,0.10)';
   const DOW = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -67,7 +67,7 @@
     (label ? 'role="img" aria-label="' + label + '"' : 'aria-hidden="true"') +
     '><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="' + fill + '"></path></svg>';
 
-  // The Blocks dashboard, 393 x 450 points.
+  // The Blocks dashboard, 393 points wide. Its height follows the rows, about 364 points for 6 habits and 3 projects.
   function blocksHTML(st) {
     const habits = st.habits.map((h, i) => {
       const color = PAL[i % PAL.length];
@@ -93,7 +93,7 @@
         '<div style="display:flex;gap:3px">' + segs + '</div></div>';
     }).join('');
     const stars = st.habits.filter((h) => h.done >= h.goal).length;
-    return '<div style="width:393px;height:450px;box-sizing:border-box;padding:20px;background:#141414;font-family:Inter,system-ui,sans-serif;color:#EDEDED;display:flex;flex-direction:column;gap:10px">' +
+    return '<div style="width:393px;box-sizing:border-box;padding:14px 20px 8px;background:#141414;font-family:Inter,system-ui,sans-serif;color:#EDEDED;display:flex;flex-direction:column;gap:10px">' +
       '<div style="display:flex;justify-content:space-between;align-items:baseline">' +
       '<div style="font-size:12px;font-weight:700;letter-spacing:0.1em;color:#9A9A9A">THIS WEEK</div>' +
       '<div style="display:flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:#9A9A9A">' + STAR('#FFC93C', 13) + '<span>' + stars + ' of ' + st.habits.length + ' goals met</span></div></div>' +
