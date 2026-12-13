@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/12 5:05 PM",
+ "updated": "Sat 12/12 9:18 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-12",
    "short": 2,
    "long": 0,
-   "short_views": 281,
+   "short_views": 450,
    "long_views": 0,
    "unknown": 0
   },
@@ -163,7 +163,7 @@
    "d": "2026-11-23",
    "short": 2,
    "long": 0,
-   "short_views": 732,
+   "short_views": 734,
    "long_views": 0,
    "unknown": 0
   },
@@ -183,7 +183,7 @@
    "at": "2026-12-12 15:02",
    "live": "2026-12-12 15:02",
    "len": 17,
-   "views": 53,
+   "views": 222,
    "src": "fb_reels_total_plays",
    "text": "This is the opposite of scrolling. Fifteen quiet minutes wit",
    "pub": true,
@@ -794,7 +794,7 @@
    "at": "2026-11-23 09:04",
    "live": "2026-11-23 09:04",
    "len": 14,
-   "views": 515,
+   "views": 517,
    "src": "fb_reels_total_plays",
    "text": "John 10:11 (KJV) On today's episode of Walking with Jesus: O",
    "pub": true,
