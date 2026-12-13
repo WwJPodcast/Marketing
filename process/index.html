@@ -38,6 +38,9 @@ h2{margin:0;font-size:18px;font-weight:700}
 .kid .txt{font-size:14px}
 .on{color:#8A8D93;text-decoration:line-through}
 .tag{flex:none;font-size:11px;font-weight:600;padding:3px 8px;border-radius:10px}
+.due{flex:none;font-size:12px;font-weight:600;padding:3px 8px;border-radius:10px;background:#E5F3EA;color:#1F6B3C}
+.due.urgent{background:#FCE4E1;color:#9A2A1F}
+.dot{flex:none;width:10px;height:10px;border-radius:5px;background:#C9A227;margin:0 8px}
 .note{margin:0;font-size:14px;line-height:21px;color:#45474C}
 .status{font-size:13px;color:#5D6168;min-height:20px}
 .status.err{color:#B3261E}
@@ -69,6 +72,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #2F6FEB;outline-offse
 <div class="weeknav"><button class="navbtn" id="prev" type="button" aria-label="Previous week">‹</button><span id="weeklabel"></span><button class="navbtn" id="next" type="button" aria-label="Next week">›</button></div>
 <nav class="days" id="days" aria-label="Days"></nav>
 <section class="card"><div class="head"><h2 id="daytitle"></h2><span class="count" id="daycount"></span></div><div id="items"></div></section>
+<section class="card" id="wwj" hidden><div class="head"><h2>WWJ pipeline</h2><span class="count" id="wwjwhen"></span></div><div id="wwjitems"></div><p class="note" style="padding:8px 4px 0"><a href="../" style="color:#2F5FBF">Full pipeline status</a></p></section>
 <section class="card"><div class="head"><h2 id="goaltitle"></h2><span class="count" id="goalcount"></span></div><div id="goals"></div></section>
 <section class="card"><h2 style="font-size:16px">Coming up</h2><p class="note" id="coming"></p></section>
 <button class="link" id="forget" type="button">Forget the access key on this phone</button>
@@ -182,12 +186,23 @@ $('forget').onclick = () => { setKey(null); location.reload(); };
 $('keyform').onsubmit = (ev) => { ev.preventDefault(); const v = $('key').value.trim(); if (!v) return; setKey(v); $('key').value = ''; $('setup').hidden = true; $('forget').hidden = false; if (data) flush(); else start(); };
 $('cancelkey').onclick = () => { $('setup').hidden = true; };
 
+// WWJ pipeline reminders come from the Marketing status page's status.json, next to this page.
+function loadPipeline() {
+  fetch('../status.json?' + Date.now(), { cache: 'no-store' }).then((r) => r.ok ? r.json() : Promise.reject(r.status)).then((S) => {
+    const items = S.needs_you || [];
+    $('wwjwhen').textContent = S.updated_label ? 'As of ' + S.updated_label : '';
+    $('wwjitems').innerHTML = items.length ? items.map((n) => '<div class="row"><span class="dot" aria-hidden="true"></span><span class="txt">' + E(n.what) + '</span>' +
+      (n.due ? '<span class="due' + (n.urgent ? ' urgent' : '') + '">' + E(n.due) + '</span>' : '') + '</div>').join('')
+      : '<p class="note" style="padding:0 4px">Nothing needs you. You\u2019re ahead.</p>';
+    $('wwj').hidden = false;
+  }).catch(() => { $('wwj').hidden = true; });
+}
 async function start() {
   $('sub').textContent = 'Loading…';
   try {
     await load();
     today = Dash.todayIn(data.timezone || 'America/Chicago'); sel = sel || today;
-    $('app').hidden = false; $('forget').hidden = !getKey(); render();
+    $('app').hidden = false; $('forget').hidden = !getKey(); render(); loadPipeline();
   } catch (e) {
     $('app').hidden = true;
     if (e.status === 401 && getKey()) { setKey(null); $('sub').textContent = 'That access key was refused.'; askKey('Paste a new access key.'); }
@@ -195,7 +210,7 @@ async function start() {
     else $('sub').textContent = e.status === 403 ? 'GitHub is busy. Try again in a few minutes.' : 'Couldn\u2019t reach GitHub. Check the connection and reload.';
   }
 }
-document.addEventListener('visibilitychange', () => { if (!document.hidden && data && !saving && !Object.keys(pending).length) load().then(() => { today = Dash.todayIn(data.timezone || 'America/Chicago'); render(); }).catch(() => {}); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden && data && !saving && !Object.keys(pending).length) load().then(() => { today = Dash.todayIn(data.timezone || 'America/Chicago'); render(); loadPipeline(); }).catch(() => {}); });
 start();
 }
 </script>
