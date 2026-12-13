@@ -109,8 +109,8 @@
       if (t.project && t.adds && isDone(data, s, t.id || '')) adds[t.project] = (adds[t.project] || 0) + t.adds;
     }
     const projects = (data.projects || []).map((p) => ({ ...p, done: (p.base || 0) + (adds[p.key] || 0) }));
-      // Habits are counted above, so this row counts only the day's project tasks, pipeline items included.
-    const dayTasks = tasksFor(data, anyDay).filter((t) => !t.habit && t.project);
+      // Habits are counted above, so this row counts the day's project tasks (pipeline items and sermon prep included) and every to-do added by hand.
+    const dayTasks = tasksFor(data, anyDay).filter((t) => !t.habit && (t.project || t.added));
     const today = { date: anyDay, total: dayTasks.length, done: dayTasks.filter((t) => taskDone(data, anyDay, t)).length };
     return { start, dates, week: shortDate(start) + ' to ' + shortDate(dates[6]), habits, projects, today };
   }
@@ -147,7 +147,7 @@
       const t = st.today, color = '#F2F2F2';
       let segs = '';
       for (let k = 0; k < t.total; k++) segs += seg(k < t.done, color, 16, 4);
-      today = row(opts.todayLabel || 'Today', segs, t.done + '/' + t.total, color, t.done >= t.total ? '#FFC93C' : '', 4);
+      today = row((opts.todayLabel || 'Today').toUpperCase(), segs, t.done + '/' + t.total, color, t.done >= t.total ? '#FFC93C' : '', 4);
     }
     const projects = st.projects.map((p, i) => {
       const color = p.color || PAL[i % PAL.length];
