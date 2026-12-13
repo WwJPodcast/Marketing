@@ -140,8 +140,8 @@
       for (let k = 0; k < h.goal; k++) segs += seg(k < h.done, color, 16, 4);
       return row(h.name, segs, h.done + '/' + h.goal, color, h.done >= h.goal ? color : '', 4);
     };
-    const top = st.habits.map((h, i) => (h.place === 'bottom' ? '' : habitRow(h, i))).join('');
-    const bottom = st.habits.map((h, i) => (h.place === 'bottom' ? habitRow(h, i) : '')).join('');
+    const top = st.habits.map((h, i) => (h.place === 'after-today' ? '' : habitRow(h, i))).join('');
+    const afterToday = st.habits.map((h, i) => (h.place === 'after-today' ? habitRow(h, i) : '')).join('');
     let today = '';
     if (st.today && st.today.total > 0) {
       const t = st.today, color = '#F2F2F2';
@@ -157,12 +157,12 @@
       return row(p.name, segs, p.done + '/' + p.total, color, p.done >= p.total ? color : '', 3);
     }).join('');
     const stars = st.habits.filter((h) => h.done >= h.goal).length;
-    // One list, no gaps: habits, Today, projects, then any habit placed at the bottom.
+    // One list, no gaps: habits, Today, any habit placed after Today, then projects.
     return '<div style="width:393px;box-sizing:border-box;padding:14px 20px 8px;background:#141414;font-family:Inter,system-ui,sans-serif;color:#EDEDED;display:flex;flex-direction:column;gap:10px">' +
       '<div style="display:flex;justify-content:space-between;align-items:baseline">' +
       '<div style="font-size:12px;font-weight:700;letter-spacing:0.1em;color:#9A9A9A">THIS WEEK</div>' +
       '<div style="display:flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:#9A9A9A">' + STAR('#FFC93C', 13) + '<span>' + stars + ' of ' + st.habits.length + ' goals met</span></div></div>' +
-      '<div style="display:flex;flex-direction:column;gap:7px">' + top + today + projects + bottom + '</div></div>';
+      '<div style="display:flex;flex-direction:column;gap:7px">' + top + today + afterToday + projects + '</div></div>';
   }
 
   const api = { PAL, DOW, addDays, dow, weekStart, todayIn, shortDate, longDate, monthKey, monthName, isPrepDay, nextPrepWeek, tasksFor, doneKey, isDone, keyFor, taskDone, setPipeline, dueDate, applyEdit, weekStats, blocksHTML, esc };
