@@ -101,7 +101,11 @@
     const dates = [0, 1, 2, 3, 4, 5, 6].map((i) => addDays(start, i));
     const habits = (data.habits || []).map((h) => ({ ...h, done: 0 }));
     for (const s of dates) for (const t of tasksFor(data, s)) {
-      if (t.habit && isDone(data, s, t.id)) { const h = habits.find((x) => x.key === t.habit); if (h) h.done++; }
+      if (t.habit && isDone(data, s, t.id)) {
+        const h = habits.find((x) => x.key === t.habit); if (!h) continue;
+        h.done++;
+        if (h.style === 'split') { h.halves = h.halves || dates.map(() => ({})); h.halves[dates.indexOf(s)][t.half === 'pm' ? 'pm' : 'am'] = true; }
+      }
     }
     // Project bars count every ticked task with a number, on any date.
     const adds = {};
@@ -137,7 +141,16 @@
     const habitRow = (h, i) => {
       const color = h.color || PAL[i % PAL.length];
       let segs = '';
-      for (let k = 0; k < h.goal; k++) segs += seg(k < h.done, color, 16, 4);
+      if (h.style === 'split') {
+        // Seven day blocks, each split: top half for the AM dose, bottom half for PM.
+        const hv = h.halves || [];
+        for (let k = 0; k < 7; k++) {
+          const d = hv[k] || {};
+          segs += '<div style="flex:1;display:flex;flex-direction:column;gap:2px">' +
+            '<div style="height:7px;border-radius:4px 4px 1px 1px;background:' + (d.am ? color : TRACK) + '"></div>' +
+            '<div style="height:7px;border-radius:1px 1px 4px 4px;background:' + (d.pm ? color : TRACK) + '"></div></div>';
+        }
+      } else for (let k = 0; k < h.goal; k++) segs += seg(k < h.done, color, 16, 4);
       return row(h.name, segs, h.done + '/' + h.goal, color, h.done >= h.goal ? color : '', 4);
     };
     const top = st.habits.map((h, i) => (h.place === 'after-today' ? '' : habitRow(h, i))).join('');
