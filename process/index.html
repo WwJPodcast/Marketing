@@ -157,7 +157,7 @@ function row(t, s, k, isKid) {
 }
 function render() {
   const st = Dash.weekStats(data, sel);
-  $('dash').innerHTML = Dash.blocksHTML(st);
+  $('dash').innerHTML = Dash.blocksHTML(st, { todayLabel: sel === today ? 'Today' : Dash.DOW[Dash.dow(sel)].replace(/^./, (c) => c.toUpperCase()) });
   $('sub').textContent = 'Week of ' + Dash.longDate(st.start).replace(/^\w+, /, '');
   $('weeklabel').textContent = st.week;
   $('days').innerHTML = st.dates.map((s) => {

@@ -59,7 +59,10 @@
       if (t.project && t.adds && isDone(data, s, t.id || '')) adds[t.project] = (adds[t.project] || 0) + t.adds;
     }
     const projects = (data.projects || []).map((p) => ({ ...p, done: (p.base || 0) + (adds[p.key] || 0) }));
-    return { start, dates, week: shortDate(start) + ' to ' + shortDate(dates[6]), habits, projects };
+    // Today's row: one block per task on the day itself, filled as each is ticked.
+    const dayTasks = tasksFor(data, anyDay);
+    const today = { date: anyDay, total: dayTasks.length, done: dayTasks.filter((t) => isDone(data, anyDay, t.id)).length };
+    return { start, dates, week: shortDate(start) + ' to ' + shortDate(dates[6]), habits, projects, today };
   }
 
   const esc = (v) => String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -68,29 +71,38 @@
     '><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="' + fill + '"></path></svg>';
 
   // The Blocks dashboard, 393 points wide. Its height follows the rows, about 364 points for 6 habits and 3 projects.
-  function blocksHTML(st) {
+  const NAME_W = 118, COUNT_W = 40;
+  function row(name, segs, count, color, star, gap) {
+    return '<div style="display:flex;align-items:center;gap:10px;height:20px">' +
+      '<div style="width:' + NAME_W + 'px;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">' + esc(name) + '</div>' +
+      '<div style="flex:1;display:flex;gap:' + gap + 'px">' + segs + '</div>' +
+      '<div style="width:' + COUNT_W + 'px;text-align:right;font-size:13px;font-weight:700;color:' + color + '">' + count + '</div>' +
+      '<div style="width:16px;height:16px;display:flex;align-items:center;justify-content:center">' + (star ? STAR(star, 16, 'Goal met') : '') + '</div></div>';
+  }
+  const seg = (on, color, h, r) => '<div style="flex:1;height:' + h + 'px;border-radius:' + r + 'px;background:' + (on ? color : TRACK) + '"></div>';
+
+  // opts.todayLabel names the day row ("Today" by default).
+  function blocksHTML(st, opts) {
+    opts = opts || {};
     const habits = st.habits.map((h, i) => {
       const color = PAL[i % PAL.length];
-      const met = h.done >= h.goal;
       let segs = '';
-      for (let k = 0; k < h.goal; k++) segs += '<div style="flex:1;height:16px;border-radius:4px;background:' + (k < h.done ? color : TRACK) + '"></div>';
-      return '<div style="display:flex;align-items:center;gap:10px;height:20px">' +
-        '<div style="width:94px;font-size:13px;font-weight:600">' + esc(h.name) + '</div>' +
-        '<div style="flex:1;display:flex;gap:4px">' + segs + '</div>' +
-        '<div style="width:34px;text-align:right;font-size:13px;font-weight:700;color:' + color + '">' + h.done + '/' + h.goal + '</div>' +
-        '<div style="width:16px;height:16px;display:flex;align-items:center;justify-content:center">' + (met ? STAR(color, 16, 'Weekly goal met') : '') + '</div></div>';
+      for (let k = 0; k < h.goal; k++) segs += seg(k < h.done, color, 16, 4);
+      return row(h.name, segs, h.done + '/' + h.goal, color, h.done >= h.goal ? color : '', 4);
     }).join('');
+    let today = '';
+    if (st.today && st.today.total > 0) {
+      const t = st.today, color = '#F2F2F2';
+      let segs = '';
+      for (let k = 0; k < t.total; k++) segs += seg(k < t.done, color, 16, 4);
+      today = row(opts.todayLabel || 'Today', segs, t.done + '/' + t.total, color, t.done >= t.total ? '#FFC93C' : '', 4);
+    }
     const projects = st.projects.map((p, i) => {
       const color = PAL[i % PAL.length];
-      const frac = Math.min(p.done / p.total, 1);
-      const filled = Math.round(frac * 10);
+      const filled = Math.round(Math.min(p.done / p.total, 1) * 10);
       let segs = '';
-      for (let k = 0; k < 10; k++) segs += '<div style="flex:1;height:10px;border-radius:2px;background:' + (k < filled ? color : TRACK) + '"></div>';
-      const right = p.status ? esc(p.status) : p.done + ' of ' + p.total;
-      return '<div style="display:flex;flex-direction:column;gap:5px">' +
-        '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px"><span style="font-size:13px;font-weight:600">' + esc(p.name) + '</span>' +
-        '<span style="font-size:12px;font-weight:600;color:' + color + '">' + right + '</span></div>' +
-        '<div style="display:flex;gap:3px">' + segs + '</div></div>';
+      for (let k = 0; k < 10; k++) segs += seg(k < filled, color, 8, 2);
+      return row(p.name, segs, p.done + '/' + p.total, color, p.done >= p.total ? color : '', 3);
     }).join('');
     const stars = st.habits.filter((h) => h.done >= h.goal).length;
     return '<div style="width:393px;box-sizing:border-box;padding:14px 20px 8px;background:#141414;font-family:Inter,system-ui,sans-serif;color:#EDEDED;display:flex;flex-direction:column;gap:10px">' +
@@ -98,8 +110,8 @@
       '<div style="font-size:12px;font-weight:700;letter-spacing:0.1em;color:#9A9A9A">THIS WEEK</div>' +
       '<div style="display:flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:#9A9A9A">' + STAR('#FFC93C', 13) + '<span>' + stars + ' of ' + st.habits.length + ' goals met</span></div></div>' +
       '<div style="display:flex;flex-direction:column;gap:7px">' + habits + '</div>' +
-      '<div style="margin-top:8px;font-size:12px;font-weight:700;letter-spacing:0.1em;color:#9A9A9A">PROJECTS</div>' +
-      '<div style="display:flex;flex-direction:column;gap:10px">' + projects + '</div></div>';
+      (today ? '<div style="margin-top:8px;padding-top:12px;border-top:1px solid rgba(255,255,255,0.08)">' + today + '</div>' : '') +
+      '<div style="margin-top:' + (today ? 4 : 8) + 'px;display:flex;flex-direction:column;gap:7px">' + projects + '</div></div>';
   }
 
   const api = { PAL, DOW, addDays, dow, weekStart, todayIn, shortDate, longDate, monthKey, monthName, isPrepDay, nextPrepWeek, tasksFor, doneKey, isDone, weekStats, blocksHTML, esc };
