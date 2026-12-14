@@ -93,7 +93,7 @@
     hint(o); after(8000);
   };
 
-  const list = [
+  const BANK = [
     { name: 'Gold star grows over the screen', run() { const o = overlay(false); o.innerHTML = '<div style="width:90px;height:90px;animation:rwStar 3.6s cubic-bezier(.2,.7,.2,1) forwards;filter:drop-shadow(0 0 18px rgba(255,201,60,.8))">' + STAR(GOLD) + '</div>'; after(3600); } },
     { name: 'Boxing glove punches the screen', run() { const o = overlay(true); o.style.animation = 'rwFade .3s ease-out, rwShake 3.2s linear';
       o.innerHTML = '<div style="position:absolute;font-size:130px;animation:rwPunch 3.2s cubic-bezier(.3,.1,.2,1) forwards">🥊</div><div class="rw-word" style="position:absolute;top:22%;color:' + GOLD + ';-webkit-text-stroke:3px #1B1D21;animation:rwPow 3.2s ease-out forwards">POW!</div>'; after(3200); } },
@@ -118,15 +118,29 @@
     { name: 'Verse card: James 1:5', run: card('If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.', 'James 1:5', 'I ask God for wisdom, and He gives it.') },
   ];
 
-  const SKEY = 'dash2027.rewards';
+  // Preview order: verse cards spread among the others.
+  const ORDER = [0, 12, 1, 2, 13, 3, 4, 14, 5, 6, 15, 7, 10, 16, 8, 11, 17, 9];
+  const list = ORDER.map((i) => BANK[i]);
+  const isVerse = (n) => /^Verse card/.test(list[n].name);
+
+  // A shuffled cycle where two verse cards never play back to back, even across a reshuffle.
+  function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+  function makeCycle(last) {
+    const verses = shuffle(list.map((_, i) => i).filter(isVerse));
+    const others = shuffle(list.map((_, i) => i).filter((i) => !isVerse(i)));
+    if (last != null && others[0] === last) others.push(others.shift());
+    // Gaps around the others: slot 0 is before the first one. Skip slot 0 when the last cycle ended on a verse card.
+    const slots = shuffle(Array.from({ length: others.length + 1 }, (_, i) => i).filter((i) => !(i === 0 && last != null && isVerse(last)))).slice(0, verses.length);
+    const out = [];
+    for (let g = 0; g <= others.length; g++) { if (slots.includes(g)) out.push(verses.pop()); if (g < others.length) out.push(others[g]); }
+    return out;
+  }
+  const SKEY = 'dash2027.rewards2';
   function nextIndex() {
     let s; try { s = JSON.parse(localStorage.getItem(SKEY) || 'null'); } catch (e) { s = null; }
     if (!s || !Array.isArray(s.order) || s.order.length !== list.length || s.i >= s.order.length) {
-      const last = s && s.order && s.order[s.order.length - 1];
-      const order = list.map((_, i) => i);
-      for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
-      if (order[0] === last) [order[0], order[1]] = [order[1], order[0]];
-      s = { order, i: 0 };
+      const last = s && Array.isArray(s.order) && s.order.length === list.length ? s.order[s.order.length - 1] : null;
+      s = { order: makeCycle(last), i: 0 };
     }
     const n = s.order[s.i]; s.i++;
     try { localStorage.setItem(SKEY, JSON.stringify(s)); } catch (e) {}
