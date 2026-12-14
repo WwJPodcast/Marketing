@@ -90,9 +90,11 @@ button:focus-visible,input:focus-visible{outline:2px solid #2F6FEB;outline-offse
 <section class="card"><div class="head"><h2 id="goaltitle"></h2><span class="count" id="goalcount"></span></div><div id="goals"></div></section>
 <section class="card"><h2 style="font-size:16px">Coming up</h2><p class="note" id="coming"></p></section>
 <button class="link" id="forget" type="button">Forget the access key on this phone</button>
+<button class="link" id="preview" type="button">Preview the day-complete rewards</button>
 </div>
 </main>
 <script src="dash.js"></script>
+<script src="rewards.js"></script>
 <script>
 {
 const REPO = 'WwJPodcast/dashboard-2027';
@@ -159,10 +161,14 @@ async function flush() {
   saving = false; render();
   if (Object.keys(pending).length || edits.length) setTimeout(flush, 300);
 }
+const dayDone = (s) => { const ts = Dash.tasksFor(data, s); return ts.length > 0 && ts.every((t) => Dash.taskDone(data, s, t)); };
 function toggle(k) {
   const now = !(data.done[k]);
+  const before = dayDone(sel);
   if (now) data.done[k] = true; else delete data.done[k];
   pending[k] = now; render(); flush();
+  // Last to-do of the day just ticked: play the next reward in the rotation.
+  if (now && !before && dayDone(sel) && window.Rewards) setTimeout(() => Rewards.next(), 250);
 }
 
 function row(t, s, k, isKid) {
@@ -203,6 +209,9 @@ document.addEventListener('click', (ev) => {
 $('prev').onclick = () => { sel = Dash.addDays(sel, -7); render(); };
 $('next').onclick = () => { sel = Dash.addDays(sel, 7); render(); };
 $('forget').onclick = () => { setKey(null); location.reload(); };
+let previewN = 0;
+$('preview').onclick = () => { const r = Rewards.play(previewN); status('Reward ' + (previewN + 1) + ' of ' + Rewards.list.length + ': ' + r.name + '. Tap the link again for the next one.'); previewN = (previewN + 1) % Rewards.list.length; };
+{ const q = new URLSearchParams(location.search).get('reward'); if (q && window.Rewards) { const n = Math.max(1, Math.min(Rewards.list.length, parseInt(q, 10) || 1)); previewN = n % Rewards.list.length; setTimeout(() => Rewards.play(n - 1), 600); } }
 $('keyform').onsubmit = (ev) => { ev.preventDefault(); const v = $('key').value.trim(); if (!v) return; setKey(v); $('key').value = ''; $('setup').hidden = true; $('forget').hidden = false; if (data) flush(); else start(); };
 function edit(e) { Dash.applyEdit(data, e); edits.push(e); render(); flush(); }
 function delTask(id) {
