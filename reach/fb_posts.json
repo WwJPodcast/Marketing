@@ -1,5 +1,5 @@
 {
- "updated": "Sun 12/13 8:39 PM",
+ "updated": "Mon 12/14 2:53 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-13",
    "short": 1,
    "long": 0,
-   "short_views": 201,
+   "short_views": 202,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-12",
    "short": 2,
    "long": 0,
-   "short_views": 452,
+   "short_views": 453,
    "long_views": 0,
    "unknown": 0
   },
@@ -27,7 +27,7 @@
    "d": "2026-12-11",
    "short": 3,
    "long": 0,
-   "short_views": 700,
+   "short_views": 701,
    "long_views": 0,
    "unknown": 0
   },
@@ -183,7 +183,7 @@
    "at": "2026-12-13 09:03",
    "live": "2026-12-13 09:03",
    "len": 17,
-   "views": 201,
+   "views": 202,
    "src": "fb_reels_total_plays",
    "text": "You don't have to understand it yet. Just hear it. \u201cMy sheep",
    "pub": true,
@@ -196,7 +196,7 @@
    "at": "2026-12-12 15:02",
    "live": "2026-12-12 15:02",
    "len": 17,
-   "views": 223,
+   "views": 224,
    "src": "fb_reels_total_plays",
    "text": "This is the opposite of scrolling. Fifteen quiet minutes wit",
    "pub": true,
@@ -222,7 +222,7 @@
    "at": "2026-12-11 19:02",
    "live": "2026-12-11 19:02",
    "len": 15,
-   "views": 258,
+   "views": 259,
    "src": "fb_reels_total_plays",
    "text": "John 12:46 (KJV) On today's episode of Walking with Jesus: E",
    "pub": true,
