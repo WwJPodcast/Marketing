@@ -1,5 +1,5 @@
 {
- "updated": "Sun 12/13 4:51 PM",
+ "updated": "Sun 12/13 8:39 PM",
  "updated_date": "2026-12-13",
  "platforms": [
   {
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-12-13T09:03",
     "len": 17,
-    "v": 177,
+    "v": 201,
     "k": "reel",
     "x": "You don't have to understand it yet. Just hear i",
     "ty": "promo",
@@ -1974,7 +1974,7 @@
    {
     "t": "2026-12-09T16:59",
     "len": 22,
-    "v": 26,
+    "v": 25,
     "k": "short",
     "x": "Luke 9:35 KJV \u2014 Hear Jesus here | Walking with Jesus",
     "wp": 108.39000000000001,
@@ -1984,7 +1984,7 @@
    {
     "t": "2026-12-09T13:59",
     "len": 13,
-    "v": 65,
+    "v": 64,
     "k": "short",
     "x": "Matthew 24:4 KJV \u2014 Ye Shall Hear of Wars and Rumours of Wars",
     "wp": 68.59,
@@ -1994,7 +1994,7 @@
    {
     "t": "2026-12-09T08:59",
     "len": 14,
-    "v": 35,
+    "v": 33,
     "k": "short",
     "x": "Matthew 24:13 KJV \u2014 Ye Shall Hear of Wars and Rumours of War",
     "wp": 84.73,
@@ -2411,12 +2411,12 @@
      "types": {
       "nature": {
        "n": 36,
-       "tot": 1401,
+       "tot": 1398,
        "med": 27
       },
       "hear": {
        "n": 12,
-       "tot": 589,
+       "tot": 588,
        "med": 41
       },
       "promo": {
