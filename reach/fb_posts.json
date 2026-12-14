@@ -1,5 +1,5 @@
 {
- "updated": "Mon 12/14 2:53 AM",
+ "updated": "Mon 12/14 1:31 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -8,10 +8,18 @@
  "errors": [],
  "days": [
   {
+   "d": "2026-12-14",
+   "short": 1,
+   "long": 0,
+   "short_views": 59,
+   "long_views": 0,
+   "unknown": 0
+  },
+  {
    "d": "2026-12-13",
    "short": 1,
    "long": 0,
-   "short_views": 202,
+   "short_views": 204,
    "long_views": 0,
    "unknown": 0
   },
@@ -35,7 +43,7 @@
    "d": "2026-12-10",
    "short": 3,
    "long": 0,
-   "short_views": 528,
+   "short_views": 529,
    "long_views": 0,
    "unknown": 0
   },
@@ -147,7 +155,7 @@
    "d": "2026-11-26",
    "short": 4,
    "long": 0,
-   "short_views": 2925,
+   "short_views": 2928,
    "long_views": 0,
    "unknown": 0
   },
@@ -169,21 +177,34 @@
   },
   {
    "d": "2026-11-23",
-   "short": 2,
+   "short": 1,
    "long": 0,
-   "short_views": 734,
+   "short_views": 217,
    "long_views": 0,
    "unknown": 0
   }
  ],
  "items": [
   {
+   "id": "29364222726570536",
+   "type": "reel",
+   "at": "2026-12-14 09:06",
+   "live": "2026-12-14 09:06",
+   "len": 14,
+   "views": 59,
+   "src": "fb_reels_total_plays",
+   "text": "John 13:17 (KJV) On today's episode of Walking with Jesus: A",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6763964},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-14T15:06:17+00",
+   "sched": null
+  },
+  {
    "id": "1176924598221223",
    "type": "reel",
    "at": "2026-12-13 09:03",
    "live": "2026-12-13 09:03",
    "len": 17,
-   "views": 202,
+   "views": 204,
    "src": "fb_reels_total_plays",
    "text": "You don't have to understand it yet. Just hear it. \u201cMy sheep",
    "pub": true,
@@ -287,7 +308,7 @@
    "at": "2026-12-10 14:03",
    "live": "2026-12-10 14:03",
    "len": 12,
-   "views": 237,
+   "views": 238,
    "src": "fb_reels_total_plays",
    "text": "Mark 13:37 (KJV) On today's episode of Walking with Jesus: I",
    "pub": true,
@@ -716,7 +737,7 @@
    "at": "2026-11-26 09:07",
    "live": "2026-11-26 09:07",
    "len": 14,
-   "views": 2296,
+   "views": 2299,
    "src": "fb_reels_total_plays",
    "text": "Luke 14:11 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -799,19 +820,6 @@
    "text": "Luke 17:17 (KJV) On today's episode of Walking with Jesus: O",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5086809},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-23T20:02:48+00",
-   "sched": null
-  },
-  {
-   "id": "2354411422036644",
-   "type": "reel",
-   "at": "2026-11-23 09:04",
-   "live": "2026-11-23 09:04",
-   "len": 14,
-   "views": 517,
-   "src": "fb_reels_total_plays",
-   "text": "John 10:11 (KJV) On today's episode of Walking with Jesus: O",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6445286},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-23T15:04:19+00",
    "sched": null
   }
  ]
