@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T02:52:02-06:00",
- "updated_label": "Mon 12/14 2:52 AM",
+ "updated": "2026-12-14T13:30:02-06:00",
+ "updated_label": "Mon 12/14 1:30 PM",
  "window_start": "2026-12-14",
  "window_days": 21,
  "goal_days": 14,
@@ -26,8 +26,8 @@
     "fix": 0
    },
    "picked": {
-    "through": "2026-12-18",
-    "count": 0
+    "through": "2027-01-08",
+    "count": 30
    },
    "holes": []
   },
@@ -40,19 +40,19 @@
    "reported": "12/14",
    "queued": {
     "through": "2026-12-16",
-    "count": 6
+    "count": 5
    },
    "ready": {
     "through": "2026-12-18",
     "count": 3
    },
    "review": {
-    "through": "2026-12-18",
-    "count": 0,
+    "through": "2027-01-08",
+    "count": 27,
     "fix": 0
    },
    "picked": {
-    "through": "2026-12-18",
+    "through": "2027-01-08",
     "count": 0
    },
    "holes": []
@@ -81,27 +81,22 @@
   }
  ],
  "buffer": {
-  "youtube": 9,
-  "instagram": 10,
-  "facebook": 10,
-  "tiktok": 10,
+  "youtube": 8,
+  "instagram": 9,
+  "facebook": 9,
+  "tiktok": 9,
   "through_label": "Thu 12/17 9 AM",
-  "posted_7d": 17
+  "posted_7d": 18
  },
  "needs_you": [
   {
-   "what": "Pick nature verses 12/21–1/4 (S4E46–S4E50)",
-   "due": "now",
-   "urgent": true
-  },
-  {
-   "what": "Pick Nature-Hear verses 12/21–1/4",
-   "due": "now",
+   "what": "Review 27 nature cards 12/21–1/8",
+   "due": "by Fri",
    "urgent": true
   }
  ],
  "waiting_on_builders": {
-  "build": 0,
+  "build": 30,
   "fix": 0
  },
  "last_run": {
