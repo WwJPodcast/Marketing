@@ -107,10 +107,10 @@
         if (h.style === 'split') { h.halves = h.halves || dates.map(() => ({})); h.halves[dates.indexOf(s)][t.half === 'pm' ? 'pm' : 'am'] = true; }
       }
     }
-    // Project bars count every ticked task with a number, on any date.
+    // Project bars count every ticked task tagged with that project, on any date: its number if it has one, else 1.
     const adds = {};
     for (const s of Object.keys(data.days || {})) for (const t of data.days[s]) {
-      if (t.project && t.adds && isDone(data, s, t.id || '')) adds[t.project] = (adds[t.project] || 0) + t.adds;
+      if (t.project && isDone(data, s, t.id || '')) adds[t.project] = (adds[t.project] || 0) + (t.adds || 1);
     }
     const projects = (data.projects || []).map((p) => ({ ...p, done: (p.base || 0) + (adds[p.key] || 0) }));
       // Habits are counted above, so this row counts the day's project tasks (pipeline items and sermon prep included) and every to-do added by hand.
