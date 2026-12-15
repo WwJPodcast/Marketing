@@ -116,7 +116,10 @@
       // Habits are counted above, so this row counts the day's project tasks (pipeline items and sermon prep included) and every to-do added by hand.
     const dayTasks = tasksFor(data, anyDay).filter((t) => !t.habit && (t.project || t.added));
     const today = { date: anyDay, total: dayTasks.length, done: dayTasks.filter((t) => taskDone(data, anyDay, t)).length };
-    return { start, dates, week: shortDate(start) + ' to ' + shortDate(dates[6]), habits, projects, today };
+    // Every to-do on the day's list, habits included, for the line at the top.
+    const allTasks = tasksFor(data, anyDay);
+    const day = { total: allTasks.length, done: allTasks.filter((t) => taskDone(data, anyDay, t)).length };
+    return { start, dates, week: shortDate(start) + ' to ' + shortDate(dates[6]), habits, projects, today, day };
   }
 
   const esc = (v) => String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -171,11 +174,16 @@
     }).join('');
     const stars = st.habits.filter((h) => h.done >= h.goal).length;
     // One list, no gaps: habits, Today, any habit placed after Today, then projects.
-    return '<div style="width:393px;box-sizing:border-box;padding:14px 20px 8px;background:#141414;font-family:Inter,system-ui,sans-serif;color:#EDEDED;display:flex;flex-direction:column;gap:10px">' +
-      '<div style="display:flex;justify-content:space-between;align-items:baseline">' +
-      '<div style="font-size:12px;font-weight:700;letter-spacing:0.1em;color:#9A9A9A">THIS WEEK</div>' +
-      '<div style="display:flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:#9A9A9A">' + STAR('#FFC93C', 13) + '<span>' + stars + ' of ' + st.habits.length + ' goals met</span></div></div>' +
-      '<div style="display:flex;flex-direction:column;gap:5px">' + top + today + afterToday + projects + '</div></div>';
+    const lbl = 'font-size:12px;font-weight:700;letter-spacing:0.1em;color:#9A9A9A';
+    const dayName = (opts.todayLabel || 'Today').toUpperCase();
+    const head = '<div style="display:flex;justify-content:space-between;align-items:baseline">' +
+      '<div style="' + lbl + '">' + esc(dayName) + '</div>' +
+      '<div style="font-size:12px;font-weight:600;color:#9A9A9A">' + st.day.done + ' of ' + st.day.total + ' tasks done</div></div>';
+    const foot = '<div style="display:flex;justify-content:space-between;align-items:baseline">' +
+      '<div style="' + lbl + '">THIS WEEK</div>' +
+      '<div style="display:flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:#9A9A9A">' + STAR('#FFC93C', 13) + '<span>' + stars + ' of ' + st.habits.length + ' goals met</span></div></div>';
+    return '<div style="width:393px;box-sizing:border-box;padding:10px 20px 6px;background:#141414;font-family:Inter,system-ui,sans-serif;color:#EDEDED;display:flex;flex-direction:column;gap:9px">' +
+      head + '<div style="display:flex;flex-direction:column;gap:5px">' + top + today + afterToday + projects + '</div>' + foot + '</div>';
   }
 
   const api = { PAL, DOW, addDays, dow, weekStart, todayIn, shortDate, longDate, monthKey, monthName, isPrepDay, nextPrepWeek, tasksFor, doneKey, isDone, keyFor, taskDone, setPipeline, dueDate, applyEdit, weekStats, blocksHTML, esc };
