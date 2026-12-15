@@ -1,5 +1,5 @@
 {
- "updated": "Mon 12/14 1:31 PM",
+ "updated": "Mon 12/14 9:35 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-14",
-   "short": 1,
+   "short": 3,
    "long": 0,
-   "short_views": 59,
+   "short_views": 401,
    "long_views": 0,
    "unknown": 0
   },
@@ -174,24 +174,42 @@
    "short_views": 250,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-11-23",
-   "short": 1,
-   "long": 0,
-   "short_views": 217,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "2181492439235742",
+   "type": "reel",
+   "at": "2026-12-14 17:03",
+   "live": "2026-12-14 17:03",
+   "len": 15,
+   "views": 168,
+   "src": "fb_reels_total_plays",
+   "text": "Matthew 10:27 (KJV) Hear Jesus here. Make hearing Jesus a da",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":2931105},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-14T23:03:23+00",
+   "sched": null
+  },
+  {
+   "id": "1726888618994289",
+   "type": "reel",
+   "at": "2026-12-14 14:04",
+   "live": "2026-12-14 14:04",
+   "len": 14,
+   "views": 158,
+   "src": "fb_reels_total_plays",
+   "text": "John 13:35 (KJV) On today's episode of Walking with Jesus: A",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":7604031},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-14T20:04:38+00",
+   "sched": null
+  },
   {
    "id": "29364222726570536",
    "type": "reel",
    "at": "2026-12-14 09:06",
    "live": "2026-12-14 09:06",
    "len": 14,
-   "views": 59,
+   "views": 75,
    "src": "fb_reels_total_plays",
    "text": "John 13:17 (KJV) On today's episode of Walking with Jesus: A",
    "pub": true,
@@ -807,19 +825,6 @@
    "text": "Luke 10:37 (KJV) On today's episode of Walking with Jesus: G",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":7233872},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-24T15:04:09+00",
-   "sched": null
-  },
-  {
-   "id": "1182752577608546",
-   "type": "reel",
-   "at": "2026-11-23 14:02",
-   "live": "2026-11-23 14:02",
-   "len": 13,
-   "views": 217,
-   "src": "fb_reels_total_plays",
-   "text": "Luke 17:17 (KJV) On today's episode of Walking with Jesus: O",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5086809},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-23T20:02:48+00",
    "sched": null
   }
  ]
