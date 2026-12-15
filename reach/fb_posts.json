@@ -1,5 +1,5 @@
 {
- "updated": "Tue 12/15 6:41 AM",
+ "updated": "Tue 12/15 1:31 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -8,10 +8,18 @@
  "errors": [],
  "days": [
   {
+   "d": "2026-12-15",
+   "short": 1,
+   "long": 0,
+   "short_views": 230,
+   "long_views": 0,
+   "unknown": 0
+  },
+  {
    "d": "2026-12-14",
    "short": 3,
    "long": 0,
-   "short_views": 416,
+   "short_views": 418,
    "long_views": 0,
    "unknown": 0
   },
@@ -35,7 +43,7 @@
    "d": "2026-12-11",
    "short": 3,
    "long": 0,
-   "short_views": 701,
+   "short_views": 702,
    "long_views": 0,
    "unknown": 0
   },
@@ -169,21 +177,34 @@
   },
   {
    "d": "2026-11-24",
-   "short": 2,
+   "short": 1,
    "long": 0,
-   "short_views": 250,
+   "short_views": 238,
    "long_views": 0,
    "unknown": 0
   }
  ],
  "items": [
   {
+   "id": "3890534264446773",
+   "type": "reel",
+   "at": "2026-12-15 09:06",
+   "live": "2026-12-15 09:06",
+   "len": 14,
+   "views": 230,
+   "src": "fb_reels_total_plays",
+   "text": "John 14:1 (KJV) On today's episode of Walking with Jesus: I ",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":3868686},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-15T15:06:24+00",
+   "sched": null
+  },
+  {
    "id": "2181492439235742",
    "type": "reel",
    "at": "2026-12-14 17:03",
    "live": "2026-12-14 17:03",
    "len": 15,
-   "views": 175,
+   "views": 177,
    "src": "fb_reels_total_plays",
    "text": "Matthew 10:27 (KJV) Hear Jesus here. Make hearing Jesus a da",
    "pub": true,
@@ -261,7 +282,7 @@
    "at": "2026-12-11 19:02",
    "live": "2026-12-11 19:02",
    "len": 15,
-   "views": 259,
+   "views": 260,
    "src": "fb_reels_total_plays",
    "text": "John 12:46 (KJV) On today's episode of Walking with Jesus: E",
    "pub": true,
@@ -812,19 +833,6 @@
    "text": "Mark 4:23 (KJV) Hear Jesus here. Make hearing Jesus a daily ",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":4953989},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-24T23:01:22+00",
-   "sched": null
-  },
-  {
-   "id": "2305268513601035",
-   "type": "reel",
-   "at": "2026-11-24 09:04",
-   "live": "2026-11-24 09:04",
-   "len": 15,
-   "views": 12,
-   "src": "fb_reels_total_plays",
-   "text": "Luke 10:37 (KJV) On today's episode of Walking with Jesus: G",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":7233872},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-24T15:04:09+00",
    "sched": null
   }
  ]
