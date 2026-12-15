@@ -1,5 +1,5 @@
 {
- "updated": "Tue 12/15 2:56 AM",
+ "updated": "Tue 12/15 6:41 AM",
  "updated_date": "2026-12-15",
  "platforms": [
   {
@@ -268,22 +268,22 @@
       {
        "d": "2026-12-08",
        "v": 43,
-       "e": 3
+       "e": 4
       },
       {
        "d": "2026-12-09",
-       "v": 103,
+       "v": 99,
        "e": 15
       },
       {
        "d": "2026-12-10",
        "v": 39,
-       "e": 2
+       "e": 3
       },
       {
        "d": "2026-12-11",
-       "v": 42,
-       "e": 10
+       "v": 45,
+       "e": 8
       },
       {
        "d": "2026-12-12",
@@ -419,7 +419,7 @@
       },
       {
        "d": "2026-12-06",
-       "v": 318,
+       "v": 317,
        "e": 47
       }
      ]
@@ -921,7 +921,7 @@
     },
     {
      "d": "2026-12-14",
-     "v": 0,
+     "v": 2,
      "e": 0
     }
    ],
@@ -1053,7 +1053,7 @@
     },
     {
      "d": "2026-12-08",
-     "v": 32,
+     "v": 34,
      "e": 0
     }
    ],
@@ -1494,12 +1494,12 @@
   }
  ],
  "notes": [
-  "YouTube split since 2026-09-15: shorts 19394 + long-form 363 of 19756 total views; 143 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
+  "YouTube split since 2026-09-15: shorts 19393 + long-form 363 of 19756 total views; 143 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 349; saved with numbers: 374",
+  "Buffer posts read: 349; saved with numbers: 377",
   "Facebook posts, last 21 days: 50 reels, 0 other videos, 0 over 90s; views known for 50 of 50, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 735 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 50 saved"
+  "posts.json: 738 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 50 saved"
  ],
  "fb_posts": {
   "long_over": 90,
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-12-14T17:03",
     "len": 15,
-    "v": 174,
+    "v": 175,
     "k": "reel",
     "x": "Matthew 10:27 (KJV) Hear Jesus here. Make hearin",
     "ty": "hear",
@@ -1634,7 +1634,7 @@
    {
     "t": "2026-12-09T14:03",
     "len": 13,
-    "v": 185,
+    "v": 187,
     "k": "reel",
     "x": "Matthew 24:4 (KJV) On today's episode of Walking",
     "ty": "nature",
@@ -2425,7 +2425,7 @@
      "types": {
       "nature": {
        "n": 41,
-       "tot": 9317,
+       "tot": 9319,
        "med": 183
       },
       "hear": {
@@ -2589,57 +2589,53 @@
   "views": 1450000
  },
  "rss": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-15",
   "downloads": {
-   "h24": 8,
-   "d7": 44,
-   "d30": 450,
-   "d30_change_pct": 94,
-   "all": 1183
+   "h24": 11,
+   "d7": 56,
+   "d30": 442,
+   "d30_change_pct": 88,
+   "all": 1279
   },
-  "ras_last3": 2,
+  "ras_last3": 6,
   "countries": [
    [
     "United States",
-    91.72
+    91.97
    ],
    [
     "Canada",
-    5.23
+    6.34
    ],
    [
-    "Japan",
-    0.65
+    "United Kingdom",
+    0.63
    ],
    [
     "South Korea",
-    0.65
-   ],
-   [
-    "Serbia",
-    0.65
+    0.63
    ],
    [
     "Other",
-    1.09
+    0.42
    ]
   ],
-  "country_count": 9,
+  "country_count": 6,
   "city_count": 53,
   "devices": [
    [
     "Mobile",
-    72.98
+    75.21
    ],
    [
     "Computer",
-    27.02
+    24.79
    ]
   ],
   "age": [
    [
     "0\u20137 days",
-    41
+    42
    ],
    [
     "8\u201330 days",
@@ -2651,62 +2647,111 @@
    ],
    [
     "90+ days",
-    29
+    30
    ]
   ],
   "top30": {
    "title": "Before Time Began",
-   "n": 84
+   "n": 87
   },
   "episodes": [
+   {
+    "code": "S04 - E42",
+    "title": "I Am the Way, the Truth, and the Life",
+    "date": "2026-12-15",
+    "dur": "13:57",
+    "n": 2
+   },
+   {
+    "code": "S04 - E41",
+    "title": "A New Commandment I Give Unto You",
+    "date": "2026-12-14",
+    "dur": "12:18",
+    "n": 5
+   },
+   {
+    "code": "S04 - E40",
+    "title": "Except a Corn of Wheat Fall Into the Ground and Die",
+    "date": "2026-12-11",
+    "dur": "14:05",
+    "n": 7
+   },
+   {
+    "code": "S04 - E39",
+    "title": "Inasmuch as Ye Have Done It Unto the Least of These",
+    "date": "2026-12-10",
+    "dur": "14:18",
+    "n": 10
+   },
+   {
+    "code": "S04 - E38",
+    "title": "Ye Shall Hear of Wars and Rumours of Wars",
+    "date": "2026-12-09",
+    "dur": "11:38",
+    "n": 9
+   },
+   {
+    "code": "S04 - E37",
+    "title": "Woe Unto You, Scribes and Pharisees",
+    "date": "2026-12-08",
+    "dur": "11:28",
+    "n": 10
+   },
+   {
+    "code": "S04 - E36",
+    "title": "Render Unto Caesar the Things Which Are Caesar's",
+    "date": "2026-12-07",
+    "dur": "10:27",
+    "n": 8
+   },
    {
     "code": "S04 - E35",
     "title": "The Stone Which the Builders Rejected",
     "date": "2026-12-04",
     "dur": "15:52",
-    "n": 3
+    "n": 11
    },
    {
     "code": "S04 - E34",
     "title": "Hosanna to the Son of David",
     "date": "2026-12-03",
     "dur": "13:57",
-    "n": 4
+    "n": 11
    },
    {
     "code": "S04 - E33",
     "title": "This Day Is Salvation Come to This House",
     "date": "2026-12-02",
     "dur": "12:53",
-    "n": 4
+    "n": 10
    },
    {
     "code": "S04 - E32",
     "title": "Lazarus, Come Forth",
     "date": "2026-12-01",
     "dur": "11:42",
-    "n": 7
+    "n": 11
    },
    {
     "code": "S04 - E31",
     "title": "With God All Things Are Possible",
     "date": "2026-11-30",
     "dur": "14:05",
-    "n": 5
+    "n": 7
    },
    {
     "code": "S04 - E30",
     "title": "A Great Gulf Fixed",
     "date": "2026-11-27",
     "dur": "14:18",
-    "n": 7
+    "n": 8
    },
    {
     "code": "S04 - E29",
     "title": "This My Son Was Dead, and Is Alive Again",
     "date": "2026-11-26",
     "dur": "13:20",
-    "n": 8
+    "n": 9
    },
    {
     "code": "S04 - E28",
@@ -2714,55 +2759,6 @@
     "date": "2026-11-25",
     "dur": "12:43",
     "n": 8
-   },
-   {
-    "code": "S04 - E27",
-    "title": "Go, and Do Thou Likewise",
-    "date": "2026-11-24",
-    "dur": "13:15",
-    "n": 8
-   },
-   {
-    "code": "S04 - E26",
-    "title": "One Thing I Know: I Was Blind, Now I See",
-    "date": "2026-11-23",
-    "dur": "13:47",
-    "n": 12
-   },
-   {
-    "code": "S04 - E25",
-    "title": "Neither Do I Condemn Thee",
-    "date": "2026-11-20",
-    "dur": "12:29",
-    "n": 14
-   },
-   {
-    "code": "S04 - E24",
-    "title": "Where Two or Three Are Gathered Together",
-    "date": "2026-11-19",
-    "dur": "10:55",
-    "n": 11
-   },
-   {
-    "code": "S04 - E23",
-    "title": "Except Ye Become as Little Children",
-    "date": "2026-11-18",
-    "dur": "14:06",
-    "n": 11
-   },
-   {
-    "code": "S04 - E22",
-    "title": "Thou Art the Christ",
-    "date": "2026-11-17",
-    "dur": "12:56",
-    "n": 12
-   },
-   {
-    "code": "S04 - E21",
-    "title": "Even the Dogs Eat of the Crumbs",
-    "date": "2026-11-16",
-    "dur": "12:25",
-    "n": 9
    }
   ],
   "note": "Read from the RSS.com dashboard in a signed-in browser. Episode counts are what the Episodes tab shows beside each episode.",
@@ -2784,6 +2780,12 @@
     "d7": 44,
     "d30": 450,
     "h24": 8
+   },
+   "2026-12-15": {
+    "all": 1279,
+    "d7": 56,
+    "d30": 442,
+    "h24": 11
    }
   },
   "daily": [
@@ -2961,13 +2963,53 @@
    ],
    [
     "2026-12-04",
-    5
+    9
+   ],
+   [
+    "2026-12-05",
+    3
+   ],
+   [
+    "2026-12-06",
+    17
+   ],
+   [
+    "2026-12-07",
+    16
+   ],
+   [
+    "2026-12-08",
+    6
+   ],
+   [
+    "2026-12-09",
+    17
+   ],
+   [
+    "2026-12-10",
+    6
+   ],
+   [
+    "2026-12-11",
+    3
+   ],
+   [
+    "2026-12-12",
+    1
+   ],
+   [
+    "2026-12-13",
+    21
+   ],
+   [
+    "2026-12-14",
+    2
    ]
   ],
   "top_posts": [
    {
     "title": "Before Time Began",
-    "n": 84,
+    "n": 87,
     "date": null,
     "posts": []
    }
