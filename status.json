@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T13:30:02-06:00",
- "updated_label": "Mon 12/14 1:30 PM",
- "window_start": "2026-12-14",
+ "updated": "2026-12-15T02:52:03-06:00",
+ "updated_label": "Tue 12/15 2:52 AM",
+ "window_start": "2026-12-15",
  "window_days": 21,
  "goal_days": 14,
  "types": [
@@ -11,23 +11,23 @@
    "rate": "5/wk",
    "per_week": 5,
    "builds": "Mon night",
-   "reported": "12/14",
+   "reported": "12/15",
    "queued": {
     "through": "2026-12-16",
-    "count": 3
+    "count": 2
    },
    "ready": {
     "through": "2026-12-18",
     "count": 2
    },
    "review": {
-    "through": "2026-12-18",
-    "count": 0,
+    "through": "2026-12-25",
+    "count": 10,
     "fix": 0
    },
    "picked": {
     "through": "2027-01-08",
-    "count": 30
+    "count": 20
    },
    "holes": []
   },
@@ -37,10 +37,10 @@
    "rate": "5–9/wk",
    "per_week": 7,
    "builds": "Mon night",
-   "reported": "12/14",
+   "reported": "12/15",
    "queued": {
     "through": "2026-12-16",
-    "count": 5
+    "count": 4
    },
    "ready": {
     "through": "2026-12-18",
@@ -63,7 +63,7 @@
    "rate": "4/wk",
    "per_week": 4,
    "builds": "Thu night",
-   "reported": "12/14",
+   "reported": "12/15",
    "queued": {
     "count": 1
    },
@@ -81,22 +81,27 @@
   }
  ],
  "buffer": {
-  "youtube": 8,
-  "instagram": 9,
-  "facebook": 9,
-  "tiktok": 9,
+  "youtube": 6,
+  "instagram": 7,
+  "facebook": 7,
+  "tiktok": 7,
   "through_label": "Thu 12/17 9 AM",
-  "posted_7d": 18
+  "posted_7d": 17
  },
  "needs_you": [
   {
    "what": "Review 27 nature cards 12/21–1/8",
    "due": "by Fri",
    "urgent": true
+  },
+  {
+   "what": "Review 10 Nature-Hear posts 12/21–25",
+   "due": "by Fri",
+   "urgent": true
   }
  ],
  "waiting_on_builders": {
-  "build": 30,
+  "build": 20,
   "fix": 0
  },
  "last_run": {
