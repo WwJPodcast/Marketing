@@ -1,5 +1,5 @@
 {
- "updated": "Mon 12/14 9:35 PM",
+ "updated": "Tue 12/15 2:53 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-14",
    "short": 3,
    "long": 0,
-   "short_views": 401,
+   "short_views": 415,
    "long_views": 0,
    "unknown": 0
   },
@@ -183,7 +183,7 @@
    "at": "2026-12-14 17:03",
    "live": "2026-12-14 17:03",
    "len": 15,
-   "views": 168,
+   "views": 174,
    "src": "fb_reels_total_plays",
    "text": "Matthew 10:27 (KJV) Hear Jesus here. Make hearing Jesus a da",
    "pub": true,
@@ -196,7 +196,7 @@
    "at": "2026-12-14 14:04",
    "live": "2026-12-14 14:04",
    "len": 14,
-   "views": 158,
+   "views": 165,
    "src": "fb_reels_total_plays",
    "text": "John 13:35 (KJV) On today's episode of Walking with Jesus: A",
    "pub": true,
@@ -209,7 +209,7 @@
    "at": "2026-12-14 09:06",
    "live": "2026-12-14 09:06",
    "len": 14,
-   "views": 75,
+   "views": 76,
    "src": "fb_reels_total_plays",
    "text": "John 13:17 (KJV) On today's episode of Walking with Jesus: A",
    "pub": true,
