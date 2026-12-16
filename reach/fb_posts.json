@@ -1,5 +1,5 @@
 {
- "updated": "Tue 12/15 1:31 PM",
+ "updated": "Tue 12/15 8:56 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-15",
-   "short": 1,
+   "short": 3,
    "long": 0,
-   "short_views": 230,
+   "short_views": 649,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-14",
    "short": 3,
    "long": 0,
-   "short_views": 418,
+   "short_views": 419,
    "long_views": 0,
    "unknown": 0
   },
@@ -163,7 +163,7 @@
    "d": "2026-11-26",
    "short": 4,
    "long": 0,
-   "short_views": 2928,
+   "short_views": 2929,
    "long_views": 0,
    "unknown": 0
   },
@@ -174,24 +174,42 @@
    "short_views": 629,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-11-24",
-   "short": 1,
-   "long": 0,
-   "short_views": 238,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "3517132301807578",
+   "type": "reel",
+   "at": "2026-12-15 17:03",
+   "live": "2026-12-15 17:03",
+   "len": 17,
+   "views": 205,
+   "src": "fb_reels_total_plays",
+   "text": "Mark 4:20 (KJV) Hear Jesus here. Make hearing Jesus a daily ",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":12924591},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-15T23:03:04+0",
+   "sched": null
+  },
+  {
+   "id": "2093599401148752",
+   "type": "reel",
+   "at": "2026-12-15 14:04",
+   "live": "2026-12-15 14:04",
+   "len": 22,
+   "views": 213,
+   "src": "fb_reels_total_plays",
+   "text": "Three Gospels tell of Jesus walking on the water. Only Matth",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":1531927},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-15T20:04:06+00",
+   "sched": null
+  },
   {
    "id": "3890534264446773",
    "type": "reel",
    "at": "2026-12-15 09:06",
    "live": "2026-12-15 09:06",
    "len": 14,
-   "views": 230,
+   "views": 231,
    "src": "fb_reels_total_plays",
    "text": "John 14:1 (KJV) On today's episode of Walking with Jesus: I ",
    "pub": true,
@@ -204,7 +222,7 @@
    "at": "2026-12-14 17:03",
    "live": "2026-12-14 17:03",
    "len": 15,
-   "views": 177,
+   "views": 178,
    "src": "fb_reels_total_plays",
    "text": "Matthew 10:27 (KJV) Hear Jesus here. Make hearing Jesus a da",
    "pub": true,
@@ -776,7 +794,7 @@
    "at": "2026-11-26 09:07",
    "live": "2026-11-26 09:07",
    "len": 14,
-   "views": 2299,
+   "views": 2300,
    "src": "fb_reels_total_plays",
    "text": "Luke 14:11 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
@@ -820,19 +838,6 @@
    "text": "Luke 12:32 (KJV) On today's episode of Walking with Jesus: E",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6858909},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-25T15:05:45+00",
-   "sched": null
-  },
-  {
-   "id": "1446309040472483",
-   "type": "reel",
-   "at": "2026-11-24 17:01",
-   "live": "2026-11-24 17:01",
-   "len": 12,
-   "views": 238,
-   "src": "fb_reels_total_plays",
-   "text": "Mark 4:23 (KJV) Hear Jesus here. Make hearing Jesus a daily ",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":4953989},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-24T23:01:22+00",
    "sched": null
   }
  ]
