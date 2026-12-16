@@ -1,5 +1,5 @@
 {
- "updated": "Wed 12/16 2:53 AM",
+ "updated": "Wed 12/16 11:57 AM",
  "updated_date": "2026-12-16",
  "platforms": [
   {
@@ -706,7 +706,7 @@
     },
     {
      "d": "2026-12-15",
-     "v": 661,
+     "v": 662,
      "e": 4
     }
    ],
@@ -838,7 +838,7 @@
     },
     {
      "d": "2026-12-09",
-     "v": 3609,
+     "v": 3610,
      "e": 47
     }
    ],
@@ -1136,7 +1136,7 @@
     },
     {
      "d": "2026-12-15",
-     "v": 0,
+     "v": 46,
      "e": 0
     }
    ],
@@ -1268,7 +1268,7 @@
     },
     {
      "d": "2026-12-09",
-     "v": 310,
+     "v": 356,
      "e": 2
     }
    ],
@@ -1497,18 +1497,27 @@
   "YouTube split since 2026-09-15: shorts 19400 + long-form 365 of 19762 total views; 145 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 355; saved with numbers: 380",
+  "Buffer posts read: 357; saved with numbers: 384",
   "Facebook posts, last 21 days: 51 reels, 0 other videos, 0 over 90s; views known for 51 of 51, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 744 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 51 saved"
+  "posts.json: 748 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 50 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
    {
+    "t": "2026-12-16T09:06",
+    "len": 14,
+    "v": 0,
+    "k": "reel",
+    "x": "John 17:17 (KJV) On today's episode of Walking w",
+    "ty": "nature",
+    "up": false
+   },
+   {
     "t": "2026-12-15T17:03",
     "len": 17,
-    "v": 205,
+    "v": 206,
     "k": "reel",
     "x": "Mark 4:20 (KJV) Hear Jesus here. Make hearing Je",
     "ty": "hear",
@@ -1517,7 +1526,7 @@
    {
     "t": "2026-12-15T14:04",
     "len": 22,
-    "v": 213,
+    "v": 214,
     "k": "reel",
     "x": "Three Gospels tell of Jesus walking on the water",
     "ty": "promo",
@@ -1526,7 +1535,7 @@
    {
     "t": "2026-12-15T09:06",
     "len": 14,
-    "v": 231,
+    "v": 232,
     "k": "reel",
     "x": "John 14:1 (KJV) On today's episode of Walking wi",
     "ty": "nature",
@@ -1952,15 +1961,6 @@
     "v": 183,
     "k": "reel",
     "x": "Luke 13:5 (KJV) On today's episode of Walking wi",
-    "ty": "nature",
-    "up": false
-   },
-   {
-    "t": "2026-11-25T09:05",
-    "len": 15,
-    "v": 262,
-    "k": "reel",
-    "x": "Luke 12:32 (KJV) On today's episode of Walking w",
     "ty": "nature",
     "up": false
    }
@@ -2534,7 +2534,7 @@
       },
       "promo": {
        "n": 19,
-       "tot": 483,
+       "tot": 484,
        "med": 20
       }
      }
