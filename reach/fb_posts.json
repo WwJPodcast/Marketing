@@ -1,5 +1,5 @@
 {
- "updated": "Tue 12/15 8:56 PM",
+ "updated": "Tue 12/15 11:13 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -19,7 +19,7 @@
    "d": "2026-12-14",
    "short": 3,
    "long": 0,
-   "short_views": 419,
+   "short_views": 421,
    "long_views": 0,
    "unknown": 0
   },
@@ -35,7 +35,7 @@
    "d": "2026-12-12",
    "short": 2,
    "long": 0,
-   "short_views": 453,
+   "short_views": 454,
    "long_views": 0,
    "unknown": 0
   },
@@ -248,7 +248,7 @@
    "at": "2026-12-14 09:06",
    "live": "2026-12-14 09:06",
    "len": 14,
-   "views": 76,
+   "views": 78,
    "src": "fb_reels_total_plays",
    "text": "John 13:17 (KJV) On today's episode of Walking with Jesus: A",
    "pub": true,
@@ -287,7 +287,7 @@
    "at": "2026-12-12 09:03",
    "live": "2026-12-12 09:03",
    "len": 12,
-   "views": 229,
+   "views": 230,
    "src": "fb_reels_total_plays",
    "text": "Do you have a daily habit that puts Jesus first? The Walking",
    "pub": true,

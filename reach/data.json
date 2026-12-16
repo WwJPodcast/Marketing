@@ -1,5 +1,5 @@
 {
- "updated": "Tue 12/15 8:56 PM",
+ "updated": "Tue 12/15 11:13 PM",
  "updated_date": "2026-12-15",
  "platforms": [
   {
@@ -1553,7 +1553,7 @@
    {
     "t": "2026-12-14T09:06",
     "len": 14,
-    "v": 76,
+    "v": 78,
     "k": "reel",
     "x": "John 13:17 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1580,7 +1580,7 @@
    {
     "t": "2026-12-12T09:03",
     "len": 12,
-    "v": 229,
+    "v": 230,
     "k": "reel",
     "x": "Do you have a daily habit that puts Jesus first?",
     "ty": "promo",
@@ -2449,7 +2449,7 @@
       },
       "promo": {
        "n": 18,
-       "tot": 3417,
+       "tot": 3418,
        "med": 209
       }
      }
