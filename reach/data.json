@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/17 11:20 AM",
+ "updated": "Thu 12/17 1:31 PM",
  "updated_date": "2026-12-17",
  "platforms": [
   {
@@ -1497,6 +1497,7 @@
   "YouTube split since 2026-09-15: shorts 19504 + long-form 370 of 19874 total views; 147 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
+  "Buffer per-post details not available, plain numbers only: HTTP 502: {\"errors\":[{\"message\":\"An unexpected error occurred\",\"path\":[\"posts\"],\"extensions\":{\"code\":\"UPSTREAM_SERVER_ERROR\",\"response\":{\"status\":502,\"statusTex",
   "Buffer posts read: 363; saved with numbers: 390",
   "Facebook posts, last 21 days: 50 reels, 0 other videos, 0 over 90s; views known for 50 of 50, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
   "posts.json: 760 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 49 saved"
@@ -1508,7 +1509,7 @@
    {
     "t": "2026-12-17T09:07",
     "len": 14,
-    "v": 27,
+    "v": 52,
     "k": "reel",
     "x": "Luke 22:48 (KJV) On today's episode of Walking w",
     "ty": "nature",
