@@ -1,51 +1,51 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-18",
  "downloads": {
-  "h24": 11,
-  "d7": 56,
-  "d30": 442,
-  "d30_change_pct": 88,
-  "all": 1279
+  "h24": 12,
+  "d7": 55,
+  "d30": 402,
+  "d30_change_pct": 37,
+  "all": 1307
  },
- "ras_last3": 6,
+ "ras_last3": 4,
  "countries": [
   [
    "United States",
-   91.97
+   92.23
   ],
   [
    "Canada",
-   6.34
+   5.83
   ],
   [
    "United Kingdom",
-   0.63
+   0.73
   ],
   [
    "South Korea",
-   0.63
+   0.73
   ],
   [
    "Other",
-   0.42
+   0.49
   ]
  ],
  "country_count": 6,
- "city_count": 53,
+ "city_count": 46,
  "devices": [
   [
    "Mobile",
-   75.21
+   71.53
   ],
   [
    "Computer",
-   24.79
+   28.47
   ]
  ],
  "age": [
   [
    "0\u20137 days",
-   42
+   43
   ],
   [
    "8\u201330 days",
@@ -53,38 +53,59 @@
   ],
   [
    "31\u201390 days",
-   13
+   14
   ],
   [
    "90+ days",
-   30
+   26
   ]
  ],
  "top30": {
   "title": "Before Time Began",
-  "n": 87
+  "n": 66
  },
  "episodes": [
+  {
+   "code": "S04 - E45",
+   "title": "And Peter Went Out, and Wept Bitterly",
+   "date": "2026-12-18",
+   "dur": "15:46",
+   "n": 3
+  },
+  {
+   "code": "S04 - E44",
+   "title": "Betrayest Thou the Son of Man With a Kiss?",
+   "date": "2026-12-17",
+   "dur": "13:11",
+   "n": 1
+  },
+  {
+   "code": "S04 - E43",
+   "title": "That They All May Be One",
+   "date": "2026-12-16",
+   "dur": "15:53",
+   "n": 0
+  },
   {
    "code": "S04 - E42",
    "title": "I Am the Way, the Truth, and the Life",
    "date": "2026-12-15",
    "dur": "13:57",
-   "n": 2
+   "n": 4
   },
   {
    "code": "S04 - E41",
    "title": "A New Commandment I Give Unto You",
    "date": "2026-12-14",
    "dur": "12:18",
-   "n": 5
+   "n": 6
   },
   {
    "code": "S04 - E40",
    "title": "Except a Corn of Wheat Fall Into the Ground and Die",
    "date": "2026-12-11",
    "dur": "14:05",
-   "n": 7
+   "n": 8
   },
   {
    "code": "S04 - E39",
@@ -112,14 +133,14 @@
    "title": "Render Unto Caesar the Things Which Are Caesar's",
    "date": "2026-12-07",
    "dur": "10:27",
-   "n": 8
+   "n": 9
   },
   {
    "code": "S04 - E35",
    "title": "The Stone Which the Builders Rejected",
    "date": "2026-12-04",
    "dur": "15:52",
-   "n": 11
+   "n": 12
   },
   {
    "code": "S04 - E34",
@@ -147,27 +168,6 @@
    "title": "With God All Things Are Possible",
    "date": "2026-11-30",
    "dur": "14:05",
-   "n": 7
-  },
-  {
-   "code": "S04 - E30",
-   "title": "A Great Gulf Fixed",
-   "date": "2026-11-27",
-   "dur": "14:18",
-   "n": 8
-  },
-  {
-   "code": "S04 - E29",
-   "title": "This My Son Was Dead, and Is Alive Again",
-   "date": "2026-11-26",
-   "dur": "13:20",
-   "n": 9
-  },
-  {
-   "code": "S04 - E28",
-   "title": "Except Ye Repent, Ye Shall All Likewise Perish",
-   "date": "2026-11-25",
-   "dur": "12:43",
    "n": 8
   }
  ],
