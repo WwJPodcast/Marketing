@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 10:55",
+ "updated": "2026-12-18 13:31",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -324,9 +324,9 @@
    "x": "Luke 6:27 (KJV) Hear Jesus here. Make hearing Jesus a daily",
    "url": "/reel/29765245579773665/",
    "age": 2,
-   "v": 224,
+   "v": 225,
    "e": 2,
-   "v1": 224,
+   "v1": 225,
    "v7": null,
    "e7": null,
    "watch": null,
@@ -18720,7 +18720,7 @@
    {
     "key": "fb/hear",
     "posts": 21,
-    "views": 8325,
+    "views": 8326,
     "engaged": 113,
     "eng_rate_pct": 1.36,
     "median_views": 218,
@@ -19108,7 +19108,7 @@
    {
     "key": "fb/2026-12-14",
     "posts": 12,
-    "views": 1987,
+    "views": 1988,
     "engaged": 9,
     "eng_rate_pct": 0.45,
     "median_views": 192.5,
@@ -19782,7 +19782,7 @@
    {
     "key": "fb/17",
     "posts": 38,
-    "views": 6348,
+    "views": 6349,
     "engaged": 44,
     "eng_rate_pct": 0.69,
     "median_views": 199.0,
