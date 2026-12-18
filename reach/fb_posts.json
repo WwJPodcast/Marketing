@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/17 1:31 PM",
+ "updated": "Fri 12/18 2:54 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-17",
-   "short": 1,
+   "short": 3,
    "long": 0,
-   "short_views": 52,
+   "short_views": 513,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-16",
    "short": 3,
    "long": 0,
-   "short_views": 396,
+   "short_views": 397,
    "long_views": 0,
    "unknown": 0
   },
@@ -35,7 +35,7 @@
    "d": "2026-12-14",
    "short": 3,
    "long": 0,
-   "short_views": 421,
+   "short_views": 422,
    "long_views": 0,
    "unknown": 0
   },
@@ -67,7 +67,7 @@
    "d": "2026-12-10",
    "short": 3,
    "long": 0,
-   "short_views": 529,
+   "short_views": 530,
    "long_views": 0,
    "unknown": 0
   },
@@ -155,7 +155,7 @@
    "d": "2026-11-29",
    "short": 1,
    "long": 0,
-   "short_views": 221,
+   "short_views": 222,
    "long_views": 0,
    "unknown": 0
   },
@@ -174,24 +174,42 @@
    "short_views": 357,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-11-26",
-   "short": 2,
-   "long": 0,
-   "short_views": 419,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "1193134143055200",
+   "type": "reel",
+   "at": "2026-12-17 17:02",
+   "live": "2026-12-17 17:02",
+   "len": 14,
+   "views": 220,
+   "src": "fb_reels_total_plays",
+   "text": "Matthew 11:4 (KJV) Hear Jesus here. Make hearing Jesus a dai",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":8091731},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-17T23:02:37+00",
+   "sched": null
+  },
+  {
+   "id": "4585998638322147",
+   "type": "reel",
+   "at": "2026-12-17 14:03",
+   "live": "2026-12-17 14:03",
+   "len": 14,
+   "views": 224,
+   "src": "fb_reels_total_plays",
+   "text": "John 18:8 (KJV) On today's episode of Walking with Jesus: Be",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":7855484},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-17T20:03:39+00",
+   "sched": null
+  },
   {
    "id": "3444943665712764",
    "type": "reel",
    "at": "2026-12-17 09:07",
    "live": "2026-12-17 09:07",
    "len": 14,
-   "views": 52,
+   "views": 69,
    "src": "fb_reels_total_plays",
    "text": "Luke 22:48 (KJV) On today's episode of Walking with Jesus: B",
    "pub": true,
@@ -204,7 +222,7 @@
    "at": "2026-12-16 17:03",
    "live": "2026-12-16 17:03",
    "len": 13,
-   "views": 223,
+   "views": 224,
    "src": "fb_reels_total_plays",
    "text": "Luke 6:27 (KJV) Hear Jesus here. Make hearing Jesus a daily ",
    "pub": true,
@@ -282,7 +300,7 @@
    "at": "2026-12-14 17:03",
    "live": "2026-12-14 17:03",
    "len": 15,
-   "views": 178,
+   "views": 179,
    "src": "fb_reels_total_plays",
    "text": "Matthew 10:27 (KJV) Hear Jesus here. Make hearing Jesus a da",
    "pub": true,
@@ -412,7 +430,7 @@
    "at": "2026-12-10 17:02",
    "live": "2026-12-10 17:02",
    "len": 24,
-   "views": 122,
+   "views": 123,
    "src": "fb_reels_total_plays",
    "text": "Mark 7:14 (KJV) Hear Jesus here. Draw closer to Him, and let",
    "pub": true,
@@ -750,7 +768,7 @@
    "at": "2026-11-29 09:02",
    "live": "2026-11-29 09:02",
    "len": 14,
-   "views": 221,
+   "views": 222,
    "src": "fb_reels_total_plays",
    "text": "Not sure where to start reading the Bible? Start with Jesus.",
    "pub": true,
@@ -807,32 +825,6 @@
    "text": "Luke 17:21 (KJV) On today's episode of Walking with Jesus: A",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":3117280},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-27T15:06:29+00",
-   "sched": null
-  },
-  {
-   "id": "1126967873275178",
-   "type": "reel",
-   "at": "2026-11-26 17:02",
-   "live": "2026-11-26 17:02",
-   "len": 12,
-   "views": 202,
-   "src": "fb_reels_total_plays",
-   "text": "Mark 4:3 (KJV) Hear Jesus here. Make hearing Jesus a daily p",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5818851},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-26T23:02:08+00",
-   "sched": null
-  },
-  {
-   "id": "1880395676310377",
-   "type": "reel",
-   "at": "2026-11-26 14:03",
-   "live": "2026-11-26 14:03",
-   "len": 13,
-   "views": 217,
-   "src": "fb_reels_total_plays",
-   "text": "Luke 14:27 (KJV) On today's episode of Walking with Jesus: T",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6287541},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-26T20:03:51+00",
    "sched": null
   }
  ]
