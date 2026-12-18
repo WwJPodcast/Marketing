@@ -1,5 +1,5 @@
 {
- "updated": "Fri 12/18 1:31 PM",
+ "updated": "Fri 12/18 4:04 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-18",
-   "short": 1,
+   "short": 2,
    "long": 0,
-   "short_views": 112,
+   "short_views": 221,
    "long_views": 0,
    "unknown": 0
   },
@@ -174,24 +174,29 @@
    "short_views": 300,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-11-27",
-   "short": 1,
-   "long": 0,
-   "short_views": 223,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "1363739912484291",
+   "type": "reel",
+   "at": "2026-12-18 14:04",
+   "live": "2026-12-18 14:04",
+   "len": 14,
+   "views": 101,
+   "src": "fb_reels_total_plays",
+   "text": "Luke 22:67 (KJV) On today's episode of Walking with Jesus: A",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":8261033},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-18T20:04:19+00",
+   "sched": null
+  },
   {
    "id": "1158041886833473",
    "type": "reel",
    "at": "2026-12-18 09:05",
    "live": "2026-12-18 09:05",
    "len": 15,
-   "views": 112,
+   "views": 120,
    "src": "fb_reels_total_plays",
    "text": "Luke 22:69 (KJV) On today's episode of Walking with Jesus: A",
    "pub": true,
@@ -820,19 +825,6 @@
    "text": "Vitamins for your body. This, for your soul. Fifteen minutes",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":776367},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-28T15:03:39+000",
-   "sched": null
-  },
-  {
-   "id": "1763225749144806",
-   "type": "reel",
-   "at": "2026-11-27 14:03",
-   "live": "2026-11-27 14:03",
-   "len": 12,
-   "views": 223,
-   "src": "fb_reels_total_plays",
-   "text": "Mark 10:9 (KJV) On today's episode of Walking with Jesus: A ",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5946835},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-27T20:03:37+00",
    "sched": null
   }
  ]
