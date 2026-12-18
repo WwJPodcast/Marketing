@@ -1,5 +1,5 @@
 {
- "updated": "Fri 12/18 7:50 AM",
+ "updated": "Fri 12/18 10:55 AM",
  "updated_date": "2026-12-18",
  "platforms": [
   {
@@ -1497,18 +1497,27 @@
   "YouTube split since 2026-09-15: shorts 19598 + long-form 403 of 20001 total views; 149 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 367; saved with numbers: 395",
+  "Buffer posts read: 369; saved with numbers: 396",
   "Facebook posts, last 21 days: 50 reels, 0 other videos, 0 over 90s; views known for 50 of 50, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 771 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 50 saved"
+  "posts.json: 772 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 49 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
    {
+    "t": "2026-12-18T09:05",
+    "len": 15,
+    "v": 27,
+    "k": "reel",
+    "x": "Luke 22:69 (KJV) On today's episode of Walking w",
+    "ty": "nature",
+    "up": false
+   },
+   {
     "t": "2026-12-17T17:02",
     "len": 14,
-    "v": 221,
+    "v": 222,
     "k": "reel",
     "x": "Matthew 11:4 (KJV) Hear Jesus here. Make hearing",
     "ty": "hear",
@@ -1943,15 +1952,6 @@
     "v": 223,
     "k": "reel",
     "x": "Mark 10:9 (KJV) On today's episode of Walking wi",
-    "ty": "nature",
-    "up": false
-   },
-   {
-    "t": "2026-11-27T09:06",
-    "len": 15,
-    "v": 134,
-    "k": "reel",
-    "x": "Luke 17:21 (KJV) On today's episode of Walking w",
     "ty": "nature",
     "up": false
    }

@@ -1,5 +1,5 @@
 {
- "updated": "Fri 12/18 7:50 AM",
+ "updated": "Fri 12/18 10:55 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -8,10 +8,18 @@
  "errors": [],
  "days": [
   {
+   "d": "2026-12-18",
+   "short": 1,
+   "long": 0,
+   "short_views": 27,
+   "long_views": 0,
+   "unknown": 0
+  },
+  {
    "d": "2026-12-17",
    "short": 3,
    "long": 0,
-   "short_views": 514,
+   "short_views": 515,
    "long_views": 0,
    "unknown": 0
   },
@@ -169,21 +177,34 @@
   },
   {
    "d": "2026-11-27",
-   "short": 2,
+   "short": 1,
    "long": 0,
-   "short_views": 357,
+   "short_views": 223,
    "long_views": 0,
    "unknown": 0
   }
  ],
  "items": [
   {
+   "id": "1158041886833473",
+   "type": "reel",
+   "at": "2026-12-18 09:05",
+   "live": "2026-12-18 09:05",
+   "len": 15,
+   "views": 27,
+   "src": "fb_reels_total_plays",
+   "text": "Luke 22:69 (KJV) On today's episode of Walking with Jesus: A",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":2629297},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-18T15:05:49+00",
+   "sched": null
+  },
+  {
    "id": "1193134143055200",
    "type": "reel",
    "at": "2026-12-17 17:02",
    "live": "2026-12-17 17:02",
    "len": 14,
-   "views": 221,
+   "views": 222,
    "src": "fb_reels_total_plays",
    "text": "Matthew 11:4 (KJV) Hear Jesus here. Make hearing Jesus a dai",
    "pub": true,
@@ -812,19 +833,6 @@
    "text": "Mark 10:9 (KJV) On today's episode of Walking with Jesus: A ",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5946835},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-27T20:03:37+00",
-   "sched": null
-  },
-  {
-   "id": "1473885488229190",
-   "type": "reel",
-   "at": "2026-11-27 09:06",
-   "live": "2026-11-27 09:06",
-   "len": 15,
-   "views": 134,
-   "src": "fb_reels_total_plays",
-   "text": "Luke 17:21 (KJV) On today's episode of Walking with Jesus: A",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":3117280},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-27T15:06:29+00",
    "sched": null
   }
  ]
