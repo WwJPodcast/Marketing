@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T02:52:03-06:00",
- "updated_label": "Sat 12/19 2:52 AM",
+ "updated": "2026-12-19T13:30:03-06:00",
+ "updated_label": "Sat 12/19 1:30 PM",
  "window_start": "2026-12-19",
  "window_days": 21,
  "goal_days": 14,
@@ -65,7 +65,7 @@
    "builds": "Thu night",
    "reported": "12/19",
    "queued": {
-    "count": 4
+    "count": 3
    },
    "ready": {
     "count": 0
@@ -82,9 +82,9 @@
  ],
  "buffer": {
   "youtube": 0,
-  "instagram": 4,
-  "facebook": 4,
-  "tiktok": 4,
+  "instagram": 3,
+  "facebook": 3,
+  "tiktok": 3,
   "through_label": "Tue 12/22 2 PM",
   "posted_7d": 18
  },
