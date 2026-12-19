@@ -1,5 +1,5 @@
 {
- "updated": "Fri 12/18 4:04 PM",
+ "updated": "Sat 12/19 2:53 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-18",
-   "short": 2,
+   "short": 3,
    "long": 0,
-   "short_views": 221,
+   "short_views": 534,
    "long_views": 0,
    "unknown": 0
   },
@@ -35,7 +35,7 @@
    "d": "2026-12-15",
    "short": 3,
    "long": 0,
-   "short_views": 653,
+   "short_views": 654,
    "long_views": 0,
    "unknown": 0
   },
@@ -99,7 +99,7 @@
    "d": "2026-12-07",
    "short": 3,
    "long": 0,
-   "short_views": 312,
+   "short_views": 313,
    "long_views": 0,
    "unknown": 0
   },
@@ -178,12 +178,25 @@
  ],
  "items": [
   {
+   "id": "2835785410186144",
+   "type": "reel",
+   "at": "2026-12-18 17:02",
+   "live": "2026-12-18 17:02",
+   "len": 26,
+   "views": 177,
+   "src": "fb_reels_total_plays",
+   "text": "John 5:25 (KJV) Hear Jesus here. Draw closer to Him, and let",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":13875516},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-18T23:02:45+0",
+   "sched": null
+  },
+  {
    "id": "1363739912484291",
    "type": "reel",
    "at": "2026-12-18 14:04",
    "live": "2026-12-18 14:04",
    "len": 14,
-   "views": 101,
+   "views": 210,
    "src": "fb_reels_total_plays",
    "text": "Luke 22:67 (KJV) On today's episode of Walking with Jesus: A",
    "pub": true,
@@ -196,7 +209,7 @@
    "at": "2026-12-18 09:05",
    "live": "2026-12-18 09:05",
    "len": 15,
-   "views": 120,
+   "views": 147,
    "src": "fb_reels_total_plays",
    "text": "Luke 22:69 (KJV) On today's episode of Walking with Jesus: A",
    "pub": true,
@@ -300,7 +313,7 @@
    "at": "2026-12-15 14:04",
    "live": "2026-12-15 14:04",
    "len": 22,
-   "views": 214,
+   "views": 215,
    "src": "fb_reels_total_plays",
    "text": "Three Gospels tell of Jesus walking on the water. Only Matth",
    "pub": true,
@@ -573,7 +586,7 @@
    "at": "2026-12-07 14:03",
    "live": "2026-12-07 14:03",
    "len": 15,
-   "views": 154,
+   "views": 155,
    "src": "fb_reels_total_plays",
    "text": "Matthew 22:37 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
