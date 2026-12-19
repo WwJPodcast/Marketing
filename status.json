@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T13:30:03-06:00",
- "updated_label": "Fri 12/18 1:30 PM",
- "window_start": "2026-12-18",
+ "updated": "2026-12-19T02:52:03-06:00",
+ "updated_label": "Sat 12/19 2:52 AM",
+ "window_start": "2026-12-19",
  "window_days": 21,
  "goal_days": 14,
  "types": [
@@ -11,13 +11,13 @@
    "rate": "5/wk",
    "per_week": 5,
    "builds": "Mon night",
-   "reported": "12/18",
+   "reported": "12/19",
    "queued": {
-    "through": "2026-12-18",
-    "count": 1
+    "through": null,
+    "count": 0
    },
    "ready": {
-    "through": "2026-12-18",
+    "through": null,
     "count": 0
    },
    "review": {
@@ -37,13 +37,13 @@
    "rate": "5–9/wk",
    "per_week": 7,
    "builds": "Mon night",
-   "reported": "12/18",
+   "reported": "12/19",
    "queued": {
-    "through": "2026-12-18",
-    "count": 1
+    "through": null,
+    "count": 0
    },
    "ready": {
-    "through": "2026-12-18",
+    "through": null,
     "count": 0
    },
    "review": {
@@ -63,7 +63,7 @@
    "rate": "4/wk",
    "per_week": 4,
    "builds": "Thu night",
-   "reported": "12/18",
+   "reported": "12/19",
    "queued": {
     "count": 4
    },
@@ -81,12 +81,12 @@
   }
  ],
  "buffer": {
-  "youtube": 2,
-  "instagram": 6,
-  "facebook": 6,
-  "tiktok": 6,
+  "youtube": 0,
+  "instagram": 4,
+  "facebook": 4,
+  "tiktok": 4,
   "through_label": "Tue 12/22 2 PM",
-  "posted_7d": 19
+  "posted_7d": 18
  },
  "needs_you": [
   {
