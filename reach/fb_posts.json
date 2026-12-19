@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/19 2:53 AM",
+ "updated": "Sat 12/19 7:14 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-18",
    "short": 3,
    "long": 0,
-   "short_views": 534,
+   "short_views": 542,
    "long_views": 0,
    "unknown": 0
   },
@@ -183,7 +183,7 @@
    "at": "2026-12-18 17:02",
    "live": "2026-12-18 17:02",
    "len": 26,
-   "views": 177,
+   "views": 185,
    "src": "fb_reels_total_plays",
    "text": "John 5:25 (KJV) Hear Jesus here. Draw closer to Him, and let",
    "pub": true,
