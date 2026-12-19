@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/19 7:14 AM",
+ "updated": "Sat 12/19 10:02 AM",
  "updated_date": "2026-12-19",
  "platforms": [
   {
@@ -1497,18 +1497,27 @@
   "YouTube split since 2026-09-15: shorts 19802 + long-form 406 of 20205 total views; 151 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 373; saved with numbers: 401",
+  "Buffer posts read: 375; saved with numbers: 402",
   "Facebook posts, last 21 days: 51 reels, 0 other videos, 0 over 90s; views known for 51 of 51, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 783 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 51 saved"
+  "posts.json: 784 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 50 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
    {
+    "t": "2026-12-19T09:05",
+    "len": 16,
+    "v": 4,
+    "k": "reel",
+    "x": "That study plan isn't gone. It's just not the fi",
+    "ty": "promo",
+    "up": false
+   },
+   {
     "t": "2026-12-18T17:02",
     "len": 26,
-    "v": 185,
+    "v": 191,
     "k": "reel",
     "x": "John 5:25 (KJV) Hear Jesus here. Draw closer to ",
     "ty": "hear",
@@ -1517,7 +1526,7 @@
    {
     "t": "2026-12-18T14:04",
     "len": 14,
-    "v": 210,
+    "v": 211,
     "k": "reel",
     "x": "Luke 22:67 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1562,7 +1571,7 @@
    {
     "t": "2026-12-16T17:03",
     "len": 13,
-    "v": 225,
+    "v": 226,
     "k": "reel",
     "x": "Luke 6:27 (KJV) Hear Jesus here. Make hearing Je",
     "ty": "hear",
@@ -1952,15 +1961,6 @@
     "v": 208,
     "k": "reel",
     "x": "You wouldn't skip a day of eating. Why skip a da",
-    "ty": "promo",
-    "up": false
-   },
-   {
-    "t": "2026-11-28T09:03",
-    "len": 14,
-    "v": 92,
-    "k": "reel",
-    "x": "Vitamins for your body. This, for your soul. Fif",
     "ty": "promo",
     "up": false
    }
@@ -2419,7 +2419,7 @@
       },
       "hear": {
        "n": 20,
-       "tot": 8104,
+       "tot": 8105,
        "med": 217
       },
       "tomorrow": {
