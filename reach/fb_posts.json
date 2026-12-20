@@ -1,5 +1,5 @@
 {
- "updated": "Sun 12/20 2:54 AM",
+ "updated": "Sun 12/20 7:17 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -27,7 +27,7 @@
    "d": "2026-12-17",
    "short": 3,
    "long": 0,
-   "short_views": 515,
+   "short_views": 516,
    "long_views": 0,
    "unknown": 0
   },
@@ -248,7 +248,7 @@
    "at": "2026-12-17 17:02",
    "live": "2026-12-17 17:02",
    "len": 14,
-   "views": 222,
+   "views": 223,
    "src": "fb_reels_total_plays",
    "text": "Matthew 11:4 (KJV) Hear Jesus here. Make hearing Jesus a dai",
    "pub": true,
