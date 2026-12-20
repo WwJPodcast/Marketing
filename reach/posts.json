@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 07:17",
+ "updated": "2026-12-20 10:19",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -19,9 +19,33 @@
  "notes": [
   "YouTube per-video: hit the 200-video cap; the least-viewed videos are left out",
   "YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0",
-  "Facebook per-post: 51 saved"
+  "Facebook per-post: 50 saved"
  ],
  "posts": [
+  {
+   "p": "tt",
+   "id": "6b25733144cf8408dad7024b",
+   "t": "2026-12-20T09:04",
+   "type": "promo",
+   "tag_by": "caption",
+   "opening": null,
+   "len": 14,
+   "x": "The entire life of Jesus can be heard in about twelve and a ",
+   "url": "https://tiktok.com/@walking.with.jesu838/video/7721402152802880782",
+   "age": 0,
+   "v": 0,
+   "e": 0,
+   "v1": null,
+   "v7": null,
+   "e7": null,
+   "watch": 0,
+   "watch_pct": null,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": null,
+   "reach": 0
+  },
   {
    "p": "ig",
    "id": "6b25732f81f4f96425dc931f",
@@ -300,9 +324,9 @@
    "x": "Luke 22:67 (KJV) On today's episode of Walking with Jesus: A",
    "url": "/reel/1363739912484291/",
    "age": 2,
-   "v": 212,
+   "v": 213,
    "e": 1,
-   "v1": 212,
+   "v1": 213,
    "v7": null,
    "e7": null,
    "watch": null,
@@ -19193,7 +19217,7 @@
    {
     "key": "fb/nature",
     "posts": 75,
-    "views": 19035,
+    "views": 19036,
     "engaged": 209,
     "eng_rate_pct": 1.1,
     "median_views": 134,
@@ -19348,11 +19372,11 @@
    },
    {
     "key": "tt/promo",
-    "posts": 28,
+    "posts": 29,
     "views": 874,
     "engaged": 39,
     "eng_rate_pct": 4.46,
-    "median_views": 16.5,
+    "median_views": 15,
     "median_views_day1": 18.0,
     "median_views_day7": 20.0,
     "with_day7": 24,
@@ -19569,7 +19593,7 @@
    {
     "key": "fb/2026-12-14",
     "posts": 17,
-    "views": 2865,
+    "views": 2866,
     "engaged": 21,
     "eng_rate_pct": 0.73,
     "median_views": 206,
@@ -19952,15 +19976,15 @@
    },
    {
     "key": "tt/2026-12-14",
-    "posts": 17,
+    "posts": 18,
     "views": 225,
     "engaged": 1,
     "eng_rate_pct": 0.44,
-    "median_views": 11,
+    "median_views": 11.0,
     "median_views_day1": 14,
     "median_views_day7": null,
     "with_day7": 0,
-    "median_watch_s": 3.6
+    "median_watch_s": 3.5
    },
    {
     "key": "yt/2026-09-14",
@@ -20207,11 +20231,11 @@
    {
     "key": "fb/14",
     "posts": 39,
-    "views": 16752,
+    "views": 16753,
     "engaged": 168,
     "eng_rate_pct": 1.0,
     "median_views": 183,
-    "median_views_day1": 213.0,
+    "median_views_day1": 213.5,
     "median_views_day7": 204,
     "with_day7": 25,
     "median_watch_s": null
@@ -20482,15 +20506,15 @@
    },
    {
     "key": "tt/09",
-    "posts": 50,
+    "posts": 51,
     "views": 1191,
     "engaged": 73,
     "eng_rate_pct": 6.13,
-    "median_views": 12.5,
+    "median_views": 12,
     "median_views_day1": 13,
     "median_views_day7": 13,
     "with_day7": 43,
-    "median_watch_s": 2.8
+    "median_watch_s": 2.7
    },
    {
     "key": "tt/11",
