@@ -1,5 +1,5 @@
 {
- "updated": "Sun 12/20 10:19 AM",
+ "updated": "Sun 12/20 1:32 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-20",
    "short": 1,
    "long": 0,
-   "short_views": 7,
+   "short_views": 77,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-19",
    "short": 2,
    "long": 0,
-   "short_views": 293,
+   "short_views": 294,
    "long_views": 0,
    "unknown": 0
   },
@@ -183,7 +183,7 @@
    "at": "2026-12-20 09:03",
    "live": "2026-12-20 09:03",
    "len": 14,
-   "views": 7,
+   "views": 77,
    "src": "fb_reels_total_plays",
    "text": "The entire life of Jesus can be heard in about twelve and a ",
    "pub": true,
@@ -196,7 +196,7 @@
    "at": "2026-12-19 15:01",
    "live": "2026-12-19 15:01",
    "len": 14,
-   "views": 210,
+   "views": 211,
    "src": "fb_reels_total_plays",
    "text": "Five days, not seven. On purpose. Life happens \u2014 this was bu",
    "pub": true,

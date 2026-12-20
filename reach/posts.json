@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 10:19",
+ "updated": "2026-12-20 13:32",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -105,7 +105,7 @@
    "x": "Five days, not seven. On purpose. Life happens \u2014 this was bu",
    "url": "/reel/1178935034511536/",
    "age": 1,
-   "v": 210,
+   "v": 211,
    "e": 0,
    "v1": null,
    "v7": null,
@@ -19229,7 +19229,7 @@
    {
     "key": "fb/promo",
     "posts": 34,
-    "views": 5504,
+    "views": 5505,
     "engaged": 34,
     "eng_rate_pct": 0.62,
     "median_views": 204.0,
@@ -19593,7 +19593,7 @@
    {
     "key": "fb/2026-12-14",
     "posts": 17,
-    "views": 2866,
+    "views": 2867,
     "engaged": 21,
     "eng_rate_pct": 0.73,
     "median_views": 206,
@@ -20243,7 +20243,7 @@
    {
     "key": "fb/15",
     "posts": 8,
-    "views": 1867,
+    "views": 1868,
     "engaged": 8,
     "eng_rate_pct": 0.43,
     "median_views": 240.0,
