@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/19 1:31 PM",
+ "updated": "Sun 12/20 2:54 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-19",
-   "short": 1,
+   "short": 2,
    "long": 0,
-   "short_views": 61,
+   "short_views": 293,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-18",
    "short": 3,
    "long": 0,
-   "short_views": 566,
+   "short_views": 581,
    "long_views": 0,
    "unknown": 0
   },
@@ -174,24 +174,29 @@
    "short_views": 222,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-11-28",
-   "short": 1,
-   "long": 0,
-   "short_views": 208,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "1178935034511536",
+   "type": "reel",
+   "at": "2026-12-19 15:01",
+   "live": "2026-12-19 15:01",
+   "len": 14,
+   "views": 210,
+   "src": "fb_reels_total_plays",
+   "text": "Five days, not seven. On purpose. Life happens \u2014 this was bu",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":1276094},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-19T21:01:58+00",
+   "sched": null
+  },
   {
    "id": "1229526822970518",
    "type": "reel",
    "at": "2026-12-19 09:05",
    "live": "2026-12-19 09:05",
    "len": 16,
-   "views": 61,
+   "views": 83,
    "src": "fb_reels_total_plays",
    "text": "That study plan isn't gone. It's just not the first step any",
    "pub": true,
@@ -204,7 +209,7 @@
    "at": "2026-12-18 17:02",
    "live": "2026-12-18 17:02",
    "len": 26,
-   "views": 206,
+   "views": 220,
    "src": "fb_reels_total_plays",
    "text": "John 5:25 (KJV) Hear Jesus here. Draw closer to Him, and let",
    "pub": true,
@@ -230,7 +235,7 @@
    "at": "2026-12-18 09:05",
    "live": "2026-12-18 09:05",
    "len": 15,
-   "views": 148,
+   "views": 149,
    "src": "fb_reels_total_plays",
    "text": "Luke 22:69 (KJV) On today's episode of Walking with Jesus: A",
    "pub": true,
@@ -833,19 +838,6 @@
    "text": "Not sure where to start reading the Bible? Start with Jesus.",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":793433},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-29T15:02:32+000",
-   "sched": null
-  },
-  {
-   "id": "2027669297911884",
-   "type": "reel",
-   "at": "2026-11-28 15:01",
-   "live": "2026-11-28 15:01",
-   "len": 19,
-   "views": 208,
-   "src": "fb_reels_total_plays",
-   "text": "You wouldn't skip a day of eating. Why skip a day with Jesus",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":1159945},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-28T21:01:17+00",
    "sched": null
   }
  ]
