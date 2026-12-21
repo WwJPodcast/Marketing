@@ -1,5 +1,5 @@
 {
- "updated": "Mon 12/21 2:52 AM",
+ "updated": "Mon 12/21 10:51 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -7,6 +7,14 @@
  },
  "errors": [],
  "days": [
+  {
+   "d": "2026-12-21",
+   "short": 1,
+   "long": 0,
+   "short_views": 27,
+   "long_views": 0,
+   "unknown": 0
+  },
   {
    "d": "2026-12-20",
    "short": 1,
@@ -83,7 +91,7 @@
    "d": "2026-12-11",
    "short": 3,
    "long": 0,
-   "short_views": 702,
+   "short_views": 709,
    "long_views": 0,
    "unknown": 0
   },
@@ -123,7 +131,7 @@
    "d": "2026-12-06",
    "short": 2,
    "long": 0,
-   "short_views": 462,
+   "short_views": 463,
    "long_views": 0,
    "unknown": 0
   },
@@ -177,6 +185,19 @@
   }
  ],
  "items": [
+  {
+   "id": "3840480132756480",
+   "type": "reel",
+   "at": "2026-12-21 09:04",
+   "live": "2026-12-21 09:04",
+   "len": 16,
+   "views": 27,
+   "src": "fb_reels_total_plays",
+   "text": "Luke 23:28 (KJV) On today's episode of Walking with Jesus: B",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":4206737},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-21T15:04:24+00",
+   "sched": null
+  },
   {
    "id": "1695950188649299",
    "type": "reel",
@@ -456,7 +477,7 @@
    "at": "2026-12-11 19:02",
    "live": "2026-12-11 19:02",
    "len": 15,
-   "views": 260,
+   "views": 265,
    "src": "fb_reels_total_plays",
    "text": "John 12:46 (KJV) On today's episode of Walking with Jesus: E",
    "pub": true,
@@ -469,7 +490,7 @@
    "at": "2026-12-11 17:00",
    "live": "2026-12-11 17:00",
    "len": 24,
-   "views": 231,
+   "views": 233,
    "src": "fb_reels_total_plays",
    "text": "Mark 12:29 (KJV) Hear Jesus here. Draw closer to Him, and le",
    "pub": true,
@@ -651,7 +672,7 @@
    "at": "2026-12-06 09:02",
    "live": "2026-12-06 09:02",
    "len": 18,
-   "views": 218,
+   "views": 219,
    "src": "fb_reels_total_plays",
    "text": "Why are there four Gospels? Hear them as one. Matthew, Mark,",
    "pub": true,

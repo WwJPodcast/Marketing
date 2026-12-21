@@ -1,5 +1,5 @@
 {
- "updated": "Mon 12/21 2:52 AM",
+ "updated": "Mon 12/21 10:51 AM",
  "updated_date": "2026-12-21",
  "platforms": [
   {
@@ -1136,7 +1136,7 @@
     },
     {
      "d": "2026-12-20",
-     "v": 0,
+     "v": 8,
      "e": 0
     }
    ],
@@ -1268,7 +1268,7 @@
     },
     {
      "d": "2026-12-14",
-     "v": 231,
+     "v": 239,
      "e": 2
     }
    ],
@@ -1497,14 +1497,23 @@
   "YouTube split since 2026-09-15: shorts 20215 + long-form 422 of 20637 total views; 155 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 379; saved with numbers: 407",
-  "Facebook posts, last 21 days: 51 reels, 0 other videos, 0 over 90s; views known for 51 of 51, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 798 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 51 saved"
+  "Buffer posts read: 381; saved with numbers: 408",
+  "Facebook posts, last 21 days: 52 reels, 0 other videos, 0 over 90s; views known for 52 of 52, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 799 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 51 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
+   {
+    "t": "2026-12-21T09:04",
+    "len": 16,
+    "v": 27,
+    "k": "reel",
+    "x": "Luke 23:28 (KJV) On today's episode of Walking w",
+    "ty": "nature",
+    "up": false
+   },
    {
     "t": "2026-12-20T09:03",
     "len": 14,
@@ -1697,7 +1706,7 @@
    {
     "t": "2026-12-11T19:02",
     "len": 15,
-    "v": 260,
+    "v": 265,
     "k": "reel",
     "x": "John 12:46 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1706,7 +1715,7 @@
    {
     "t": "2026-12-11T17:00",
     "len": 24,
-    "v": 231,
+    "v": 233,
     "k": "reel",
     "x": "Mark 12:29 (KJV) Hear Jesus here. Draw closer to",
     "ty": "hear",
@@ -1832,7 +1841,7 @@
    {
     "t": "2026-12-06T09:02",
     "len": 18,
-    "v": 218,
+    "v": 219,
     "k": "reel",
     "x": "Why are there four Gospels? Hear them as one. Ma",
     "ty": "promo",
@@ -2454,12 +2463,12 @@
      "types": {
       "nature": {
        "n": 50,
-       "tot": 10630,
+       "tot": 10635,
        "med": 174
       },
       "hear": {
        "n": 22,
-       "tot": 8548,
+       "tot": 8550,
        "med": 219
       },
       "tomorrow": {
@@ -2469,7 +2478,7 @@
       },
       "promo": {
        "n": 20,
-       "tot": 3838,
+       "tot": 3839,
        "med": 209
       }
      }
