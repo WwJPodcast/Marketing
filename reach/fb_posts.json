@@ -1,5 +1,5 @@
 {
- "updated": "Mon 12/21 10:51 AM",
+ "updated": "Mon 12/21 1:31 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-21",
    "short": 1,
    "long": 0,
-   "short_views": 27,
+   "short_views": 70,
    "long_views": 0,
    "unknown": 0
   },
@@ -91,7 +91,7 @@
    "d": "2026-12-11",
    "short": 3,
    "long": 0,
-   "short_views": 709,
+   "short_views": 712,
    "long_views": 0,
    "unknown": 0
   },
@@ -191,7 +191,7 @@
    "at": "2026-12-21 09:04",
    "live": "2026-12-21 09:04",
    "len": 16,
-   "views": 27,
+   "views": 70,
    "src": "fb_reels_total_plays",
    "text": "Luke 23:28 (KJV) On today's episode of Walking with Jesus: B",
    "pub": true,
@@ -490,7 +490,7 @@
    "at": "2026-12-11 17:00",
    "live": "2026-12-11 17:00",
    "len": 24,
-   "views": 233,
+   "views": 236,
    "src": "fb_reels_total_plays",
    "text": "Mark 12:29 (KJV) Hear Jesus here. Draw closer to Him, and le",
    "pub": true,

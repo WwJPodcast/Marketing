@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 10:51",
+ "updated": "2026-12-21 13:31",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -2023,7 +2023,7 @@
    "x": "Mark 12:29 (KJV) Hear Jesus here. Draw closer to Him, and le",
    "url": "/reel/1458589293149461/",
    "age": 10,
-   "v": 233,
+   "v": 236,
    "e": 2,
    "v1": 231,
    "v7": 231,
@@ -19374,9 +19374,9 @@
    {
     "key": "fb/hear",
     "posts": 22,
-    "views": 8550,
+    "views": 8553,
     "engaged": 121,
-    "eng_rate_pct": 1.42,
+    "eng_rate_pct": 1.41,
     "median_views": 219.0,
     "median_views_day1": 219.0,
     "median_views_day7": 218,
@@ -19750,7 +19750,7 @@
    {
     "key": "fb/2026-12-07",
     "posts": 17,
-    "views": 3183,
+    "views": 3186,
     "engaged": 42,
     "eng_rate_pct": 1.32,
     "median_views": 204,
@@ -20448,7 +20448,7 @@
    {
     "key": "fb/17",
     "posts": 39,
-    "views": 6573,
+    "views": 6576,
     "engaged": 52,
     "eng_rate_pct": 0.79,
     "median_views": 202,

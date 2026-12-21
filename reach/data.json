@@ -1,5 +1,5 @@
 {
- "updated": "Mon 12/21 10:51 AM",
+ "updated": "Mon 12/21 1:31 PM",
  "updated_date": "2026-12-21",
  "platforms": [
   {
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-12-21T09:04",
     "len": 16,
-    "v": 27,
+    "v": 70,
     "k": "reel",
     "x": "Luke 23:28 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1715,7 +1715,7 @@
    {
     "t": "2026-12-11T17:00",
     "len": 24,
-    "v": 233,
+    "v": 236,
     "k": "reel",
     "x": "Mark 12:29 (KJV) Hear Jesus here. Draw closer to",
     "ty": "hear",
@@ -2468,7 +2468,7 @@
       },
       "hear": {
        "n": 22,
-       "tot": 8550,
+       "tot": 8553,
        "med": 219
       },
       "tomorrow": {
