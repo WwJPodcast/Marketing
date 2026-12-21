@@ -1,5 +1,5 @@
 {
- "updated": "Sun 12/20 1:32 PM",
+ "updated": "Mon 12/21 2:52 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-20",
    "short": 1,
    "long": 0,
-   "short_views": 77,
+   "short_views": 95,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-19",
    "short": 2,
    "long": 0,
-   "short_views": 294,
+   "short_views": 297,
    "long_views": 0,
    "unknown": 0
   },
@@ -91,7 +91,7 @@
    "d": "2026-12-10",
    "short": 3,
    "long": 0,
-   "short_views": 530,
+   "short_views": 531,
    "long_views": 0,
    "unknown": 0
   },
@@ -155,7 +155,7 @@
    "d": "2026-12-02",
    "short": 3,
    "long": 0,
-   "short_views": 1167,
+   "short_views": 1168,
    "long_views": 0,
    "unknown": 0
   },
@@ -183,7 +183,7 @@
    "at": "2026-12-20 09:03",
    "live": "2026-12-20 09:03",
    "len": 14,
-   "views": 77,
+   "views": 95,
    "src": "fb_reels_total_plays",
    "text": "The entire life of Jesus can be heard in about twelve and a ",
    "pub": true,
@@ -196,7 +196,7 @@
    "at": "2026-12-19 15:01",
    "live": "2026-12-19 15:01",
    "len": 14,
-   "views": 211,
+   "views": 214,
    "src": "fb_reels_total_plays",
    "text": "Five days, not seven. On purpose. Life happens \u2014 this was bu",
    "pub": true,
@@ -521,7 +521,7 @@
    "at": "2026-12-10 14:03",
    "live": "2026-12-10 14:03",
    "len": 12,
-   "views": 238,
+   "views": 239,
    "src": "fb_reels_total_plays",
    "text": "Mark 13:37 (KJV) On today's episode of Walking with Jesus: I",
    "pub": true,
@@ -781,7 +781,7 @@
    "at": "2026-12-02 19:01",
    "live": "2026-12-02 19:01",
    "len": 15,
-   "views": 791,
+   "views": 792,
    "src": "fb_reels_total_plays",
    "text": "Luke 19:10 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
