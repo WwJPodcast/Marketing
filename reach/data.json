@@ -1,5 +1,5 @@
 {
- "updated": "Tue 12/22 8:59 AM",
+ "updated": "Tue 12/22 12:15 PM",
  "updated_date": "2026-12-22",
  "platforms": [
   {
@@ -1497,18 +1497,27 @@
   "YouTube split since 2026-09-15: shorts 20250 + long-form 439 of 20689 total views; 157 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 385; saved with numbers: 413",
-  "Facebook posts, last 21 days: 53 reels, 0 other videos, 0 over 90s; views known for 53 of 53, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 807 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 53 saved"
+  "Buffer posts read: 387; saved with numbers: 414",
+  "Facebook posts, last 21 days: 54 reels, 0 other videos, 0 over 90s; views known for 54 of 54, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 808 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 53 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
    {
+    "t": "2026-12-22T09:04",
+    "len": 16,
+    "v": 145,
+    "k": "reel",
+    "x": "Luke 23:34 (KJV) On today's episode of Walking w",
+    "ty": "nature",
+    "up": false
+   },
+   {
     "t": "2026-12-21T17:02",
     "len": 23,
-    "v": 265,
+    "v": 267,
     "k": "reel",
     "x": "Matthew 13:43 (KJV) Hear Jesus here. Draw closer",
     "ty": "hear",
@@ -1571,7 +1580,7 @@
    {
     "t": "2026-12-18T14:04",
     "len": 14,
-    "v": 214,
+    "v": 215,
     "k": "reel",
     "x": "Luke 22:67 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -2452,7 +2461,7 @@
      "types": {
       "nature": {
        "n": 50,
-       "tot": 10637,
+       "tot": 10638,
        "med": 174
       },
       "hear": {
