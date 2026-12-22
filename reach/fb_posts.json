@@ -1,5 +1,5 @@
 {
- "updated": "Mon 12/21 2:26 PM",
+ "updated": "Tue 12/22 8:59 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-21",
-   "short": 2,
+   "short": 3,
    "long": 0,
-   "short_views": 75,
+   "short_views": 606,
    "long_views": 0,
    "unknown": 0
   },
@@ -35,7 +35,7 @@
    "d": "2026-12-18",
    "short": 3,
    "long": 0,
-   "short_views": 582,
+   "short_views": 583,
    "long_views": 0,
    "unknown": 0
   },
@@ -59,7 +59,7 @@
    "d": "2026-12-15",
    "short": 3,
    "long": 0,
-   "short_views": 654,
+   "short_views": 655,
    "long_views": 0,
    "unknown": 0
   },
@@ -91,7 +91,7 @@
    "d": "2026-12-11",
    "short": 3,
    "long": 0,
-   "short_views": 714,
+   "short_views": 717,
    "long_views": 0,
    "unknown": 0
   },
@@ -174,24 +174,29 @@
    "short_views": 272,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-11-30",
-   "short": 1,
-   "long": 0,
-   "short_views": 216,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "2007709643727193",
+   "type": "reel",
+   "at": "2026-12-21 17:02",
+   "live": "2026-12-21 17:02",
+   "len": 23,
+   "views": 265,
+   "src": "fb_reels_total_plays",
+   "text": "Matthew 13:43 (KJV) Hear Jesus here. Draw closer to Him, and",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6502157},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-21T23:02:39+00",
+   "sched": null
+  },
   {
    "id": "1880918303063005",
    "type": "reel",
    "at": "2026-12-21 14:03",
    "live": "2026-12-21 14:03",
    "len": 13,
-   "views": 1,
+   "views": 250,
    "src": "fb_reels_total_plays",
    "text": "John 18:34 (KJV) On today's episode of Walking with Jesus: B",
    "pub": true,
@@ -204,7 +209,7 @@
    "at": "2026-12-21 09:04",
    "live": "2026-12-21 09:04",
    "len": 16,
-   "views": 74,
+   "views": 91,
    "src": "fb_reels_total_plays",
    "text": "Luke 23:28 (KJV) On today's episode of Walking with Jesus: B",
    "pub": true,
@@ -269,7 +274,7 @@
    "at": "2026-12-18 14:04",
    "live": "2026-12-18 14:04",
    "len": 14,
-   "views": 213,
+   "views": 214,
    "src": "fb_reels_total_plays",
    "text": "Luke 22:67 (KJV) On today's episode of Walking with Jesus: A",
    "pub": true,
@@ -373,7 +378,7 @@
    "at": "2026-12-15 17:03",
    "live": "2026-12-15 17:03",
    "len": 17,
-   "views": 206,
+   "views": 207,
    "src": "fb_reels_total_plays",
    "text": "Mark 4:20 (KJV) Hear Jesus here. Make hearing Jesus a daily ",
    "pub": true,
@@ -490,7 +495,7 @@
    "at": "2026-12-11 19:02",
    "live": "2026-12-11 19:02",
    "len": 15,
-   "views": 265,
+   "views": 266,
    "src": "fb_reels_total_plays",
    "text": "John 12:46 (KJV) On today's episode of Walking with Jesus: E",
    "pub": true,
@@ -503,7 +508,7 @@
    "at": "2026-12-11 17:00",
    "live": "2026-12-11 17:00",
    "len": 24,
-   "views": 238,
+   "views": 240,
    "src": "fb_reels_total_plays",
    "text": "Mark 12:29 (KJV) Hear Jesus here. Draw closer to Him, and le",
    "pub": true,
@@ -859,19 +864,6 @@
    "text": "Jesus asked one question that still matters: \"But whom say y",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":1133264},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-01T20:03:22+00",
-   "sched": null
-  },
-  {
-   "id": "1119961417329327",
-   "type": "reel",
-   "at": "2026-11-30 17:02",
-   "live": "2026-11-30 17:02",
-   "len": 15,
-   "views": 216,
-   "src": "fb_reels_total_plays",
-   "text": "Luke 10:16 (KJV) Hear Jesus here. Make hearing Jesus a daily",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":9805386},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-11-30T23:02:31+00",
    "sched": null
   }
  ]
