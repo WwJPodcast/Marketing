@@ -1,5 +1,5 @@
 {
- "updated": "Tue 12/22 12:15 PM",
+ "updated": "Wed 12/23 2:52 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-22",
-   "short": 1,
+   "short": 3,
    "long": 0,
-   "short_views": 145,
+   "short_views": 537,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-21",
    "short": 3,
    "long": 0,
-   "short_views": 608,
+   "short_views": 613,
    "long_views": 0,
    "unknown": 0
   },
@@ -67,7 +67,7 @@
    "d": "2026-12-15",
    "short": 3,
    "long": 0,
-   "short_views": 655,
+   "short_views": 656,
    "long_views": 0,
    "unknown": 0
   },
@@ -115,7 +115,7 @@
    "d": "2026-12-09",
    "short": 3,
    "long": 0,
-   "short_views": 615,
+   "short_views": 616,
    "long_views": 0,
    "unknown": 0
   },
@@ -174,24 +174,42 @@
    "short_views": 1168,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-12-01",
-   "short": 1,
-   "long": 0,
-   "short_views": 272,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "4238376116455327",
+   "type": "reel",
+   "at": "2026-12-22 17:02",
+   "live": "2026-12-22 17:02",
+   "len": 23,
+   "views": 156,
+   "src": "fb_reels_total_plays",
+   "text": "Luke 11:28 (KJV) Hear Jesus here. Draw closer to Him, and le",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":8257475},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-22T23:02:26+00",
+   "sched": null
+  },
+  {
+   "id": "2374582436442755",
+   "type": "reel",
+   "at": "2026-12-22 14:04",
+   "live": "2026-12-22 14:04",
+   "len": 15,
+   "views": 197,
+   "src": "fb_reels_total_plays",
+   "text": "The dishes. The commute. The dog walk. Bring Jesus into the ",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":1479987},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-22T20:04:05+00",
+   "sched": null
+  },
   {
    "id": "1457002339879263",
    "type": "reel",
    "at": "2026-12-22 09:04",
    "live": "2026-12-22 09:04",
    "len": 16,
-   "views": 145,
+   "views": 184,
    "src": "fb_reels_total_plays",
    "text": "Luke 23:34 (KJV) On today's episode of Walking with Jesus: I",
    "pub": true,
@@ -204,7 +222,7 @@
    "at": "2026-12-21 17:02",
    "live": "2026-12-21 17:02",
    "len": 23,
-   "views": 267,
+   "views": 268,
    "src": "fb_reels_total_plays",
    "text": "Matthew 13:43 (KJV) Hear Jesus here. Draw closer to Him, and",
    "pub": true,
@@ -217,7 +235,7 @@
    "at": "2026-12-21 14:03",
    "live": "2026-12-21 14:03",
    "len": 13,
-   "views": 250,
+   "views": 252,
    "src": "fb_reels_total_plays",
    "text": "John 18:34 (KJV) On today's episode of Walking with Jesus: B",
    "pub": true,
@@ -230,7 +248,7 @@
    "at": "2026-12-21 09:04",
    "live": "2026-12-21 09:04",
    "len": 16,
-   "views": 91,
+   "views": 93,
    "src": "fb_reels_total_plays",
    "text": "Luke 23:28 (KJV) On today's episode of Walking with Jesus: B",
    "pub": true,
@@ -412,7 +430,7 @@
    "at": "2026-12-15 14:04",
    "live": "2026-12-15 14:04",
    "len": 22,
-   "views": 215,
+   "views": 216,
    "src": "fb_reels_total_plays",
    "text": "Three Gospels tell of Jesus walking on the water. Only Matth",
    "pub": true,
@@ -620,7 +638,7 @@
    "at": "2026-12-09 14:03",
    "live": "2026-12-09 14:03",
    "len": 13,
-   "views": 187,
+   "views": 188,
    "src": "fb_reels_total_plays",
    "text": "Matthew 24:4 (KJV) On today's episode of Walking with Jesus:",
    "pub": true,
@@ -872,19 +890,6 @@
    "text": "Luke 18:42 (KJV) On today's episode of Walking with Jesus: T",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":3922091},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-02T20:01:46+00",
-   "sched": null
-  },
-  {
-   "id": "3253754378147063",
-   "type": "reel",
-   "at": "2026-12-01 14:03",
-   "live": "2026-12-01 14:03",
-   "len": 22,
-   "views": 272,
-   "src": "fb_reels_total_plays",
-   "text": "Jesus asked one question that still matters: \"But whom say y",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":1133264},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-01T20:03:22+00",
    "sched": null
   }
  ]
