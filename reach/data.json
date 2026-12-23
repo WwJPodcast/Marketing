@@ -1,5 +1,5 @@
 {
- "updated": "Wed 12/23 2:52 AM",
+ "updated": "Wed 12/23 8:52 AM",
  "updated_date": "2026-12-23",
  "platforms": [
   {
@@ -277,8 +277,8 @@
       },
       {
        "d": "2026-12-18",
-       "v": 237,
-       "e": 24
+       "v": 233,
+       "e": 26
       },
       {
        "d": "2026-12-19",
@@ -419,8 +419,8 @@
       },
       {
        "d": "2026-12-14",
-       "v": 866,
-       "e": 90
+       "v": 862,
+       "e": 92
       }
      ]
     },
@@ -921,7 +921,7 @@
     },
     {
      "d": "2026-12-22",
-     "v": 21,
+     "v": 30,
      "e": 1
     }
    ],
@@ -1053,7 +1053,7 @@
     },
     {
      "d": "2026-12-16",
-     "v": 30,
+     "v": 39,
      "e": 1
     }
    ],
@@ -1494,7 +1494,7 @@
   }
  ],
  "notes": [
-  "YouTube split since 2026-09-15: shorts 20263 + long-form 455 of 20714 total views; 159 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
+  "YouTube split since 2026-09-15: shorts 20259 + long-form 455 of 20714 total views; 159 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
   "Buffer posts read: 391; saved with numbers: 419",
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-12-22T17:02",
     "len": 23,
-    "v": 156,
+    "v": 161,
     "k": "reel",
     "x": "Luke 11:28 (KJV) Hear Jesus here. Draw closer to",
     "ty": "hear",
@@ -1526,7 +1526,7 @@
    {
     "t": "2026-12-22T09:04",
     "len": 16,
-    "v": 184,
+    "v": 188,
     "k": "reel",
     "x": "Luke 23:34 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1544,7 +1544,7 @@
    {
     "t": "2026-12-21T14:03",
     "len": 13,
-    "v": 252,
+    "v": 253,
     "k": "reel",
     "x": "John 18:34 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1679,7 +1679,7 @@
    {
     "t": "2026-12-15T14:04",
     "len": 22,
-    "v": 216,
+    "v": 223,
     "k": "reel",
     "x": "Three Gospels tell of Jesus walking on the water",
     "ty": "promo",
@@ -2465,7 +2465,7 @@
       },
       "promo": {
        "n": 23,
-       "tot": 4232,
+       "tot": 4239,
        "med": 208
       }
      }
@@ -2520,7 +2520,7 @@
      "types": {
       "nature": {
        "n": 49,
-       "tot": 181,
+       "tot": 183,
        "med": 1
       },
       "hear": {
