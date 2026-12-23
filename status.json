@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T02:52:03-06:00",
- "updated_label": "Wed 12/23 2:52 AM",
+ "updated": "2026-12-23T13:30:03-06:00",
+ "updated_label": "Wed 12/23 1:30 PM",
  "window_start": "2026-12-23",
  "window_days": 21,
  "goal_days": 14,
@@ -40,7 +40,7 @@
    "reported": "12/23",
    "queued": {
     "through": "2026-12-25",
-    "count": 7
+    "count": 6
    },
    "ready": {
     "through": "2027-01-08",
@@ -81,10 +81,10 @@
   }
  ],
  "buffer": {
-  "youtube": 10,
-  "instagram": 10,
-  "facebook": 10,
-  "tiktok": 10,
+  "youtube": 9,
+  "instagram": 9,
+  "facebook": 9,
+  "tiktok": 9,
   "through_label": "Mon 12/28 9 AM",
   "posted_7d": 18
  },
