@@ -52,6 +52,9 @@ input{width:100%;font:16px Inter,system-ui,sans-serif;padding:12px;border:1px so
 .addform .two{display:flex;gap:8px}
 select{flex:1;font:16px Inter,system-ui,sans-serif;padding:11px 10px;border:1px solid #CFCDC6;border-radius:10px;background:#FFF;color:#1B1D21}
 .btn.ghost{background:#FFF;color:#1B1D21;border:1px solid #CFCDC6}
+.skip{flex:none;min-height:32px;padding:0 8px;border:0;background:none;color:#8A8D93;font:600 12px Inter,system-ui,sans-serif;cursor:pointer;border-radius:8px}
+.row.skipped .txt{text-decoration:line-through;color:#A3A5AA}
+.row.skipped .chk,.row.skipped .tag{opacity:.35}
 .del{flex:none;width:32px;height:32px;border:0;background:none;color:#8A8D93;font-size:20px;line-height:1;cursor:pointer;border-radius:8px}
 .link{background:none;border:0;padding:0;font:13px Inter,system-ui,sans-serif;color:#5D6168;text-decoration:underline;cursor:pointer;align-self:flex-start;min-height:32px}
 button:focus-visible,input:focus-visible{outline:2px solid #2F6FEB;outline-offset:2px}
@@ -93,7 +96,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #2F6FEB;outline-offse
 <button class="link" id="preview" type="button">Preview the day-complete rewards</button>
 </div>
 </main>
-<script src="dash.js?v=1216b"></script>
+<script src="dash.js?v=1223a"></script>
 <script src="rewards.js?v=1216b"></script>
 <script>
 {
@@ -161,7 +164,7 @@ async function flush() {
   saving = false; render();
   if (Object.keys(pending).length || edits.length) setTimeout(flush, 300);
 }
-const dayDone = (s) => { const ts = Dash.tasksFor(data, s); return ts.length > 0 && ts.every((t) => Dash.taskDone(data, s, t)); };
+const dayDone = (s) => { const ts = Dash.activeTasks(data, s); return ts.length > 0 && ts.every((t) => Dash.taskDone(data, s, t)); };
 function toggle(k) {
   const now = !(data.done[k]);
   const before = dayDone(sel);
@@ -171,12 +174,13 @@ function toggle(k) {
   if (now && !before && dayDone(sel) && window.Rewards) setTimeout(() => Rewards.next(), 250);
 }
 
-function row(t, s, k, isKid) {
-  const on = !!data.done[k];
+function row(t, s, k, isKid, canSkip) {
+  const on = !!data.done[k]; const sk = !!(canSkip && data.skip && data.skip[k]);
   const tk = t.habit || t.project; const tag = tk && (data.tags || {})[tk];
-  return '<div class="' + (isKid ? 'kid' : 'row') + '"><button class="chk" type="button" data-k="' + E(k) + '" aria-pressed="' + on + '" aria-label="' + (on ? 'Mark not done: ' : 'Mark done: ') + E(t.text) + '">' + (on ? CHECK(isKid ? 11 : 14) : '') + '</button>' +
+  return '<div class="' + (isKid ? 'kid' : 'row') + (sk ? ' skipped' : '') + '"><button class="chk" type="button" data-k="' + E(k) + '"' + (sk ? ' disabled' : '') + ' aria-pressed="' + on + '" aria-label="' + (on ? 'Mark not done: ' : 'Mark done: ') + E(t.text) + '">' + (on ? CHECK(isKid ? 11 : 14) : '') + '</button>' +
     '<span class="txt' + (on ? ' on' : '') + '">' + E(t.text) + '</span>' +
     (t.pipeline && t.dueLabel && !on ? '<span class="due' + (t.urgent || t.late ? ' urgent' : '') + '">' + E(t.late ? 'Was ' + t.dueLabel.replace(/^by /i, 'due ') : t.dueLabel) + '</span>' : '') +
+    (canSkip && !on ? '<button class="skip" type="button" data-skip="' + E(k) + '" aria-label="' + (sk ? 'Bring back: ' : 'Skip today: ') + E(t.text) + '">' + (sk ? 'Undo' : 'Skip') + '</button>' : '') +
     (t.added && !isKid ? '<button class="del" type="button" data-del="' + E(t.id) + '" aria-label="Delete: ' + E(t.text) + '">\u00d7</button>' : '') +
     (tag && !isKid ? '<span class="tag" style="background:' + tag[1] + ';color:' + tag[2] + '">' + E(tag[0] + (t.adds ? ' +' + t.adds : '')) + '</span>' : '') + '</div>';
 }
@@ -186,13 +190,14 @@ function render() {
   $('sub').textContent = 'Week of ' + Dash.longDate(st.start).replace(/^\w+, /, '');
   $('weeklabel').textContent = st.week;
   $('days').innerHTML = st.dates.map((s) => {
-    const ts = Dash.tasksFor(data, s); const n = ts.filter((t) => Dash.taskDone(data, s, t)).length;
+    const ts = Dash.activeTasks(data, s); const n = ts.filter((t) => Dash.taskDone(data, s, t)).length;
     return '<button class="day' + (s === today ? ' today' : '') + '" type="button" data-day="' + s + '" aria-pressed="' + (s === sel) + '"><span>' + Dash.longDate(s).slice(0, 3) + '</span><b>' + Number(s.slice(8)) + '</b><small>' + n + '/' + ts.length + '</small></button>';
   }).join('');
   const ts = Dash.tasksFor(data, sel);
   $('daytitle').textContent = Dash.longDate(sel) + (sel === today ? ' (today)' : '');
-  $('daycount').textContent = ts.filter((t) => Dash.taskDone(data, sel, t)).length + ' of ' + ts.length + ' done';
-  $('items').innerHTML = ts.length ? ts.map((t) => row(t, sel, Dash.keyFor(sel, t)) + (t.kids || []).map((kd) => row(kd, sel, Dash.doneKey(sel, kd.id), true)).join('')).join('') : '<p class="note" style="padding:0 4px">Nothing planned.</p>';
+  const act = Dash.activeTasks(data, sel);
+  $('daycount').textContent = act.filter((t) => Dash.taskDone(data, sel, t)).length + ' of ' + act.length + ' done' + (ts.length > act.length ? ', ' + (ts.length - act.length) + ' skipped' : '');
+  $('items').innerHTML = ts.length ? ts.map((t) => row(t, sel, Dash.keyFor(sel, t), false, true) + (t.kids || []).map((kd) => row(kd, sel, Dash.doneKey(sel, kd.id), true)).join('')).join('') : '<p class="note" style="padding:0 4px">Nothing planned.</p>';
   const mk = Dash.monthKey(sel); const goals = ((data.months || {})[mk] || {}).goals || [];
   $('goaltitle').textContent = Dash.monthName(mk) + ' goals';
   $('goalcount').textContent = goals.filter((g) => data.done[mk + ':' + g.id]).length + ' of ' + goals.length + ' done';
@@ -204,6 +209,7 @@ function render() {
 document.addEventListener('click', (ev) => {
   const c = ev.target.closest('.chk'); if (c) return toggle(c.dataset.k);
   const x = ev.target.closest('.del'); if (x) return delTask(x.dataset.del);
+  const sb = ev.target.closest('.skip'); if (sb) return skipTask(sb.dataset.skip);
   const d = ev.target.closest('.day'); if (d) { sel = d.dataset.day; return render(); }
 });
 $('prev').onclick = () => { sel = Dash.addDays(sel, -7); render(); };
@@ -214,6 +220,11 @@ $('preview').onclick = () => { const r = Rewards.play(previewN); status('Reward 
 { const q = new URLSearchParams(location.search).get('reward'); if (q && window.Rewards) { const n = Math.max(1, Math.min(Rewards.list.length, parseInt(q, 10) || 1)); previewN = n % Rewards.list.length; setTimeout(() => Rewards.play(n - 1), 600); } }
 $('keyform').onsubmit = (ev) => { ev.preventDefault(); const v = $('key').value.trim(); if (!v) return; setKey(v); $('key').value = ''; $('setup').hidden = true; $('forget').hidden = false; if (data) flush(); else start(); };
 function edit(e) { Dash.applyEdit(data, e); edits.push(e); render(); flush(); }
+function skipTask(k) {
+  const before = dayDone(sel);
+  edit({ op: 'skip', key: k, on: !(data.skip && data.skip[k]) });
+  if (!before && dayDone(sel) && window.Rewards) setTimeout(() => Rewards.next(), 250);
+}
 function delTask(id) {
   const t = (data.days[sel] || []).find((x) => x.id === id); if (!t) return;
   if (!confirm('Delete \u201c' + t.text + '\u201d?')) return;

@@ -62,12 +62,19 @@
     if (data.days && data.days[s]) data.days[s] = data.days[s].filter((t) => !(t.id === id && t.added));
     if (data.done) delete data.done[s + ':' + id];
   }
-  function applyEdit(data, e) { if (e.op === 'add') addTask(data, e.day, e.task); else if (e.op === 'del') removeTask(data, e.day, e.id); }
+  function applyEdit(data, e) {
+    if (e.op === 'add') addTask(data, e.day, e.task);
+    else if (e.op === 'del') removeTask(data, e.day, e.id);
+    else if (e.op === 'skip') { data.skip = data.skip || {}; if (e.on) data.skip[e.key] = true; else delete data.skip[e.key]; }
+  }
   const doneKey = (s, id) => s + ':' + id;
   const isDone = (data, s, id) => !!(data.done && data.done[doneKey(s, id)]);
   // A task's tick is saved under its own date; a pipeline item carried forward keeps its due date.
   const keyFor = (s, t) => doneKey(t.doneOn || s, t.id);
   const taskDone = (data, s, t) => !!(data.done && data.done[keyFor(s, t)]);
+  // A to-do skipped for the day stays on the list, greyed out, but leaves the day's counts and outlines.
+  const isSkipped = (data, s, t) => !!(data.skip && data.skip[keyFor(s, t)]);
+  const activeTasks = (data, s) => tasksFor(data, s).filter((t) => !isSkipped(data, s, t));
 
   // WWJ pipeline "Needs you" items from the Marketing site's status.json.
   const PIPE = { items: [], today: null };
@@ -114,10 +121,10 @@
     }
     const projects = (data.projects || []).map((p) => ({ ...p, done: (p.base || 0) + (adds[p.key] || 0) }));
       // Habits are counted above, so this row counts the day's project tasks (pipeline items and sermon prep included) and every to-do added by hand.
-    const dayTasks = tasksFor(data, anyDay).filter((t) => !t.habit && (t.project || t.added));
+    const dayTasks = activeTasks(data, anyDay).filter((t) => !t.habit && (t.project || t.added));
     const today = { date: anyDay, total: dayTasks.length, done: dayTasks.filter((t) => taskDone(data, anyDay, t)).length };
     // Every to-do on the day's list, habits included, for the line at the top.
-    const allTasks = tasksFor(data, anyDay);
+    const allTasks = activeTasks(data, anyDay);
     const day = { total: allTasks.length, done: allTasks.filter((t) => taskDone(data, anyDay, t)).length };
     // What's still open on that day: drawn as outlined blocks on the habit and TODAY rows.
     const left = { habits: {}, items: [], dow: dow(anyDay) };
@@ -211,6 +218,6 @@
       head + '<div style="display:flex;flex-direction:column;gap:5px">' + top + today + afterToday + projects + '</div>' + foot + '</div>';
   }
 
-  const api = { PAL, DOW, addDays, dow, weekStart, todayIn, shortDate, longDate, monthKey, monthName, isPrepDay, nextPrepWeek, tasksFor, doneKey, isDone, keyFor, taskDone, setPipeline, dueDate, applyEdit, weekStats, blocksHTML, esc };
+  const api = { PAL, DOW, addDays, dow, weekStart, todayIn, shortDate, longDate, monthKey, monthName, isPrepDay, nextPrepWeek, tasksFor, doneKey, isDone, keyFor, taskDone, isSkipped, activeTasks, setPipeline, dueDate, applyEdit, weekStats, blocksHTML, esc };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.Dash = api;
 })(typeof window !== 'undefined' ? window : globalThis);
