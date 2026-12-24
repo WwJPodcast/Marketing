@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/24 1:30 PM",
+ "updated": "Thu 12/24 2:02 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -177,9 +177,9 @@
   },
   {
    "d": "2026-12-03",
-   "short": 3,
+   "short": 2,
    "long": 0,
-   "short_views": 541,
+   "short_views": 392,
    "long_views": 0,
    "unknown": 0
   }
@@ -898,19 +898,6 @@
    "text": "Luke 14:35 (KJV) Hear Jesus here. Make hearing Jesus a daily",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":19093976},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-03T23:03:29+0",
-   "sched": null
-  },
-  {
-   "id": "1177187544963302",
-   "type": "reel",
-   "at": "2026-12-03 14:02",
-   "live": "2026-12-03 14:02",
-   "len": 12,
-   "views": 149,
-   "src": "fb_reels_total_plays",
-   "text": "Mark 11:22 (KJV) On today's episode of Walking with Jesus: H",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5919431},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-03T20:02:43+00",
    "sched": null
   }
  ]
