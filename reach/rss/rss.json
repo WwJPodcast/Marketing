@@ -1,90 +1,110 @@
 {
- "as_of": "2026-12-18",
+ "as_of": "2026-12-24",
  "downloads": {
-  "h24": 12,
-  "d7": 55,
-  "d30": 402,
-  "d30_change_pct": 37,
-  "all": 1307
+  "h24": 4,
+  "d7": 102,
+  "d30": 313,
+  "d30_change_pct": -26,
+  "all": 1398
  },
- "ras_last3": 4,
+ "ras_last3": 3,
  "countries": [
   [
    "United States",
-   92.23
+   92.56
   ],
   [
    "Canada",
-   5.83
-  ],
-  [
-   "United Kingdom",
-   0.73
-  ],
-  [
-   "South Korea",
-   0.73
+   6.25
   ],
   [
    "Other",
-   0.49
+   1.19
   ]
  ],
  "country_count": 6,
- "city_count": 46,
+ "city_count": 42,
  "devices": [
   [
    "Mobile",
-   71.53
+   60.6
   ],
   [
    "Computer",
-   28.47
+   39.4
   ]
  ],
  "age": [
   [
    "0\u20137 days",
-   43
+   50
   ],
   [
    "8\u201330 days",
-   16
+   15
   ],
   [
    "31\u201390 days",
-   14
+   12
   ],
   [
    "90+ days",
-   26
+   23
   ]
  ],
  "top30": {
   "title": "Before Time Began",
-  "n": 66
+  "n": 34
  },
  "episodes": [
+  {
+   "code": "S04 - E49",
+   "title": "Did Not Our Heart Burn Within Us?",
+   "date": "2026-12-24",
+   "dur": "12:31",
+   "n": 1
+  },
+  {
+   "code": "S04 - E48",
+   "title": "He Is Not Here: For He Is Risen",
+   "date": "2026-12-23",
+   "dur": "12:02",
+   "n": 2
+  },
+  {
+   "code": "S04 - E47",
+   "title": "It Is Finished",
+   "date": "2026-12-22",
+   "dur": "12:51",
+   "n": 3
+  },
+  {
+   "code": "S04 - E46",
+   "title": "Behold the Man!",
+   "date": "2026-12-21",
+   "dur": "14:27",
+   "n": 4
+  },
   {
    "code": "S04 - E45",
    "title": "And Peter Went Out, and Wept Bitterly",
    "date": "2026-12-18",
    "dur": "15:46",
-   "n": 3
+   "n": 4
   },
   {
    "code": "S04 - E44",
    "title": "Betrayest Thou the Son of Man With a Kiss?",
    "date": "2026-12-17",
    "dur": "13:11",
-   "n": 1
+   "n": 4
   },
   {
    "code": "S04 - E43",
    "title": "That They All May Be One",
    "date": "2026-12-16",
    "dur": "15:53",
-   "n": 0
+   "n": 4
   },
   {
    "code": "S04 - E42",
@@ -98,77 +118,49 @@
    "title": "A New Commandment I Give Unto You",
    "date": "2026-12-14",
    "dur": "12:18",
-   "n": 6
+   "n": 8
   },
   {
    "code": "S04 - E40",
    "title": "Except a Corn of Wheat Fall Into the Ground and Die",
    "date": "2026-12-11",
    "dur": "14:05",
-   "n": 8
+   "n": 9
   },
   {
    "code": "S04 - E39",
    "title": "Inasmuch as Ye Have Done It Unto the Least of These",
    "date": "2026-12-10",
    "dur": "14:18",
-   "n": 10
+   "n": 12
   },
   {
    "code": "S04 - E38",
    "title": "Ye Shall Hear of Wars and Rumours of Wars",
    "date": "2026-12-09",
    "dur": "11:38",
-   "n": 9
+   "n": 11
   },
   {
    "code": "S04 - E37",
    "title": "Woe Unto You, Scribes and Pharisees",
    "date": "2026-12-08",
    "dur": "11:28",
-   "n": 10
+   "n": 12
   },
   {
    "code": "S04 - E36",
    "title": "Render Unto Caesar the Things Which Are Caesar's",
    "date": "2026-12-07",
    "dur": "10:27",
-   "n": 9
+   "n": 11
   },
   {
    "code": "S04 - E35",
    "title": "The Stone Which the Builders Rejected",
    "date": "2026-12-04",
    "dur": "15:52",
-   "n": 12
-  },
-  {
-   "code": "S04 - E34",
-   "title": "Hosanna to the Son of David",
-   "date": "2026-12-03",
-   "dur": "13:57",
-   "n": 11
-  },
-  {
-   "code": "S04 - E33",
-   "title": "This Day Is Salvation Come to This House",
-   "date": "2026-12-02",
-   "dur": "12:53",
-   "n": 10
-  },
-  {
-   "code": "S04 - E32",
-   "title": "Lazarus, Come Forth",
-   "date": "2026-12-01",
-   "dur": "11:42",
-   "n": 11
-  },
-  {
-   "code": "S04 - E31",
-   "title": "With God All Things Are Possible",
-   "date": "2026-11-30",
-   "dur": "14:05",
-   "n": 8
+   "n": 15
   }
  ],
  "note": "Read from the RSS.com dashboard in a signed-in browser. Episode counts are what the Episodes tab shows beside each episode."
