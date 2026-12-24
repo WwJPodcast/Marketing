@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/24 8:50 AM",
+ "updated": "Thu 12/24 11:55 AM",
  "updated_date": "2026-12-24",
  "platforms": [
   {
@@ -1497,18 +1497,27 @@
   "YouTube split since 2026-09-15: shorts 20399 + long-form 477 of 20876 total views; 161 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 397; saved with numbers: 425",
-  "Facebook posts, last 21 days: 55 reels, 0 other videos, 0 over 90s; views known for 55 of 55, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 830 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 55 saved"
+  "Buffer posts read: 399; saved with numbers: 426",
+  "Facebook posts, last 21 days: 56 reels, 0 other videos, 0 over 90s; views known for 56 of 56, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 831 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 55 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
    {
+    "t": "2026-12-24T09:06",
+    "len": 15,
+    "v": 83,
+    "k": "reel",
+    "x": "Luke 24:38 (KJV) On today's episode of Walking w",
+    "ty": "nature",
+    "up": false
+   },
+   {
     "t": "2026-12-23T17:03",
     "len": 22,
-    "v": 241,
+    "v": 242,
     "k": "reel",
     "x": "Mark 7:16 (KJV) Hear Jesus here. Draw closer to ",
     "ty": "hear",
@@ -1517,7 +1526,7 @@
    {
     "t": "2026-12-23T14:04",
     "len": 14,
-    "v": 204,
+    "v": 211,
     "k": "reel",
     "x": "Matthew 28:6 (KJV) On today's episode of Walking",
     "ty": "nature",

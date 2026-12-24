@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 08:50",
+ "updated": "2026-12-24 11:55",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -22,6 +22,30 @@
   "Facebook per-post: 55 saved"
  ],
  "posts": [
+  {
+   "p": "tt",
+   "id": "6b28165ccdca2b4c2aa039fd",
+   "t": "2026-12-24T09:07",
+   "type": "nature",
+   "tag_by": "caption",
+   "opening": null,
+   "len": 15,
+   "x": "Luke 24:38 (KJV) On today's episode of Walking with Jesus: D",
+   "url": "https://tiktok.com/@walking.with.jesu838/video/7722887117134662942",
+   "age": 0,
+   "v": 0,
+   "e": 0,
+   "v1": null,
+   "v7": null,
+   "e7": null,
+   "watch": 0,
+   "watch_pct": null,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": null,
+   "reach": 0
+  },
   {
    "p": "ig",
    "id": "6b28165acdca2b4c2aa039f8",
@@ -81,7 +105,7 @@
    "x": "Mark 7:16 (KJV) Hear Jesus here. Draw closer to Him, and let",
    "url": "/reel/1399671012125370/",
    "age": 1,
-   "v": 241,
+   "v": 242,
    "e": 2,
    "v1": null,
    "v7": null,
@@ -154,7 +178,7 @@
    "x": "Matthew 28:6 (KJV) On today's episode of Walking with Jesus:",
    "url": "/reel/1760215499066859/",
    "age": 1,
-   "v": 204,
+   "v": 211,
    "e": 4,
    "v1": null,
    "v7": null,
@@ -20127,7 +20151,7 @@
    {
     "key": "fb/hear",
     "posts": 25,
-    "views": 9228,
+    "views": 9229,
     "engaged": 125,
     "eng_rate_pct": 1.35,
     "median_views": 220,
@@ -20139,7 +20163,7 @@
    {
     "key": "fb/nature",
     "posts": 80,
-    "views": 19922,
+    "views": 19929,
     "engaged": 203,
     "eng_rate_pct": 1.02,
     "median_views": 135.5,
@@ -20282,11 +20306,11 @@
    },
    {
     "key": "tt/nature",
-    "posts": 71,
+    "posts": 72,
     "views": 1472,
     "engaged": 76,
     "eng_rate_pct": 5.16,
-    "median_views": 14,
+    "median_views": 14.0,
     "median_views_day1": 14,
     "median_views_day7": 17.0,
     "with_day7": 62,
@@ -20527,10 +20551,10 @@
    {
     "key": "fb/2026-12-21",
     "posts": 9,
-    "views": 1749,
+    "views": 1757,
     "engaged": 18,
-    "eng_rate_pct": 1.03,
-    "median_views": 204,
+    "eng_rate_pct": 1.02,
+    "median_views": 206,
     "median_views_day1": 197.5,
     "median_views_day7": null,
     "with_day7": 0,
@@ -20934,15 +20958,15 @@
    },
    {
     "key": "tt/2026-12-21",
-    "posts": 9,
+    "posts": 10,
     "views": 43,
     "engaged": 0,
     "eng_rate_pct": 0.0,
-    "median_views": 6,
+    "median_views": 5.5,
     "median_views_day1": 5.5,
     "median_views_day7": null,
     "with_day7": 0,
-    "median_watch_s": 4.9
+    "median_watch_s": 4.8
    },
    {
     "key": "yt/2026-09-14",
@@ -21201,7 +21225,7 @@
    {
     "key": "fb/14",
     "posts": 42,
-    "views": 17430,
+    "views": 17437,
     "engaged": 176,
     "eng_rate_pct": 1.01,
     "median_views": 196.0,
@@ -21237,7 +21261,7 @@
    {
     "key": "fb/17",
     "posts": 42,
-    "views": 7251,
+    "views": 7252,
     "engaged": 56,
     "eng_rate_pct": 0.77,
     "median_views": 204.0,
@@ -21476,15 +21500,15 @@
    },
    {
     "key": "tt/09",
-    "posts": 54,
+    "posts": 55,
     "views": 1212,
     "engaged": 73,
     "eng_rate_pct": 6.02,
-    "median_views": 12.0,
+    "median_views": 12,
     "median_views_day1": 12,
     "median_views_day7": 13,
     "with_day7": 47,
-    "median_watch_s": 2.7
+    "median_watch_s": 2.6
    },
    {
     "key": "tt/11",
