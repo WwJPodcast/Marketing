@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/24 2:52 AM",
+ "updated": "Thu 12/24 8:50 AM",
  "updated_date": "2026-12-24",
  "platforms": [
   {
@@ -921,7 +921,7 @@
     },
     {
      "d": "2026-12-23",
-     "v": 14,
+     "v": 32,
      "e": 0
     }
    ],
@@ -1053,7 +1053,7 @@
     },
     {
      "d": "2026-12-17",
-     "v": 48,
+     "v": 66,
      "e": 1
     }
    ],
@@ -1517,7 +1517,7 @@
    {
     "t": "2026-12-23T14:04",
     "len": 14,
-    "v": 203,
+    "v": 204,
     "k": "reel",
     "x": "Matthew 28:6 (KJV) On today's episode of Walking",
     "ty": "nature",
@@ -1544,7 +1544,7 @@
    {
     "t": "2026-12-22T14:04",
     "len": 15,
-    "v": 205,
+    "v": 206,
     "k": "reel",
     "x": "The dishes. The commute. The dog walk. Bring Jes",
     "ty": "promo",
@@ -2520,17 +2520,17 @@
      "types": {
       "nature": {
        "n": 51,
-       "tot": 193,
+       "tot": 201,
        "med": 2
       },
       "hear": {
        "n": 24,
-       "tot": 52,
+       "tot": 59,
        "med": 2
       },
       "promo": {
        "n": 23,
-       "tot": 154,
+       "tot": 157,
        "med": 4
       }
      }
