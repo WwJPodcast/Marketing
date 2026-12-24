@@ -1,5 +1,5 @@
 {
- "updated": "Wed 12/23 1:30 PM",
+ "updated": "Thu 12/24 2:52 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-23",
-   "short": 1,
+   "short": 3,
    "long": 0,
-   "short_views": 112,
+   "short_views": 577,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-22",
    "short": 3,
    "long": 0,
-   "short_views": 547,
+   "short_views": 555,
    "long_views": 0,
    "unknown": 0
   },
@@ -51,7 +51,7 @@
    "d": "2026-12-18",
    "short": 3,
    "long": 0,
-   "short_views": 584,
+   "short_views": 585,
    "long_views": 0,
    "unknown": 0
   },
@@ -139,7 +139,7 @@
    "d": "2026-12-07",
    "short": 3,
    "long": 0,
-   "short_views": 313,
+   "short_views": 314,
    "long_views": 0,
    "unknown": 0
   },
@@ -174,24 +174,42 @@
    "short_views": 541,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-12-02",
-   "short": 3,
-   "long": 0,
-   "short_views": 1168,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "1399671012125370",
+   "type": "reel",
+   "at": "2026-12-23 17:03",
+   "live": "2026-12-23 17:03",
+   "len": 22,
+   "views": 241,
+   "src": "fb_reels_total_plays",
+   "text": "Mark 7:16 (KJV) Hear Jesus here. Draw closer to Him, and let",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5543649},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-23T23:03:18+00",
+   "sched": null
+  },
+  {
+   "id": "1760215499066859",
+   "type": "reel",
+   "at": "2026-12-23 14:04",
+   "live": "2026-12-23 14:04",
+   "len": 14,
+   "views": 203,
+   "src": "fb_reels_total_plays",
+   "text": "Matthew 28:6 (KJV) On today's episode of Walking with Jesus:",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":4096570},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-23T20:04:01+00",
+   "sched": null
+  },
   {
    "id": "1928359655015869",
    "type": "reel",
    "at": "2026-12-23 09:05",
    "live": "2026-12-23 09:05",
    "len": 16,
-   "views": 112,
+   "views": 133,
    "src": "fb_reels_total_plays",
    "text": "Matthew 28:10 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -217,7 +235,7 @@
    "at": "2026-12-22 14:04",
    "live": "2026-12-22 14:04",
    "len": 15,
-   "views": 198,
+   "views": 205,
    "src": "fb_reels_total_plays",
    "text": "The dishes. The commute. The dog walk. Bring Jesus into the ",
    "pub": true,
@@ -230,7 +248,7 @@
    "at": "2026-12-22 09:04",
    "live": "2026-12-22 09:04",
    "len": 16,
-   "views": 188,
+   "views": 189,
    "src": "fb_reels_total_plays",
    "text": "Luke 23:34 (KJV) On today's episode of Walking with Jesus: I",
    "pub": true,
@@ -334,7 +352,7 @@
    "at": "2026-12-18 14:04",
    "live": "2026-12-18 14:04",
    "len": 14,
-   "views": 215,
+   "views": 216,
    "src": "fb_reels_total_plays",
    "text": "Luke 22:67 (KJV) On today's episode of Walking with Jesus: A",
    "pub": true,
@@ -724,7 +742,7 @@
    "at": "2026-12-07 14:03",
    "live": "2026-12-07 14:03",
    "len": 15,
-   "views": 155,
+   "views": 156,
    "src": "fb_reels_total_plays",
    "text": "Matthew 22:37 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -872,45 +890,6 @@
    "text": "Mark 11:22 (KJV) On today's episode of Walking with Jesus: H",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5919431},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-03T20:02:43+00",
-   "sched": null
-  },
-  {
-   "id": "1145627295127954",
-   "type": "reel",
-   "at": "2026-12-02 19:01",
-   "live": "2026-12-02 19:01",
-   "len": 15,
-   "views": 792,
-   "src": "fb_reels_total_plays",
-   "text": "Luke 19:10 (KJV) On today's episode of Walking with Jesus: T",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5738742},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-03T01:01:25+00",
-   "sched": null
-  },
-  {
-   "id": "1548654853766209",
-   "type": "reel",
-   "at": "2026-12-02 17:03",
-   "live": "2026-12-02 17:03",
-   "len": 17,
-   "views": 158,
-   "src": "fb_reels_total_plays",
-   "text": "Luke 8:18 (KJV) Hear Jesus here. Make hearing Jesus a daily ",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":9522011},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-02T23:03:36+00",
-   "sched": null
-  },
-  {
-   "id": "30152151641058675",
-   "type": "reel",
-   "at": "2026-12-02 14:01",
-   "live": "2026-12-02 14:01",
-   "len": 12,
-   "views": 218,
-   "src": "fb_reels_total_plays",
-   "text": "Luke 18:42 (KJV) On today's episode of Walking with Jesus: T",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":3922091},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-02T20:01:46+00",
    "sched": null
   }
  ]
