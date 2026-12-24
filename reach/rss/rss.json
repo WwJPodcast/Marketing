@@ -36,15 +36,15 @@
  ],
  "age": [
   [
-   "0\u20137 days",
+   "0–7 days",
    50
   ],
   [
-   "8\u201330 days",
+   "8–30 days",
    15
   ],
   [
-   "31\u201390 days",
+   "31–90 days",
    12
   ],
   [
@@ -163,5 +163,12 @@
    "n": 15
   }
  ],
- "note": "Read from the RSS.com dashboard in a signed-in browser. Episode counts are what the Episodes tab shows beside each episode."
+ "note": "Read from the RSS.com dashboard in a signed-in browser. Episode counts are what the Episodes tab shows beside each episode.",
+ "players": {
+  "web_pct": 56.55,
+  "hjh_ref": 77,
+  "apple_pct": 42.56,
+  "window": "last 30 days",
+  "note": "Share of downloads that are plays in a web browser (the Walking with Jesus player and shared links), and downloads whose referrer is hearjesus.here. From the RSS.com dashboard, 30-day window."
+ }
 }

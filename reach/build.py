@@ -655,6 +655,134 @@ def build_type_table(path, events, now, min_age=3):
     return out
 
 
+def build_compare(posts_path, rss, cfg, now):
+    """Everything the Compare tab shows, worked out from posts.json and the RSS files so it refreshes every night.
+    Two windows of the same length are compared: the latest `window_days` of posts that are old enough to count
+    (min_age_days), and the same number of days just before. Days listed in cfg['exclude'] are left out."""
+    import statistics as stt
+    posts = json.loads(posts_path.read_text(encoding="utf-8")).get("posts", [])
+    W, MIN = int(cfg.get("window_days", 28)), int(cfg.get("min_age_days", 3))
+    end = now.date() - dt.timedelta(days=MIN)          # newest post day that counts
+    cur0 = end - dt.timedelta(days=W - 1)
+    prv1 = cur0 - dt.timedelta(days=1)
+    prv0 = prv1 - dt.timedelta(days=W - 1)
+    ex = cfg.get("exclude") or []
+    PL = ("yt", "fb", "ig", "tt")
+
+    def kept(x):
+        if x.get("p") not in PL or not x.get("t") or x.get("v") is None or (x.get("age") or 0) < MIN:
+            return False
+        d = x["t"][:10]
+        return not any(e["p"] == x["p"] and e["from"] <= d <= e["to"] for e in ex)
+
+    ps = [x for x in posts if kept(x)]
+    iso_ = lambda d: d.isoformat()
+
+    def win(lo, hi, plat=None, typ=None):
+        return [x for x in ps if iso_(lo) <= x["t"][:10] <= iso_(hi) and x["type"] != "episode"
+                and (plat is None or x["p"] == plat) and (typ is None or x["type"] == typ)]
+
+    def stat(lst):
+        n = len(lst)
+        v = sum(x["v"] for x in lst)
+        e = sum((x.get("e") or 0) for x in lst)
+        return {"posts": n, "views": v, "eng": e, "med": (stt.median([x["v"] for x in lst]) if n else None)}
+
+    out = {"as_of": iso_(now.date()), "min_age": MIN, "window": W,
+           "cur": [iso_(cur0), iso_(end)], "prev": [iso_(prv0), iso_(prv1)],
+           "excluded": [{"p": e["p"], "from": e["from"], "to": e["to"], "why": e.get("why", "")} for e in ex]}
+    out["plat"] = {p: {"cur": stat(win(cur0, end, p)), "prev": stat(win(prv0, prv1, p))} for p in PL}
+
+    # post types, current window
+    tnames = cfg.get("types") or ["nature", "hear", "promo"]
+    types = {}
+    for p in PL:
+        types[p] = {}
+        for ty in tnames:
+            l = win(cur0, end, p, ty)
+            if not l:
+                continue
+            st = stat(l)
+            w = [x["watch"] for x in l if x.get("watch")]
+            types[p][ty] = {"n": st["posts"], "med": st["med"], "views": st["views"],
+                            "eng_pct": round(100 * st["eng"] / st["views"], 1) if st["views"] else None,
+                            "watch": round(sum(w) / len(w), 1) if w else None}
+    out["types"] = types
+
+    # time of day: last 6 weeks, all non-episode posts (so there are enough of them)
+    h0 = end - dt.timedelta(days=41)
+    hours = {}
+    for p in PL:
+        b = {}
+        for x in win(h0, end, p):
+            b.setdefault(x["t"][11:13], []).append(x["v"])
+        hours[p] = [[int(k), len(v), stt.median(v)] for k, v in sorted(b.items()) if len(v) >= 5]
+    out["hours"] = {"since": iso_(h0), "by": hours}
+    # same, nature posts only, so a gap is not just a different type of post
+    nh = {}
+    for p in PL:
+        b = {}
+        for x in win(h0, end, p, "nature"):
+            b.setdefault(x["t"][11:13], []).append(x["v"])
+        nh[p] = [[int(k), len(v), stt.median(v)] for k, v in sorted(b.items()) if len(v) >= 5]
+    out["hours_nature"] = nh
+
+    # YouTube: long-form vs Shorts
+    yl = [x for x in posts if x.get("p") == "yt" and x.get("type") == "episode"]
+    ysh = [x for x in posts if x.get("p") == "yt" and x.get("type") != "episode" and (x.get("age") or 0) >= MIN]
+    hrs = lambda l: round(sum((x.get("v") or 0) * (x.get("watch") or 0) for x in l) / 3600, 1)
+    out["yt_long"] = {"videos": len(yl), "views": sum(x.get("v") or 0 for x in yl), "hours": hrs(yl),
+                      "last": max((x["t"][:10] for x in yl), default=None),
+                      "short_views": sum(x["v"] for x in ysh), "short_hours": hrs(ysh)}
+
+    # podcast side
+    daily = {d: v for d, v in (rss.get("daily") or [])}
+    soc = {}
+    for x in ps:
+        soc.setdefault(x["t"][:10], {}).setdefault(x["p"], 0)
+        soc[x["t"][:10]][x["p"]] += x["v"]
+    r = {"as_of": rss.get("as_of")}
+    if daily:
+        ks = sorted(daily)
+        d0 = dt.date.fromisoformat(ks[0])
+        wk = {}
+        for k in ks:
+            d = dt.date.fromisoformat(k)
+            m = d - dt.timedelta(days=d.weekday())
+            if m < d0:
+                continue
+            w = wk.setdefault(iso_(m), {"d": iso_(m), "dl": 0, "days": 0, "soc": 0})
+            w["dl"] += daily[k]; w["days"] += 1
+            w["soc"] += sum(soc.get(k, {}).values())
+        weeks = [w for w in wk.values() if w["days"] == 7]
+        for w in weeks:
+            w["per1k"] = round(1000 * w["dl"] / w["soc"], 1) if w["soc"] else None
+        r["weeks"] = sorted(weeks, key=lambda w: w["d"])
+        # average downloads by weekday over the last 4 full weeks
+        last = [k for k in ks if k >= iso_(dt.date.fromisoformat(ks[-1]) - dt.timedelta(days=27))]
+        dw = {i: [] for i in range(7)}
+        for k in last:
+            dw[dt.date.fromisoformat(k).weekday()].append(daily[k])
+        r["dow"] = [[DOWS[(i + 1) % 7] if False else ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"][i],
+                     round(sum(v) / len(v), 1) if v else None] for i, v in dw.items()]
+        # best download days and what went out the day before
+        top = []
+        for k in sorted(ks, key=lambda k: -daily[k])[:6]:
+            pv = iso_(dt.date.fromisoformat(k) - dt.timedelta(days=1))
+            pp = [x for x in ps if x["t"][:10] == pv and x["type"] != "episode"]
+            best = max(pp, key=lambda x: x["v"], default=None)
+            top.append({"d": k, "dl": daily[k], "prev": soc.get(pv, {}),
+                        "best": ({"p": best["p"], "type": best["type"], "v": best["v"], "x": (best.get("x") or "")[:60]} if best else None)})
+        r["top_days"] = top
+        # downloads by window
+        c = [daily[k] for k in ks if iso_(cur0) <= k <= iso_(end)]
+        pv_ = [daily[k] for k in ks if iso_(prv0) <= k <= iso_(prv1)]
+        r["win"] = {"cur": sum(c), "prev": sum(pv_) if len(pv_) >= W - 2 else None}
+        r["days_saved"] = len(ks)
+    out["rss"] = r
+    return out
+
+
 def label(now):
     h = now.hour % 12 or 12
     return f"{DOWS[now.weekday()]} {now.month}/{now.day} {h}:{now.minute:02d} {'AM' if now.hour < 12 else 'PM'}"
@@ -756,6 +884,12 @@ def main():
         data["by_type"] = build_type_table(HERE / "posts.json", evs, now)
     except Exception as ex:
         NOTES.append(f"Post-type table not built: {clean(ex)}")
+    try:
+        data["compare"] = build_compare(HERE / "posts.json", load(HERE / "rss" / "rss.json", {}) | {"daily": (load(HERE / "rss" / "daily.json", {}) or {}).get("daily") or []},
+                                        load(HERE / "compare_config.json", {}), now)
+        data["compare"]["decisions"] = load(HERE / "decisions.json", {})
+    except Exception as ex:
+        NOTES.append(f"Compare tab not built: {clean(ex)}")
     goal = load(HERE / "goal.json", {})
     if goal.get("interactions"):
         data["goal"] = {"interactions": goal["interactions"], "views": goal.get("views")}

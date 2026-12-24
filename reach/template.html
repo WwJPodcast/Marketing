@@ -411,7 +411,7 @@ function rssBlock(){
   e.append(mr);out.push(e);
   out.push(h('div','foot','<span>Downloads come from RSS.com and cover Apple Podcasts, Spotify, Amazon Music and the rest. They are not the same as plays on social, so they are not added to the goal totals.</span>'));
   return out}
-function compareBlock(){
+function typeDetailBlock(){
   const order=['yt','fb','ig','tt'].filter(k=>DATA.by_type&&DATA.by_type[k]&&DATA.by_type[k].periods.length);
   const out=[h('div','plat-h','<b>Compare</b><small>which kind of post works</small>')];
   if(!order.length){out.push(h('div','empty-note','Fills in once posts are tracked.'));return out}
@@ -441,6 +441,89 @@ function compareBlock(){
       mr.append(h('div','mini-row',`<span class="nm"><span>${i+1}<small>${x.date?x.date.slice(5).replace('-','/'):'—'}</small></span></span><span><span style="font-size:12px">${x.title}</span><span class="bar" style="display:block;margin-top:3px"><i style="width:${Math.max(2,x.n/mx*100)}%"></i></span><small style="display:block;margin-top:3px;opacity:.75">${line}</small></span><b class="num">${x.n}</b>`))});
     s.append(mr,h('div','sum',`<span>These are free posts, not paid ads. Downloads are the last 30 days, so an older episode (like the first one) is mostly new listeners starting at the beginning, not that day's posts. Read the link only for recent releases, and treat it as a hint.</span>`));
     out.push(s)}
+  return out}
+
+/* ---------- Compare: decision tool for 2027 (numbers come from data.compare, built nightly by build.py) ---------- */
+function compareBlock(){
+  const C=DATA.compare,out=[h('div','plat-h','<b>Compare</b><small>decisions for 2027</small>')];
+  if(!C){out.push(...typeDetailBlock());return out}
+  const PN={yt:'YouTube',fb:'Facebook',ig:'Instagram',tt:'TikTok'},K=['yt','fb','ig','tt'];
+  const md2=s=>{const d=pd(s);return d?md(d):s};
+  const pct=(a,b)=>b?Math.round((a-b)/b*100):null;
+  const dTag=(a,b)=>{const p=pct(a,b);return p==null?'':`<span class="delta ${p>5?'up':p<-5?'down':'flat'}">${p>0?'+':''}${p}%</span>`};
+  const er=s=>s.views?(s.eng/s.views*100):null,erT=v=>v==null?'—':v.toFixed(v<10?1:0)+'%';
+  out.push(h('div','sum',`<span><b>Two goals:</b> more engagement, and more people using the podcast player. Every number below is the last ${C.window} days (${md2(C.cur[0])}–${md2(C.cur[1])}) against the ${C.window} before (${md2(C.prev[0])}–${md2(C.prev[1])}). Posts under ${C.min_age} days old are left out because their numbers are still growing.</span>`));
+  /* 1. where views come from */
+  const tot=K.reduce((a,k)=>a+C.plat[k].cur.views,0),totP=K.reduce((a,k)=>a+C.plat[k].prev.views,0);
+  const s1=h('div','posts');s1.append(h('div','sec-t','<span>1 · Where the views are</span><em>posts + views + engagement rate</em>'));
+  const g=h('div','tgrid num');g.style.gridTemplateColumns='1.2fr 1fr 1fr 1fr';
+  g.append(h('span','th',''),h('span','th','Views'),h('span','th','Engaged'),h('span','th','Posts'));
+  K.forEach(k=>{const c=C.plat[k].cur,p=C.plat[k].prev,e=er(c),e0=er(p);
+    g.append(h('span','tn',`${ico(k)}${PN[k]}`),
+      h('span','tc',`<b>${fmt(c.views)}</b><small>${tot?Math.round(c.views/tot*100):0}% of all · ${dTag(c.views,p.views)||'—'}</small>`),
+      h('span','tc'+(k==='yt'?' best':''),`<b>${erT(e)}</b><small>was ${erT(e0)}</small>`),
+      h('span','tc',`<b>${c.posts}</b><small>typical ${c.med==null?'—':full(c.med)} views</small>`))});
+  s1.append(g);
+  const fb=C.plat.fb.cur,yt=C.plat.yt.cur,ig=C.plat.ig.cur;
+  s1.append(h('div','sum',`<span><b>Reading it:</b> Facebook brings ${tot?Math.round(fb.views/tot*100):0}% of the views but ${erT(er(fb))} engage. YouTube brings ${tot?Math.round(yt.views/tot*100):0}% but ${erT(er(yt))} engage. Instagram's typical post gets ${ig.med==null?'—':ig.med} views. Together: ${fmt(tot)} views, ${dTag(tot,totP)||'—'} on the period before. Facebook's earlier period has ${C.plat.fb.prev.posts} posts against ${fb.posts} now (its dead days are left out), so compare typical views per post, not totals.</span>`));
+  if(C.excluded&&C.excluded.length)s1.append(h('div','sum',`<span>Left out: ${C.excluded.map(e=>`${PN[e.p]} ${md2(e.from)}–${md2(e.to)} (${e.why})`).join('; ')}.</span>`));
+  out.push(s1);
+  /* 2. engagement */
+  const T=C.types,tn={nature:'Nature',hear:'Nature-Hear',promo:'Promo'};
+  const s2=h('div','posts');s2.append(h('div','sec-t','<span>2 · Engagement</span><em>which posts earn it</em>'));
+  const g2=h('div','tgrid num');g2.style.gridTemplateColumns='1.2fr repeat(4,1fr)';
+  g2.append(h('span','th',''),...K.map(k=>h('span','th',PN[k])));
+  ['nature','hear','promo'].forEach(ty=>{g2.append(h('span','tn',tn[ty]));
+    K.forEach(k=>{const t=T[k]&&T[k][ty];
+      const best=['nature','hear','promo'].filter(x=>T[k]&&T[k][x]&&T[k][x].n>=8).reduce((a,x)=>(a==null||T[k][x].eng_pct>T[k][a].eng_pct)?x:a,null);
+      g2.append(t?h('span','tc'+(t.n<8?' early':'')+(best===ty?' best':''),`<b>${t.eng_pct==null?'—':t.eng_pct+'%'}</b><small>${full(t.med)} views · ${t.n} posts</small>`):h('span','tc early','—'))})});
+  s2.append(g2,h('div','sum',`<span>Share of views that turned into a like, comment, share or save. Amber = best type with at least 8 posts. Almost every view arrives in the first day, so what counts is how a post does in its first 24 hours, not how long it stays up.</span>`));
+  out.push(s2);
+  /* 3. podcast player */
+  const R=C.rss||{},s3=h('div','posts');s3.append(h('div','sec-t','<span>3 · Player use and downloads</span><em>what moves listeners</em>'));
+  if(R.win&&R.win.cur!=null)s3.append(h('div','big num',`<div><b>${full(R.win.cur)}</b><span>Downloads, last ${C.window}d</span></div><div><b>${R.win.prev==null?'—':full(R.win.prev)}</b><span>Before</span></div><div><b>${R.win.prev?dTag(R.win.cur,R.win.prev).replace(/<[^>]+>/g,''):'—'}</b><span>Change</span></div>`));
+  if(R.weeks&&R.weeks.length>1){
+    s3.append(lineChart(R.weeks.map(w=>({d:pd(w.d),y:w.dl})),{title:'Downloads per week',sub:'full weeks only',color:'var(--views)',fmtY:fmt}));
+    const pk=Math.max(...R.weeks.map(w=>w.dl)),mr=h('div','mini-rows');
+    R.weeks.slice(-8).forEach(w=>{mr.append(h('div','mini-row num',`<span class="nm"><span>week of ${md2(w.d)}<small>${fmt(w.soc)} social views</small></span></span><span class="bar"><i style="width:${Math.max(1.5,w.dl/pk*100)}%"></i></span><span>${w.dl}<small>${w.per1k==null?'':w.per1k+' per 1k views'}</small></span>`))});
+    s3.append(mr)}
+  if(R.dow){const mx=Math.max(...R.dow.map(x=>x[1]||0),1),mr=h('div','mini-rows');
+    R.dow.forEach(([d,v])=>mr.append(h('div','mini-row num',`<span class="nm"><span>${d}</span></span><span class="bar"><i style="width:${v?Math.max(1.5,v/mx*100):0}%"></i></span><span>${v==null?'—':v}</span>`)));
+    s3.append(h('div','sec-t','<span>Average downloads by weekday</span><em>last 4 weeks</em>'),mr)}
+  if(R.top_days&&R.top_days.length){const PS={yt:'YT',fb:'FB',ig:'IG',tt:'TT'},mr=h('div','mini-rows');
+    R.top_days.slice(0,5).forEach(t=>{const pv=Object.keys(t.prev||{}).filter(k=>t.prev[k]).map(k=>`${PS[k]} ${fmt(t.prev[k])}`).join(' · ')||'no tracked posts',b=t.best;
+      mr.append(h('div','mini-row num',`<span class="nm"><span>${md2(t.d)}</span></span><span><span style="font-size:12px">${b?`best post the day before: ${tn[b.type]||b.type} on ${PS[b.p]}, ${fmt(b.v)} views`:'—'}</span><small>${pv}</small></span><span>${t.dl}</span>`))});
+    s3.append(h('div','sec-t','<span>Biggest download days</span><em>and what went out the day before</em>'),mr)}
+  const RS=DATA.rss,PL=RS&&RS.players,hs=RS&&RS.history;
+  if(PL){const ser=hs?Object.keys(hs).filter(d=>hs[d].web_pct!=null).sort():[];
+    s3.append(h('div','sec-t','<span>Player share of downloads</span><em>30-day window, RSS.com</em>'),
+      h('div','sum',`<span><b>${PL.web_pct}%</b> of downloads are plays in a web browser (the player and shared links). <b>${PL.hjh_ref}</b> came from hearjesus.here. Apple Podcasts is ${PL.apple_pct}%.${ser.length>1?' Browser share: '+ser.map(d=>`${md2(d)} ${hs[d].web_pct}%`).join(' → ')+'.':''} The old player address was counted under a different name earlier, so the referrer counts do not line up exactly.</span>`))}
+  s3.append(h('div','sum',`<span><b>Caution:</b> ${R.days_saved||0} days of daily downloads are saved. That is a small sample, and one post (11/19) drives much of the pattern. Treat these as clues to test, not proof. The site's own player visits are not tracked anywhere yet, so the browser share is the closest measure.</span>`));
+  out.push(s3);
+  /* 4. timing */
+  const HB=(C.hours&&C.hours.by)||{},HN=(C.hours_nature&&C.hours_nature.by)||C.hours_nature||{};
+  const hl=x=>{const n=x%12||12;return n+(x<12?' AM':' PM')};
+  const s4=h('div','posts');s4.append(h('div','sec-t',`<span>4 · Time of day</span><em>typical views, since ${C.hours?md2(C.hours.since):''}</em>`));
+  ['fb','yt','tt'].forEach(k=>{const rows=(HB[k]||[]);if(rows.length<2)return;const mx=Math.max(...rows.map(r=>r[2]),1),mr=h('div','mini-rows');
+    rows.forEach(([hr,n,m])=>mr.append(h('div','mini-row num',`<span class="nm"><span>${PN[k]} ${hl(hr)}<small>${n} posts</small></span></span><span class="bar"><i style="width:${Math.max(1.5,m/mx*100)}%"></i></span><span>${full(m)}</span>`)));
+    mr.style.setProperty('--pc',`var(--${k})`);s4.append(mr)});
+  s4.append(h('div','sum',`<span>Hours with fewer than 5 posts are hidden. Facebook's 9 AM slot is the one clear gap; on the other channels time of day makes little difference.</span>`));
+  out.push(s4);
+  /* 5. youtube */
+  const L=C.yt_long;
+  if(L){const s5=h('div','posts');s5.append(h('div','sec-t','<span>5 · YouTube: Shorts or full episodes</span><em>all time</em>'),
+    h('div','big num',`<div><b>${fmt(L.short_views)}</b><span>Shorts views</span></div><div><b>${fmt(L.views)}</b><span>Long-video views</span></div><div><b>${L.short_hours}h</b><span>Shorts watched</span></div>`),
+    h('div','sum',`<span>${L.videos} full-length videos, ${L.hours} hours watched in total${L.last?`, last one ${md2(L.last)}`:''}. Shorts took ${L.short_hours} hours.</span>`));out.push(s5)}
+  /* 6. decisions */
+  const D=C.decisions;
+  if(D&&D.items&&D.items.length){const s6=h('div','posts'),TAG={stop:'Stop',keep:'Keep',test:'Test'},GL={engage:'engagement',player:'player',both:'both goals'};
+    s6.append(h('div','sec-t',`<span>6 · Decisions for 2027</span><em>written ${md2(D.written)}</em>`));
+    ['stop','test','keep'].forEach(a=>D.items.filter(i=>i.do===a).forEach(i=>{
+      const r=h('div','prow'+(a==='stop'?' long':a==='test'?' up':''),`<span class="x" style="white-space:normal"><b>${i.t}</b><span class="tag">${TAG[a]}</span></span><span class="v">${GL[i.goal]||''}</span><small style="white-space:normal">${i.w}</small>`);s6.append(r)}));
+    s6.append(h('div','sum',`<span>${D.note||''}</span>`));out.push(s6)}
+  /* details: the earlier post-type table, kept for reference */
+  const det=h('details','chg');det.append(h('summary',null,'<span>Post types by posting method</span><small>the earlier Compare view</small>'));
+  det.append(...typeDetailBlock().slice(1));out.push(det);
   return out}
 
 /* ---------- lifetime goal: simple line chart ---------- */

@@ -1,0 +1,54 @@
+{
+ "written": "2026-12-24",
+ "note": "Written by hand from the numbers above on this date. Re-read them against the live figures before acting. Small samples are called out.",
+ "items": [
+  {
+   "do": "stop",
+   "goal": "both",
+   "t": "Retire the 9 AM Facebook slot",
+   "w": "Median 97 views at 9 AM against about 217 at 2, 3, 5 and 7 PM (6 weeks, 30 vs 24 posts). Same gap for Nature posts alone, so it is the time, not the post type. Move those posts to 2 PM or 7 PM."
+  },
+  {
+   "do": "stop",
+   "goal": "both",
+   "t": "Stop posting to Instagram, or cut it to a test",
+   "w": "Median 2 views per post across about 70 posts in 28 days, down from 30 in August. It costs the same effort as Facebook and returns almost nothing. Put that time into the channels below."
+  },
+  {
+   "do": "test",
+   "goal": "player",
+   "t": "Put the player link in Facebook posts",
+   "w": "Facebook is about 80 percent of social views but no post caption carries a link, and the 28-day RSS data shows the web-browser share of downloads slipping from 65 to 57 percent. Test two weeks of hearjesus.here in the first comment of half the posts, then compare next-day downloads."
+  },
+  {
+   "do": "keep",
+   "goal": "player",
+   "t": "Keep Nature-Hear and Promo posts that say \"Hear Jesus here\"",
+   "w": "The biggest download day on record (81 on 11/19) followed the best Facebook post ever for that wording (about 4,200 views). One day is a suggestion, not proof. Repeat the wording and see if it holds."
+  },
+  {
+   "do": "keep",
+   "goal": "engage",
+   "t": "Keep YouTube Shorts as the engagement channel",
+   "w": "About 12 percent engagement against about 1 percent on Facebook. Views are small, so use it for the people who already care: comments, shares, subscribers."
+  },
+  {
+   "do": "test",
+   "goal": "engage",
+   "t": "Ask one question per Facebook post",
+   "w": "Facebook engagement is one like in a hundred views and almost no comments or shares. Test a closing line that invites a reply (a verse to share, a name to tag) on half the posts."
+  },
+  {
+   "do": "test",
+   "goal": "player",
+   "t": "Post a Saturday promo for Sunday listening",
+   "w": "Sunday averages 16 downloads a day against 5 on Saturday. Saturday promo posts are the likely cause. Put the strongest player pitch there."
+  },
+  {
+   "do": "stop",
+   "goal": "engage",
+   "t": "Leave full episodes off YouTube",
+   "w": "37 long videos got 384 views in total (median 9). The Shorts in the same weeks got 20,000 and 93 watch-hours. Last long video was 12/18."
+  }
+ ]
+}
