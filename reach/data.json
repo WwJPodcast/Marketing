@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/24 2:02 PM",
+ "updated": "Thu 12/24 2:19 PM",
  "updated_date": "2026-12-24",
  "platforms": [
   {
@@ -1497,14 +1497,23 @@
   "YouTube split since 2026-09-15: shorts 20420 + long-form 489 of 20909 total views; 163 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 399; saved with numbers: 426",
-  "Facebook posts, last 21 days: 55 reels, 0 other videos, 0 over 90s; views known for 55 of 55, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 831 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 54 saved"
+  "Buffer posts read: 401; saved with numbers: 427",
+  "Facebook posts, last 21 days: 56 reels, 0 other videos, 0 over 90s; views known for 56 of 56, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 832 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 54 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
+   {
+    "t": "2026-12-24T14:03",
+    "len": 13,
+    "v": 1,
+    "k": "reel",
+    "x": "Luke 24:26 (KJV) On today's episode of Walking w",
+    "ty": "nature",
+    "up": false
+   },
    {
     "t": "2026-12-24T09:06",
     "len": 15,
@@ -2609,6 +2618,580 @@
    "min_age": 3
   }
  },
+ "compare": {
+  "as_of": "2026-12-24",
+  "min_age": 3,
+  "window": 28,
+  "cur": [
+   "2026-11-24",
+   "2026-12-21"
+  ],
+  "prev": [
+   "2026-10-27",
+   "2026-11-23"
+  ],
+  "excluded": [
+   {
+    "p": "fb",
+    "from": "2026-10-26",
+    "to": "2026-11-05",
+    "why": "Facebook posted through the API and reach was near zero"
+   }
+  ],
+  "plat": {
+   "yt": {
+    "cur": {
+     "posts": 49,
+     "views": 2282,
+     "eng": 274,
+     "med": 41
+    },
+    "prev": {
+     "posts": 57,
+     "views": 5522,
+     "eng": 592,
+     "med": 55
+    }
+   },
+   "fb": {
+    "cur": {
+     "posts": 68,
+     "views": 15395,
+     "eng": 174,
+     "med": 210.5
+    },
+    "prev": {
+     "posts": 31,
+     "views": 8840,
+     "eng": 122,
+     "med": 163
+    }
+   },
+   "ig": {
+    "cur": {
+     "posts": 69,
+     "views": 181,
+     "eng": 5,
+     "med": 2
+    },
+    "prev": {
+     "posts": 58,
+     "views": 471,
+     "eng": 25,
+     "med": 5.0
+    }
+   },
+   "tt": {
+    "cur": {
+     "posts": 69,
+     "views": 1467,
+     "eng": 47,
+     "med": 14
+    },
+    "prev": {
+     "posts": 58,
+     "views": 1120,
+     "eng": 35,
+     "med": 15.5
+    }
+   }
+  },
+  "types": {
+   "yt": {
+    "nature": {
+     "n": 32,
+     "med": 37.0,
+     "views": 1399,
+     "eng_pct": 13.7,
+     "watch": 11.0
+    },
+    "hear": {
+     "n": 13,
+     "med": 46,
+     "views": 742,
+     "eng_pct": 9.8,
+     "watch": 15.3
+    },
+    "promo": {
+     "n": 4,
+     "med": 40.0,
+     "views": 141,
+     "eng_pct": 6.4,
+     "watch": 9.8
+    }
+   },
+   "fb": {
+    "nature": {
+     "n": 36,
+     "med": 210.0,
+     "views": 9135,
+     "eng_pct": 1.4,
+     "watch": null
+    },
+    "hear": {
+     "n": 18,
+     "med": 211.5,
+     "views": 3648,
+     "eng_pct": 0.8,
+     "watch": null
+    },
+    "promo": {
+     "n": 14,
+     "med": 212.0,
+     "views": 2612,
+     "eng_pct": 0.7,
+     "watch": null
+    }
+   },
+   "ig": {
+    "nature": {
+     "n": 36,
+     "med": 2.0,
+     "views": 80,
+     "eng_pct": 2.5,
+     "watch": 1.7
+    },
+    "hear": {
+     "n": 19,
+     "med": 2,
+     "views": 48,
+     "eng_pct": 4.2,
+     "watch": 2.6
+    },
+    "promo": {
+     "n": 14,
+     "med": 3.0,
+     "views": 53,
+     "eng_pct": 1.9,
+     "watch": 2.5
+    }
+   },
+   "tt": {
+    "nature": {
+     "n": 36,
+     "med": 13.5,
+     "views": 799,
+     "eng_pct": 4.0,
+     "watch": 2.5
+    },
+    "hear": {
+     "n": 19,
+     "med": 15,
+     "views": 331,
+     "eng_pct": 2.1,
+     "watch": 2.3
+    },
+    "promo": {
+     "n": 14,
+     "med": 10.5,
+     "views": 337,
+     "eng_pct": 2.4,
+     "watch": 2.5
+    }
+   }
+  },
+  "hours": {
+   "since": "2026-11-10",
+   "by": {
+    "yt": [
+     [
+      9,
+      31,
+      32
+     ],
+     [
+      14,
+      20,
+      41.0
+     ],
+     [
+      17,
+      15,
+      42
+     ]
+    ],
+    "fb": [
+     [
+      9,
+      30,
+      97.0
+     ],
+     [
+      14,
+      24,
+      217.5
+     ],
+     [
+      15,
+      5,
+      224
+     ],
+     [
+      17,
+      23,
+      216
+     ],
+     [
+      19,
+      8,
+      211.5
+     ]
+    ],
+    "ig": [
+     [
+      9,
+      38,
+      2.0
+     ],
+     [
+      14,
+      24,
+      2.0
+     ],
+     [
+      15,
+      5,
+      3
+     ],
+     [
+      17,
+      24,
+      2.0
+     ]
+    ],
+    "tt": [
+     [
+      9,
+      38,
+      10.5
+     ],
+     [
+      14,
+      24,
+      15.5
+     ],
+     [
+      15,
+      5,
+      10
+     ],
+     [
+      17,
+      24,
+      14.5
+     ]
+    ]
+   }
+  },
+  "hours_nature": {
+   "yt": [
+    [
+     9,
+     23,
+     21
+    ],
+    [
+     14,
+     12,
+     44.0
+    ]
+   ],
+   "fb": [
+    [
+     9,
+     18,
+     73.5
+    ],
+    [
+     14,
+     16,
+     216.5
+    ],
+    [
+     19,
+     8,
+     211.5
+    ]
+   ],
+   "ig": [
+    [
+     9,
+     26,
+     2.0
+    ],
+    [
+     14,
+     16,
+     2.0
+    ]
+   ],
+   "tt": [
+    [
+     9,
+     26,
+     11.0
+    ],
+    [
+     14,
+     16,
+     15.0
+    ]
+   ]
+  },
+  "yt_long": {
+   "videos": 37,
+   "views": 384,
+   "hours": 22.5,
+   "last": "2026-12-18",
+   "short_views": 20437,
+   "short_hours": 92.8
+  },
+  "rss": {
+   "as_of": "2026-12-24",
+   "weeks": [
+    {
+     "d": "2026-10-26",
+     "dl": 40,
+     "days": 7,
+     "soc": 2312,
+     "per1k": 17.3
+    },
+    {
+     "d": "2026-11-02",
+     "dl": 51,
+     "days": 7,
+     "soc": 2275,
+     "per1k": 22.4
+    },
+    {
+     "d": "2026-11-09",
+     "dl": 104,
+     "days": 7,
+     "soc": 3393,
+     "per1k": 30.7
+    },
+    {
+     "d": "2026-11-16",
+     "dl": 197,
+     "days": 7,
+     "soc": 7495,
+     "per1k": 26.3
+    },
+    {
+     "d": "2026-11-23",
+     "dl": 91,
+     "days": 7,
+     "soc": 6433,
+     "per1k": 14.1
+    },
+    {
+     "d": "2026-11-30",
+     "dl": 54,
+     "days": 7,
+     "soc": 5213,
+     "per1k": 10.4
+    },
+    {
+     "d": "2026-12-07",
+     "dl": 70,
+     "days": 7,
+     "soc": 3788,
+     "per1k": 18.5
+    },
+    {
+     "d": "2026-12-14",
+     "dl": 78,
+     "days": 7,
+     "soc": 4160,
+     "per1k": 18.8
+    }
+   ],
+   "dow": [
+    [
+     "Mon",
+     12.0
+    ],
+    [
+     "Tue",
+     8.2
+    ],
+    [
+     "Wed",
+     9.0
+    ],
+    [
+     "Thu",
+     10.8
+    ],
+    [
+     "Fri",
+     9.0
+    ],
+    [
+     "Sat",
+     5.0
+    ],
+    [
+     "Sun",
+     16.0
+    ]
+   ],
+   "top_days": [
+    {
+     "d": "2026-11-19",
+     "dl": 81,
+     "prev": {
+      "tt": 11,
+      "ig": 0,
+      "fb": 4231,
+      "yt": 123
+     },
+     "best": {
+      "p": "fb",
+      "type": "hear",
+      "v": 4191,
+      "x": "Matthew 13:9 (KJV) Hear Jesus here. Make hearing Jesus a dai"
+     }
+    },
+    {
+     "d": "2026-11-14",
+     "dl": 31,
+     "prev": {
+      "yt": 25
+     },
+     "best": {
+      "p": "yt",
+      "type": "nature",
+      "v": 7,
+      "x": "John 6:48 KJV \u2014 I Am the Bread of Life | Walking with Jesus"
+     }
+    },
+    {
+     "d": "2026-11-16",
+     "dl": 30,
+     "prev": {
+      "tt": 33,
+      "ig": 30,
+      "fb": 357,
+      "yt": 124
+     },
+     "best": {
+      "p": "fb",
+      "type": "promo",
+      "v": 210,
+      "x": "Hear Jesus here. Make hearing Jesus a daily practice. Walkin"
+     }
+    },
+    {
+     "d": "2026-11-20",
+     "dl": 30,
+     "prev": {
+      "tt": 18,
+      "ig": 7,
+      "fb": 338,
+      "yt": 66
+     },
+     "best": {
+      "p": "fb",
+      "type": "hear",
+      "v": 239,
+      "x": "Mark 4:9 (KJV) Hear Jesus here. Make hearing Jesus a daily p"
+     }
+    },
+    {
+     "d": "2026-11-15",
+     "dl": 28,
+     "prev": {
+      "tt": 43,
+      "ig": 53,
+      "fb": 419,
+      "yt": 515
+     },
+     "best": {
+      "p": "fb",
+      "type": "promo",
+      "v": 256,
+      "x": "The entire life of Jesus can be heard in about twelve and a"
+     }
+    },
+    {
+     "d": "2026-11-22",
+     "dl": 26,
+     "prev": {
+      "tt": 39,
+      "ig": 7,
+      "fb": 293,
+      "yt": 704
+     },
+     "best": {
+      "p": "yt",
+      "type": "promo",
+      "v": 397,
+      "x": "The Opposite of Scrolling: 15 Minutes With Jesus \u2014 Walking w"
+     }
+    }
+   ],
+   "win": {
+    "cur": 289,
+    "prev": 398
+   },
+   "days_saved": 63
+  },
+  "decisions": {
+   "written": "2026-12-24",
+   "note": "Written by hand from the numbers above on this date. Re-read them against the live figures before acting. Small samples are called out.",
+   "items": [
+    {
+     "do": "stop",
+     "goal": "both",
+     "t": "Retire the 9 AM Facebook slot",
+     "w": "Median 97 views at 9 AM against about 217 at 2, 3, 5 and 7 PM (6 weeks, 30 vs 24 posts). Same gap for Nature posts alone, so it is the time, not the post type. Move those posts to 2 PM or 7 PM."
+    },
+    {
+     "do": "stop",
+     "goal": "both",
+     "t": "Stop posting to Instagram, or cut it to a test",
+     "w": "Median 2 views per post across about 70 posts in 28 days, down from 30 in August. It costs the same effort as Facebook and returns almost nothing. Put that time into the channels below."
+    },
+    {
+     "do": "test",
+     "goal": "player",
+     "t": "Put the player link in Facebook posts",
+     "w": "Facebook is about 80 percent of social views but no post caption carries a link, and the 28-day RSS data shows the web-browser share of downloads slipping from 65 to 57 percent. Test two weeks of hearjesus.here in the first comment of half the posts, then compare next-day downloads."
+    },
+    {
+     "do": "keep",
+     "goal": "player",
+     "t": "Keep Nature-Hear and Promo posts that say \"Hear Jesus here\"",
+     "w": "The biggest download day on record (81 on 11/19) followed the best Facebook post ever for that wording (about 4,200 views). One day is a suggestion, not proof. Repeat the wording and see if it holds."
+    },
+    {
+     "do": "keep",
+     "goal": "engage",
+     "t": "Keep YouTube Shorts as the engagement channel",
+     "w": "About 12 percent engagement against about 1 percent on Facebook. Views are small, so use it for the people who already care: comments, shares, subscribers."
+    },
+    {
+     "do": "test",
+     "goal": "engage",
+     "t": "Ask one question per Facebook post",
+     "w": "Facebook engagement is one like in a hundred views and almost no comments or shares. Test a closing line that invites a reply (a verse to share, a name to tag) on half the posts."
+    },
+    {
+     "do": "test",
+     "goal": "player",
+     "t": "Post a Saturday promo for Sunday listening",
+     "w": "Sunday averages 16 downloads a day against 5 on Saturday. Saturday promo posts are the likely cause. Put the strongest player pitch there."
+    },
+    {
+     "do": "stop",
+     "goal": "engage",
+     "t": "Leave full episodes off YouTube",
+     "w": "37 long videos got 384 views in total (median 9). The Shorts in the same weeks got 20,000 and 93 watch-hours. Last long video was 12/18."
+    }
+   ]
+  }
+ },
  "goal": {
   "interactions": 87000,
   "views": 1450000
@@ -2779,6 +3362,13 @@
    }
   ],
   "note": "Read from the RSS.com dashboard in a signed-in browser. Episode counts are what the Episodes tab shows beside each episode.",
+  "players": {
+   "web_pct": 56.55,
+   "hjh_ref": 77,
+   "apple_pct": 42.56,
+   "window": "last 30 days",
+   "note": "Share of downloads that are plays in a web browser (the Walking with Jesus player and shared links), and downloads whose referrer is hearjesus.here. From the RSS.com dashboard, 30-day window."
+  },
   "history": {
    "2026-11-22": {
     "all": 1032,
@@ -2790,13 +3380,17 @@
     "all": 1165,
     "d7": 59,
     "d30": 452,
-    "h24": 6
+    "h24": 6,
+    "web_pct": 65.01,
+    "ref": 107
    },
    "2026-12-05": {
     "all": 1183,
     "d7": 44,
     "d30": 450,
-    "h24": 8
+    "h24": 8,
+    "web_pct": 64.71,
+    "ref": 107
    },
    "2026-12-15": {
     "all": 1279,
@@ -2814,7 +3408,9 @@
     "all": 1398,
     "d7": 102,
     "d30": 313,
-    "h24": 4
+    "h24": 4,
+    "web_pct": 56.55,
+    "ref": 77
    }
   },
   "daily": [

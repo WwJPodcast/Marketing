@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 14:02",
+ "updated": "2026-12-24 14:19",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -22,6 +22,30 @@
   "Facebook per-post: 54 saved"
  ],
  "posts": [
+  {
+   "p": "tt",
+   "id": "6b2b410ba30292cd8344f94a",
+   "t": "2026-12-24T14:04",
+   "type": "nature",
+   "tag_by": "caption",
+   "opening": null,
+   "len": 13,
+   "x": "Luke 24:26 (KJV) On today's episode of Walking with Jesus: D",
+   "url": "https://tiktok.com/@walking.with.jesu838/video/7722963609130683661",
+   "age": 0,
+   "v": 0,
+   "e": 0,
+   "v1": null,
+   "v7": null,
+   "e7": null,
+   "watch": 0,
+   "watch_pct": null,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": null,
+   "reach": 0
+  },
   {
    "p": "tt",
    "id": "6b28165ccdca2b4c2aa039fd",
@@ -20306,15 +20330,15 @@
    },
    {
     "key": "tt/nature",
-    "posts": 72,
+    "posts": 73,
     "views": 1472,
     "engaged": 76,
     "eng_rate_pct": 5.16,
-    "median_views": 14.0,
+    "median_views": 14,
     "median_views_day1": 14,
     "median_views_day7": 17.0,
     "with_day7": 62,
-    "median_watch_s": 2.2
+    "median_watch_s": 2.1
    },
    {
     "key": "tt/promo",
@@ -20958,15 +20982,15 @@
    },
    {
     "key": "tt/2026-12-21",
-    "posts": 10,
+    "posts": 11,
     "views": 43,
     "engaged": 0,
     "eng_rate_pct": 0.0,
-    "median_views": 5.5,
+    "median_views": 5,
     "median_views_day1": 5.5,
     "median_views_day7": null,
     "with_day7": 0,
-    "median_watch_s": 4.8
+    "median_watch_s": 4.7
    },
    {
     "key": "yt/2026-09-14",
@@ -21536,15 +21560,15 @@
    },
    {
     "key": "tt/14",
-    "posts": 36,
+    "posts": 37,
     "views": 782,
     "engaged": 36,
     "eng_rate_pct": 4.6,
-    "median_views": 15.5,
+    "median_views": 15,
     "median_views_day1": 16,
     "median_views_day7": 18,
     "with_day7": 31,
-    "median_watch_s": 2.0
+    "median_watch_s": 1.9
    },
    {
     "key": "tt/15",

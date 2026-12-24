@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/24 2:02 PM",
+ "updated": "Thu 12/24 2:19 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-24",
-   "short": 1,
+   "short": 2,
    "long": 0,
-   "short_views": 100,
+   "short_views": 101,
    "long_views": 0,
    "unknown": 0
   },
@@ -185,6 +185,19 @@
   }
  ],
  "items": [
+  {
+   "id": "1677966614066924",
+   "type": "reel",
+   "at": "2026-12-24 14:03",
+   "live": "2026-12-24 14:03",
+   "len": 13,
+   "views": 1,
+   "src": "fb_reels_total_plays",
+   "text": "Luke 24:26 (KJV) On today's episode of Walking with Jesus: D",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6233156},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-24T20:03:13+00",
+   "sched": null
+  },
   {
    "id": "1753029876244487",
    "type": "reel",
