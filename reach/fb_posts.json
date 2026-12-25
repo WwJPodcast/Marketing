@@ -1,5 +1,5 @@
 {
- "updated": "Fri 12/25 8:45 AM",
+ "updated": "Fri 12/25 11:55 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -8,10 +8,18 @@
  "errors": [],
  "days": [
   {
+   "d": "2026-12-25",
+   "short": 1,
+   "long": 0,
+   "short_views": 224,
+   "long_views": 0,
+   "unknown": 0
+  },
+  {
    "d": "2026-12-24",
    "short": 3,
    "long": 0,
-   "short_views": 497,
+   "short_views": 499,
    "long_views": 0,
    "unknown": 0
   },
@@ -178,6 +186,19 @@
  ],
  "items": [
   {
+   "id": "2434912493993145",
+   "type": "reel",
+   "at": "2026-12-25 09:04",
+   "live": "2026-12-25 09:04",
+   "len": 15,
+   "views": 224,
+   "src": "fb_reels_total_plays",
+   "text": "Mark 16:15 (KJV) On today's episode of Walking with Jesus: G",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":7373226},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-25T15:04:40+00",
+   "sched": null
+  },
+  {
    "id": "2237280860481743",
    "type": "reel",
    "at": "2026-12-24 17:02",
@@ -196,7 +217,7 @@
    "at": "2026-12-24 14:03",
    "live": "2026-12-24 14:03",
    "len": 13,
-   "views": 138,
+   "views": 140,
    "src": "fb_reels_total_plays",
    "text": "Luke 24:26 (KJV) On today's episode of Walking with Jesus: D",
    "pub": true,

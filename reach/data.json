@@ -1,5 +1,5 @@
 {
- "updated": "Fri 12/25 8:45 AM",
+ "updated": "Fri 12/25 11:55 AM",
  "updated_date": "2026-12-25",
  "platforms": [
   {
@@ -71,8 +71,8 @@
     },
     {
      "d": "2026-12-21",
-     "v": 162,
-     "e": 22
+     "v": 161,
+     "e": 23
     },
     {
      "d": "2026-12-22",
@@ -208,8 +208,8 @@
     },
     {
      "d": "2026-12-16",
-     "v": 913,
-     "e": 99
+     "v": 912,
+     "e": 100
     }
    ],
    "through": "2026-12-22",
@@ -1494,17 +1494,26 @@
   }
  ],
  "notes": [
-  "YouTube split since 2026-09-15: shorts 20420 + long-form 489 of 20909 total views; 163 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
+  "YouTube split since 2026-09-15: shorts 20420 + long-form 489 of 20908 total views; 163 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 403; saved with numbers: 431",
-  "Facebook posts, last 21 days: 55 reels, 0 other videos, 0 over 90s; views known for 55 of 55, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 839 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 55 saved"
+  "Buffer posts read: 405; saved with numbers: 432",
+  "Facebook posts, last 21 days: 56 reels, 0 other videos, 0 over 90s; views known for 56 of 56, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 840 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 55 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
+   {
+    "t": "2026-12-25T09:04",
+    "len": 15,
+    "v": 224,
+    "k": "reel",
+    "x": "Mark 16:15 (KJV) On today's episode of Walking w",
+    "ty": "nature",
+    "up": false
+   },
    {
     "t": "2026-12-24T17:02",
     "len": 23,
@@ -1517,7 +1526,7 @@
    {
     "t": "2026-12-24T14:03",
     "len": 13,
-    "v": 138,
+    "v": 140,
     "k": "reel",
     "x": "Luke 24:26 (KJV) On today's episode of Walking w",
     "ty": "nature",

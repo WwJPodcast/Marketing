@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 08:45",
+ "updated": "2026-12-25 11:55",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -22,6 +22,30 @@
   "Facebook per-post: 55 saved"
  ],
  "posts": [
+  {
+   "p": "tt",
+   "id": "6b2b4137a7f3c17585b56304",
+   "t": "2026-12-25T09:05",
+   "type": "nature",
+   "tag_by": "caption",
+   "opening": null,
+   "len": 15,
+   "x": "Mark 16:15 (KJV) On today's episode of Walking with Jesus: G",
+   "url": "https://tiktok.com/@walking.with.jesu838/video/7723257669263346958",
+   "age": 0,
+   "v": 0,
+   "e": 0,
+   "v1": null,
+   "v7": null,
+   "e7": null,
+   "watch": 0,
+   "watch_pct": null,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": null,
+   "reach": 0
+  },
   {
    "p": "ig",
    "id": "6b2b410cc966e5f43c0456ac",
@@ -154,7 +178,7 @@
    "x": "Luke 24:26 (KJV) On today's episode of Walking with Jesus: D",
    "url": "/reel/1677966614066924/",
    "age": 1,
-   "v": 138,
+   "v": 140,
    "e": 1,
    "v1": null,
    "v7": null,
@@ -20358,7 +20382,7 @@
    {
     "key": "fb/nature",
     "posts": 82,
-    "views": 20187,
+    "views": 20189,
     "engaged": 205,
     "eng_rate_pct": 1.02,
     "median_views": 135.5,
@@ -20501,11 +20525,11 @@
    },
    {
     "key": "tt/nature",
-    "posts": 73,
+    "posts": 74,
     "views": 1486,
     "engaged": 77,
     "eng_rate_pct": 5.18,
-    "median_views": 14,
+    "median_views": 14.0,
     "median_views_day1": 14,
     "median_views_day7": 16.5,
     "with_day7": 64,
@@ -20746,7 +20770,7 @@
    {
     "key": "fb/2026-12-21",
     "posts": 12,
-    "views": 2255,
+    "views": 2257,
     "engaged": 21,
     "eng_rate_pct": 0.93,
     "median_views": 197.5,
@@ -21153,15 +21177,15 @@
    },
    {
     "key": "tt/2026-12-21",
-    "posts": 12,
+    "posts": 13,
     "views": 66,
     "engaged": 1,
     "eng_rate_pct": 1.52,
-    "median_views": 5.5,
+    "median_views": 5,
     "median_views_day1": 6,
     "median_views_day7": null,
     "with_day7": 0,
-    "median_watch_s": 5.3
+    "median_watch_s": 4.9
    },
    {
     "key": "yt/2026-09-14",
@@ -21420,7 +21444,7 @@
    {
     "key": "fb/14",
     "posts": 43,
-    "views": 17576,
+    "views": 17578,
     "engaged": 177,
     "eng_rate_pct": 1.01,
     "median_views": 188,
@@ -21695,15 +21719,15 @@
    },
    {
     "key": "tt/09",
-    "posts": 55,
+    "posts": 56,
     "views": 1223,
     "engaged": 73,
     "eng_rate_pct": 5.97,
-    "median_views": 12,
+    "median_views": 12.0,
     "median_views_day1": 12.0,
     "median_views_day7": 13.0,
     "with_day7": 48,
-    "median_watch_s": 2.6
+    "median_watch_s": 2.4
    },
    {
     "key": "tt/11",
