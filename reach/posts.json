@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 02:52",
+ "updated": "2026-12-25 08:45",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -33,18 +33,18 @@
    "x": "John 10:3 (KJV) Hear Jesus here. Draw closer to Him, and let",
    "url": "https://www.instagram.com/reel/DhWVrXnOaDW/",
    "age": 1,
-   "v": 1,
+   "v": 2,
    "e": 0,
    "v1": null,
    "v7": null,
    "e7": null,
-   "watch": 0.6,
+   "watch": 7.1,
    "watch_pct": null,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "reach": 1
+   "reach": 2
   },
   {
    "p": "tt",
@@ -154,7 +154,7 @@
    "x": "Luke 24:26 (KJV) On today's episode of Walking with Jesus: D",
    "url": "/reel/1677966614066924/",
    "age": 1,
-   "v": 137,
+   "v": 138,
    "e": 1,
    "v1": null,
    "v7": null,
@@ -179,18 +179,18 @@
    "x": "Luke 24:38 (KJV) On today's episode of Walking with Jesus: D",
    "url": "https://www.instagram.com/reel/DhVfd-IhiPb/",
    "age": 1,
-   "v": 2,
+   "v": 3,
    "e": 0,
    "v1": null,
    "v7": null,
    "e7": null,
-   "watch": 0.7,
+   "watch": 1.1,
    "watch_pct": null,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "reach": 2
+   "reach": 3
   },
   {
    "p": "tt",
@@ -20358,7 +20358,7 @@
    {
     "key": "fb/nature",
     "posts": 82,
-    "views": 20186,
+    "views": 20187,
     "engaged": 205,
     "eng_rate_pct": 1.02,
     "median_views": 135.5,
@@ -20394,21 +20394,21 @@
    {
     "key": "ig/hear",
     "posts": 27,
-    "views": 68,
+    "views": 69,
     "engaged": 3,
-    "eng_rate_pct": 4.41,
+    "eng_rate_pct": 4.35,
     "median_views": 2,
     "median_views_day1": 1.0,
     "median_views_day7": 1.0,
     "with_day7": 22,
-    "median_watch_s": 1.5
+    "median_watch_s": 1.6
    },
    {
     "key": "ig/nature",
     "posts": 104,
-    "views": 1097,
+    "views": 1098,
     "engaged": 128,
-    "eng_rate_pct": 11.67,
+    "eng_rate_pct": 11.66,
     "median_views": 3.0,
     "median_views_day1": 2.0,
     "median_views_day7": 3.0,
@@ -20600,21 +20600,21 @@
    {
     "key": "ig/hear/words",
     "posts": 27,
-    "views": 68,
+    "views": 69,
     "engaged": 3,
-    "eng_rate_pct": 4.41,
+    "eng_rate_pct": 4.35,
     "median_views": 2,
     "median_views_day1": 1.0,
     "median_views_day7": 1.0,
     "with_day7": 22,
-    "median_watch_s": 1.5
+    "median_watch_s": 1.6
    },
    {
     "key": "ig/nature/words",
     "posts": 52,
-    "views": 124,
+    "views": 125,
     "engaged": 3,
-    "eng_rate_pct": 2.42,
+    "eng_rate_pct": 2.4,
     "median_views": 2.0,
     "median_views_day1": 1.0,
     "median_views_day7": 1,
@@ -20746,7 +20746,7 @@
    {
     "key": "fb/2026-12-21",
     "posts": 12,
-    "views": 2254,
+    "views": 2255,
     "engaged": 21,
     "eng_rate_pct": 0.93,
     "median_views": 197.5,
@@ -21010,14 +21010,14 @@
    {
     "key": "ig/2026-12-21",
     "posts": 12,
-    "views": 30,
+    "views": 32,
     "engaged": 0,
     "eng_rate_pct": 0.0,
-    "median_views": 2.5,
+    "median_views": 3.0,
     "median_views_day1": 3,
     "median_views_day7": null,
     "with_day7": 0,
-    "median_watch_s": 2.0
+    "median_watch_s": 2.2
    },
    {
     "key": "pin/2026-10-26",
@@ -21420,7 +21420,7 @@
    {
     "key": "fb/14",
     "posts": 43,
-    "views": 17575,
+    "views": 17576,
     "engaged": 177,
     "eng_rate_pct": 1.01,
     "median_views": 188,
@@ -21516,7 +21516,7 @@
    {
     "key": "ig/09",
     "posts": 104,
-    "views": 1510,
+    "views": 1511,
     "engaged": 126,
     "eng_rate_pct": 8.34,
     "median_views": 4.0,
@@ -21612,9 +21612,9 @@
    {
     "key": "ig/17",
     "posts": 61,
-    "views": 435,
+    "views": 436,
     "engaged": 42,
-    "eng_rate_pct": 9.66,
+    "eng_rate_pct": 9.63,
     "median_views": 4,
     "median_views_day1": 3,
     "median_views_day7": 4,
