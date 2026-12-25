@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 11:55",
+ "updated": "2026-12-25 13:31",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -251,7 +251,7 @@
    "x": "Luke 24:38 (KJV) On today's episode of Walking with Jesus: D",
    "url": "/reel/1753029876244487/",
    "age": 1,
-   "v": 119,
+   "v": 120,
    "e": 1,
    "v1": null,
    "v7": null,
@@ -20382,7 +20382,7 @@
    {
     "key": "fb/nature",
     "posts": 82,
-    "views": 20189,
+    "views": 20190,
     "engaged": 205,
     "eng_rate_pct": 1.02,
     "median_views": 135.5,
@@ -20770,7 +20770,7 @@
    {
     "key": "fb/2026-12-21",
     "posts": 12,
-    "views": 2257,
+    "views": 2258,
     "engaged": 21,
     "eng_rate_pct": 0.93,
     "median_views": 197.5,
@@ -21396,7 +21396,7 @@
    {
     "key": "fb/09",
     "posts": 55,
-    "views": 7544,
+    "views": 7545,
     "engaged": 102,
     "eng_rate_pct": 1.35,
     "median_views": 83,

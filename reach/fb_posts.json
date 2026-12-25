@@ -1,5 +1,5 @@
 {
- "updated": "Fri 12/25 11:55 AM",
+ "updated": "Fri 12/25 1:31 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-25",
    "short": 1,
    "long": 0,
-   "short_views": 224,
+   "short_views": 225,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-24",
    "short": 3,
    "long": 0,
-   "short_views": 499,
+   "short_views": 500,
    "long_views": 0,
    "unknown": 0
   },
@@ -191,7 +191,7 @@
    "at": "2026-12-25 09:04",
    "live": "2026-12-25 09:04",
    "len": 15,
-   "views": 224,
+   "views": 225,
    "src": "fb_reels_total_plays",
    "text": "Mark 16:15 (KJV) On today's episode of Walking with Jesus: G",
    "pub": true,
@@ -230,7 +230,7 @@
    "at": "2026-12-24 09:06",
    "live": "2026-12-24 09:06",
    "len": 15,
-   "views": 119,
+   "views": 120,
    "src": "fb_reels_total_plays",
    "text": "Luke 24:38 (KJV) On today's episode of Walking with Jesus: D",
    "pub": true,
