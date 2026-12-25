@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T02:52:02-06:00",
- "updated_label": "Fri 12/25 2:52 AM",
+ "updated": "2026-12-25T13:30:02-06:00",
+ "updated_label": "Fri 12/25 1:30 PM",
  "window_start": "2026-12-25",
  "window_days": 21,
  "goal_days": 14,
@@ -13,12 +13,12 @@
    "builds": "Mon night",
    "reported": "12/25",
    "queued": {
-    "through": "2026-12-25",
-    "count": 1
+    "through": "2026-12-29",
+    "count": 3
    },
    "ready": {
     "through": "2027-01-08",
-    "count": 10
+    "count": 8
    },
    "review": {
     "through": "2027-01-08",
@@ -39,12 +39,12 @@
    "builds": "Mon night",
    "reported": "12/25",
    "queued": {
-    "through": "2026-12-25",
-    "count": 3
+    "through": "2026-12-29",
+    "count": 4
    },
    "ready": {
     "through": "2027-01-08",
-    "count": 17
+    "count": 15
    },
    "review": {
     "through": "2027-01-08",
@@ -65,10 +65,10 @@
    "builds": "Thu night",
    "reported": "12/25",
    "queued": {
-    "count": 0
+    "count": 3
    },
    "ready": {
-    "count": 8
+    "count": 4
    },
    "review": {
     "count": 0,
@@ -81,11 +81,11 @@
   }
  ],
  "buffer": {
-  "youtube": 4,
-  "instagram": 4,
-  "facebook": 4,
-  "tiktok": 4,
-  "through_label": "Mon 12/28 9 AM",
+  "youtube": 7,
+  "instagram": 10,
+  "facebook": 10,
+  "tiktok": 10,
+  "through_label": "Tue 12/29 5 PM",
   "posted_7d": 18
  },
  "needs_you": [
@@ -110,5 +110,5 @@
   "held": 0,
   "note": "Fri noon"
  },
- "next_run": "Fri 11:52 AM"
+ "next_run": "Sun 11:52 AM"
 }
