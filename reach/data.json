@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/26 2:53 AM",
+ "updated": "Sat 12/26 8:09 AM",
  "updated_date": "2026-12-26",
  "platforms": [
   {
@@ -921,7 +921,7 @@
     },
     {
      "d": "2026-12-25",
-     "v": 4,
+     "v": 7,
      "e": 0
     }
    ],
@@ -1053,7 +1053,7 @@
     },
     {
      "d": "2026-12-19",
-     "v": 80,
+     "v": 83,
      "e": 1
     }
    ],
@@ -1526,7 +1526,7 @@
    {
     "t": "2026-12-25T09:04",
     "len": 15,
-    "v": 228,
+    "v": 229,
     "k": "reel",
     "x": "Mark 16:15 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1571,7 +1571,7 @@
    {
     "t": "2026-12-23T14:04",
     "len": 14,
-    "v": 211,
+    "v": 212,
     "k": "reel",
     "x": "Matthew 28:6 (KJV) On today's episode of Walking",
     "ty": "nature",
@@ -1589,7 +1589,7 @@
    {
     "t": "2026-12-22T17:02",
     "len": 23,
-    "v": 161,
+    "v": 162,
     "k": "reel",
     "x": "Luke 11:28 (KJV) Hear Jesus here. Draw closer to",
     "ty": "hear",
@@ -2380,12 +2380,12 @@
      "types": {
       "nature": {
        "n": 55,
-       "tot": 11522,
+       "tot": 11523,
        "med": 174
       },
       "hear": {
        "n": 25,
-       "tot": 9230,
+       "tot": 9231,
        "med": 220
       },
       "tomorrow": {
@@ -2577,7 +2577,7 @@
    "fb": {
     "cur": {
      "posts": 69,
-     "views": 15660,
+     "views": 15662,
      "eng": 174,
      "med": 210
     },
@@ -2645,14 +2645,14 @@
     "nature": {
      "n": 36,
      "med": 210.0,
-     "views": 9212,
+     "views": 9213,
      "eng_pct": 1.4,
      "watch": null
     },
     "hear": {
      "n": 18,
      "med": 211.5,
-     "views": 3630,
+     "views": 3631,
      "eng_pct": 0.8,
      "watch": null
     },

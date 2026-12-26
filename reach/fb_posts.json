@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/26 2:53 AM",
+ "updated": "Sat 12/26 8:09 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-25",
    "short": 3,
    "long": 0,
-   "short_views": 700,
+   "short_views": 701,
    "long_views": 0,
    "unknown": 0
   },
@@ -27,7 +27,7 @@
    "d": "2026-12-23",
    "short": 3,
    "long": 0,
-   "short_views": 587,
+   "short_views": 588,
    "long_views": 0,
    "unknown": 0
   },
@@ -35,7 +35,7 @@
    "d": "2026-12-22",
    "short": 3,
    "long": 0,
-   "short_views": 556,
+   "short_views": 557,
    "long_views": 0,
    "unknown": 0
   },
@@ -209,7 +209,7 @@
    "at": "2026-12-25 09:04",
    "live": "2026-12-25 09:04",
    "len": 15,
-   "views": 228,
+   "views": 229,
    "src": "fb_reels_total_plays",
    "text": "Mark 16:15 (KJV) On today's episode of Walking with Jesus: G",
    "pub": true,
@@ -274,7 +274,7 @@
    "at": "2026-12-23 14:04",
    "live": "2026-12-23 14:04",
    "len": 14,
-   "views": 211,
+   "views": 212,
    "src": "fb_reels_total_plays",
    "text": "Matthew 28:6 (KJV) On today's episode of Walking with Jesus:",
    "pub": true,
@@ -300,7 +300,7 @@
    "at": "2026-12-22 17:02",
    "live": "2026-12-22 17:02",
    "len": 23,
-   "views": 161,
+   "views": 162,
    "src": "fb_reels_total_plays",
    "text": "Luke 11:28 (KJV) Hear Jesus here. Draw closer to Him, and le",
    "pub": true,
