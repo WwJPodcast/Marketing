@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/26 8:09 AM",
+ "updated": "Sat 12/26 10:58 AM",
  "updated_date": "2026-12-26",
  "platforms": [
   {
@@ -1497,14 +1497,23 @@
   "YouTube split since 2026-09-15: shorts 20464 + long-form 491 of 20955 total views; 165 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 409; saved with numbers: 437",
-  "Facebook posts, last 21 days: 55 reels, 0 other videos, 0 over 90s; views known for 55 of 55, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 849 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 55 saved"
+  "Buffer posts read: 411; saved with numbers: 438",
+  "Facebook posts, last 21 days: 55 reels, 0 other videos, 0 over 90s; views known for 55 of 55, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'}); problems: videos: HTTP 500: An unexpected error has occurred. Please retry your request later.",
+  "posts.json: 850 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 54 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
+   {
+    "t": "2026-12-26T09:02",
+    "len": 21,
+    "v": 9,
+    "k": "reel",
+    "x": "Thirty parables. Five days. Starts Monday. A spe",
+    "ty": "promo",
+    "up": false
+   },
    {
     "t": "2026-12-25T17:02",
     "len": 26,
@@ -1517,7 +1526,7 @@
    {
     "t": "2026-12-25T14:02",
     "len": 16,
-    "v": 233,
+    "v": 234,
     "k": "reel",
     "x": "Matthew 28:20 (KJV) On today's episode of Walkin",
     "ty": "nature",
@@ -1989,15 +1998,6 @@
     "k": "reel",
     "x": "Matthew 19:26 (KJV) From this week's episodes of",
     "ty": "nature",
-    "up": false
-   },
-   {
-    "t": "2026-12-05T09:01",
-    "len": 23,
-    "v": 116,
-    "k": "reel",
-    "x": "Which voice do you need today? Matthew, the eyew",
-    "ty": "promo",
     "up": false
    }
   ]
@@ -2578,7 +2578,7 @@
     "cur": {
      "posts": 69,
      "views": 15662,
-     "eng": 174,
+     "eng": 83,
      "med": 210
     },
     "prev": {
@@ -2646,21 +2646,21 @@
      "n": 36,
      "med": 210.0,
      "views": 9213,
-     "eng_pct": 1.4,
+     "eng_pct": 0.8,
      "watch": null
     },
     "hear": {
      "n": 18,
      "med": 211.5,
      "views": 3631,
-     "eng_pct": 0.8,
+     "eng_pct": 0.1,
      "watch": null
     },
     "promo": {
      "n": 15,
      "med": 210,
      "views": 2818,
-     "eng_pct": 0.7,
+     "eng_pct": 0.3,
      "watch": null
     }
    },

@@ -1,17 +1,27 @@
 {
- "updated": "Sat 12/26 8:09 AM",
+ "updated": "Sat 12/26 10:58 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
   "reel": "fb_reels_total_plays"
  },
- "errors": [],
+ "errors": [
+  "videos: HTTP 500: An unexpected error has occurred. Please retry your request later."
+ ],
  "days": [
+  {
+   "d": "2026-12-26",
+   "short": 1,
+   "long": 0,
+   "short_views": 9,
+   "long_views": 0,
+   "unknown": 0
+  },
   {
    "d": "2026-12-25",
    "short": 3,
    "long": 0,
-   "short_views": 701,
+   "short_views": 702,
    "long_views": 0,
    "unknown": 0
   },
@@ -169,14 +179,27 @@
   },
   {
    "d": "2026-12-05",
-   "short": 3,
+   "short": 2,
    "long": 0,
-   "short_views": 571,
+   "short_views": 455,
    "long_views": 0,
    "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "1182778567628154",
+   "type": "reel",
+   "at": "2026-12-26 09:02",
+   "live": "2026-12-26 09:02",
+   "len": 21,
+   "views": 9,
+   "src": "fb_reels_total_plays",
+   "text": "Thirty parables. Five days. Starts Monday. A special five-da",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6855865},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-26T15:02:44+00",
+   "sched": null
+  },
   {
    "id": "1492317036443632",
    "type": "reel",
@@ -196,7 +219,7 @@
    "at": "2026-12-25 14:02",
    "live": "2026-12-25 14:02",
    "len": 16,
-   "views": 233,
+   "views": 234,
    "src": "fb_reels_total_plays",
    "text": "Matthew 28:20 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -877,19 +900,6 @@
    "text": "Matthew 19:26 (KJV) From this week's episodes of Walking wit",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":7643304},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-05T18:02:46+00",
-   "sched": null
-  },
-  {
-   "id": "1514081933433155",
-   "type": "reel",
-   "at": "2026-12-05 09:01",
-   "live": "2026-12-05 09:01",
-   "len": 23,
-   "views": 116,
-   "src": "fb_reels_total_plays",
-   "text": "Which voice do you need today? Matthew, the eyewitness. Mark",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":1073135},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-05T15:01:54+00",
    "sched": null
   }
  ]
