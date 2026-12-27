@@ -1,6 +1,6 @@
 // Progress tab. Reads progress.csv next to this page (sample rows for now; this repo is public).
 (() => {
-const root = document.getElementById('progress'), main = root.closest('main');
+const root = document.getElementById('progressview'), main = root.closest('main');
 let status = 'loading', table = [], asked = false;
 const drawers = {};
 const draw = (n) => { const el = root.querySelector('[data-draw="' + n + '"]'); if (el && !root.hidden) drawers[n](el); };
