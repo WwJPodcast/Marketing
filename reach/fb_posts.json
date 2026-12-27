@@ -1,5 +1,5 @@
 {
- "updated": "Sat 12/26 1:31 PM",
+ "updated": "Sun 12/27 2:53 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-26",
-   "short": 1,
+   "short": 2,
    "long": 0,
-   "short_views": 157,
+   "short_views": 336,
    "long_views": 0,
    "unknown": 0
   },
@@ -35,7 +35,7 @@
    "d": "2026-12-23",
    "short": 3,
    "long": 0,
-   "short_views": 588,
+   "short_views": 589,
    "long_views": 0,
    "unknown": 0
   },
@@ -43,7 +43,7 @@
    "d": "2026-12-22",
    "short": 3,
    "long": 0,
-   "short_views": 557,
+   "short_views": 558,
    "long_views": 0,
    "unknown": 0
   },
@@ -174,24 +174,29 @@
    "short_views": 463,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-12-05",
-   "short": 1,
-   "long": 0,
-   "short_views": 246,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "1441496881143327",
+   "type": "reel",
+   "at": "2026-12-26 15:01",
+   "live": "2026-12-26 15:01",
+   "len": 21,
+   "views": 165,
+   "src": "fb_reels_total_plays",
+   "text": "Which kind of ground are you? The way side, the stony ground",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":22152609},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-26T21:01:34+0",
+   "sched": null
+  },
   {
    "id": "1182778567628154",
    "type": "reel",
    "at": "2026-12-26 09:02",
    "live": "2026-12-26 09:02",
    "len": 21,
-   "views": 157,
+   "views": 171,
    "src": "fb_reels_total_plays",
    "text": "Thirty parables. Five days. Starts Monday. A special five-da",
    "pub": true,
@@ -295,7 +300,7 @@
    "at": "2026-12-23 14:04",
    "live": "2026-12-23 14:04",
    "len": 14,
-   "views": 212,
+   "views": 213,
    "src": "fb_reels_total_plays",
    "text": "Matthew 28:6 (KJV) On today's episode of Walking with Jesus:",
    "pub": true,
@@ -334,7 +339,7 @@
    "at": "2026-12-22 14:04",
    "live": "2026-12-22 14:04",
    "len": 15,
-   "views": 206,
+   "views": 207,
    "src": "fb_reels_total_plays",
    "text": "The dishes. The commute. The dog walk. Bring Jesus into the ",
    "pub": true,
@@ -872,19 +877,6 @@
    "text": "Why are there four Gospels? Hear them as one. Matthew, Mark,",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":927937},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-06T15:02:15+000",
-   "sched": null
-  },
-  {
-   "id": "1168928868952579",
-   "type": "reel",
-   "at": "2026-12-05 18:01",
-   "live": "2026-12-05 18:01",
-   "len": 13,
-   "views": 246,
-   "src": "fb_reels_total_plays",
-   "text": "Matthew 20:16 (KJV) From this week's episodes of Walking wit",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6746365},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-06T00:01:34+00",
    "sched": null
   }
  ]
