@@ -1,5 +1,5 @@
 {
- "updated": "Sun 12/27 8:31 AM",
+ "updated": "Sun 12/27 11:30 AM",
  "updated_date": "2026-12-27",
  "platforms": [
   {
@@ -1498,8 +1498,8 @@
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
   "Buffer posts read: 413; saved with numbers: 441",
-  "Facebook posts, last 21 days: 54 reels, 0 other videos, 0 over 90s; views known for 54 of 54, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 856 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 54 saved"
+  "Facebook posts, last 21 days: 53 reels, 0 other videos, 0 over 90s; views known for 53 of 53, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 856 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 53 saved"
  ],
  "fb_posts": {
   "long_over": 90,
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-12-26T15:01",
     "len": 21,
-    "v": 166,
+    "v": 169,
     "k": "reel",
     "x": "Which kind of ground are you? The way side, the ",
     "ty": "promo",
@@ -1544,7 +1544,7 @@
    {
     "t": "2026-12-25T09:04",
     "len": 15,
-    "v": 229,
+    "v": 230,
     "k": "reel",
     "x": "Mark 16:15 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1980,15 +1980,6 @@
     "k": "reel",
     "x": "John 11:43 (KJV) From this week's episodes of Wa",
     "ty": "nature",
-    "up": false
-   },
-   {
-    "t": "2026-12-06T09:02",
-    "len": 18,
-    "v": 219,
-    "k": "reel",
-    "x": "Why are there four Gospels? Hear them as one. Ma",
-    "ty": "promo",
     "up": false
    }
   ]
@@ -2559,7 +2550,7 @@
     "cur": {
      "posts": 68,
      "views": 13238,
-     "eng": 125,
+     "eng": 117,
      "med": 208.5
     },
     "prev": {
@@ -2627,7 +2618,7 @@
      "n": 36,
      "med": 188.5,
      "views": 6959,
-     "eng_pct": 1.2,
+     "eng_pct": 1.1,
      "watch": null
     },
     "hear": {
@@ -2641,7 +2632,7 @@
      "n": 14,
      "med": 211.0,
      "views": 2609,
-     "eng_pct": 0.6,
+     "eng_pct": 0.5,
      "watch": null
     }
    },
