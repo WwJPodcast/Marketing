@@ -61,6 +61,26 @@ select{flex:1;font:16px Inter,system-ui,sans-serif;padding:11px 10px;border:1px 
 .tabs a{display:flex;align-items:center;justify-content:center;min-height:40px;border-radius:10px;font-size:15px;font-weight:600;color:#45474C;text-decoration:none}
 .tabs a[aria-current=page]{background:#FFF;color:#1B1D21}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #2F6FEB;outline-offset:2px}
+.pg{--color-fg:#1B1D21;--color-fg-muted:#5D6168;--color-panel:#FFF;--color-border-line:#E2E0DA;--color-ok:#2E7D32;--color-warn:#C77700;--cds-text-secondary:#5D6168;--cds-chart-grid:#E2E0DA;--cds-gap-lg:20px;--cds-gap-md:10px;--cds-pad-lg:16px;--cds-radius:14px;--cds-font-size-title:28px;--cds-font-size-heading:18px;--cds-font-size-caption:13px;--font-anthropic-sans:Inter,system-ui,sans-serif;display:flex;flex-direction:column;gap:var(--cds-gap-lg);color:var(--color-fg);font-family:var(--font-anthropic-sans)}
+.pg h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.pg h2{font-size:var(--cds-font-size-heading);margin:0}
+.pg p{margin:0}
+.pc{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-md)}
+.mut{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.nav{display:flex;align-items:center;gap:8px}.nav h2{flex:1}
+.nav button{min-width:40px;min-height:40px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:none;color:inherit;cursor:pointer;font:inherit}
+.nav button:disabled{opacity:.3}
+.pg svg{display:block;width:100%}
+.pg svg text{font-size:12px;fill:var(--cds-text-secondary)}
+.r{display:flex;justify-content:space-between;gap:8px}
+.bar{height:9px;border-radius:5px;background:var(--color-border-line);margin:4px 0 10px}.bar i{display:block;height:9px;border-radius:5px}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;font-size:var(--cds-font-size-caption)}
+.cal div{min-height:44px;border-radius:8px;border:1px solid var(--color-border-line);display:flex;flex-direction:column;justify-content:center}
+.cal .h{min-height:0;border:0;color:var(--color-fg-muted)}
+.cal .e{border:0}
+.cal .hit{border:2px solid var(--color-ok);background:color-mix(in srgb,var(--color-ok) 22%,transparent)}
+.cal .miss{border:2px dashed var(--color-warn)}
+main.show-progress #app,main.show-progress #setup,main.show-progress #sub{display:none!important}
 </style>
 </head>
 <body>
@@ -69,7 +89,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #2F6F
 <h1>2027 dashboard</h1>
 <p class="sub" id="sub">Loading…</p>
 </div>
-<nav class="tabs" aria-label="Sections"><a href="./" aria-current="page">Today</a><a href="https://claude.ai/artifact/DbY2tR5M42MkBZN8QeyDDC" target="_blank" rel="noopener">Progress ↗</a></nav>
+<nav class="tabs" aria-label="Sections"><a href="#today" aria-current="page">Today</a><a href="#progress">Progress</a></nav>
 <section class="card" id="setup" hidden>
 <h2>Save your ticks</h2>
 <p class="note" id="setupnote">Paste your dashboard access key to save ticks. It stays in this browser only.</p>
@@ -80,6 +100,18 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #2F6F
 <button class="link" id="cancelkey" type="button">Not now</button>
 </form>
 </section>
+<div id="progress" hidden>
+<div class="pg">
+<div><p class="mut"><b>Sample numbers and targets, not yours.</b></p><p class="mut" data-draw="status">—</p></div>
+<section class="pc" id="year"><div><h2>Year to date</h2><p class="mut">Dots are days, lines are 7-day averages</p></div>
+<div data-draw="chart" style="min-height:420px">—</div></section>
+<section class="pc" id="week"><div class="nav"><h2>Week review</h2><button id="wp" type="button" aria-label="Previous week">‹</button><button id="wn" type="button" aria-label="Next week">›</button></div>
+<div data-draw="week">—</div><p class="mut">Targets are placeholders.</p></section>
+<section class="pc" id="month"><div class="nav"><h2>Month</h2><button id="mp" type="button" aria-label="Previous month">‹</button><button id="mn" type="button" aria-label="Next month">›</button></div>
+<div data-draw="month">—</div>
+<p class="mut">Solid box: hit protein. Dashed: under. G gym, B bike, ✕ planned workout missed. Days with nothing planned are never missed.</p></section>
+</div>
+</div>
 <div id="app" hidden style="display:flex;flex-direction:column;gap:20px">
 <div class="dash" id="dash"></div>
 <div class="status" id="status" role="status" aria-live="polite"></div>
@@ -100,6 +132,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #2F6F
 <button class="link" id="preview" type="button">Preview the day-complete rewards</button>
 </div>
 </main>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js" defer></script>
 <script src="dash.js?v=1223a"></script>
 <script src="rewards.js?v=1216b"></script>
 <script>
@@ -282,5 +315,6 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden && da
 start();
 }
 </script>
+<script src="progress.js?v=1226a" defer></script>
 </body>
 </html>
