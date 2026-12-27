@@ -125,6 +125,7 @@ main.show-progress #app,main.show-progress #setup,main.show-progress #sub{displa
 <div class="two"><select id="addcat" aria-label="Project"></select><button class="btn" type="submit">Add</button></div>
 <button class="link" id="addcancel" type="button">Cancel</button>
 </form></section>
+<section class="card" id="supps" hidden><div class="head"><h2>Supplement totals</h2><span class="count" id="suppcount"></span></div><div id="suppitems"></div></section>
 <section class="card" id="wwj" hidden><div class="head"><h2>WWJ pipeline</h2><span class="count" id="wwjwhen"></span></div><div id="wwjitems"></div><p class="note" style="padding:8px 4px 0"><a href="../" style="color:#2F5FBF">Full pipeline status</a></p></section>
 <section class="card"><div class="head"><h2 id="goaltitle"></h2><span class="count" id="goalcount"></span></div><div id="goals"></div></section>
 <section class="card"><h2 style="font-size:16px">Coming up</h2><p class="note" id="coming"></p></section>
@@ -221,6 +222,18 @@ function row(t, s, k, isKid, canSkip) {
     (t.added && !isKid ? '<button class="del" type="button" data-del="' + E(t.id) + '" aria-label="Delete: ' + E(t.text) + '">\u00d7</button>' : '') +
     (tag && !isKid ? '<span class="tag" style="background:' + tag[1] + ';color:' + tag[2] + '">' + E(tag[0] + (t.adds ? ' +' + t.adds : '')) + '</span>' : '') + '</div>';
 }
+// Label totals for one AM and one PM supplement stack. Totals only, no product list: this page is public.
+const STACK = { suppam: { cal: 47.5, protein: 4, carbs: 5, fat: 1.25, creatine: 5 }, supppm: { cal: 37.5, protein: 0, carbs: 0, fat: 3.75, creatine: 5 } };
+function renderSupps(dates) {
+  const sum = (days) => { const t = { n: 0, cal: 0, protein: 0, carbs: 0, fat: 0, creatine: 0 };
+    for (const s of days) for (const id in STACK) if (data.done[s + ':' + id]) { t.n++; for (const k in STACK[id]) t[k] += STACK[id][k]; }
+    return t; };
+  const line = (label, t) => '<div class="row"><span class="txt"><b>' + label + '</b><br><span class="count">' + Math.round(t.cal) + ' cal \u00b7 protein ' + Math.round(t.protein) + ' g \u00b7 carbs ' + Math.round(t.carbs) + ' g \u00b7 fat ' + Math.round(t.fat) + ' g \u00b7 creatine ' + t.creatine + ' g</span></span></div>';
+  const week = sum(dates);
+  $('suppcount').textContent = week.n + ' of 14 stacks this week';
+  $('suppitems').innerHTML = line(sel === today ? 'Today' : Dash.longDate(sel), sum([sel])) + line('This week', week);
+  $('supps').hidden = false;
+}
 function render() {
   const st = Dash.weekStats(data, sel);
   $('dash').innerHTML = Dash.blocksHTML(st, { todayLabel: sel === today ? 'Today' : Dash.DOW[Dash.dow(sel)].replace(/^./, (c) => c.toUpperCase()) });
@@ -239,6 +252,7 @@ function render() {
   $('goaltitle').textContent = Dash.monthName(mk) + ' goals';
   $('goalcount').textContent = goals.filter((g) => data.done[mk + ':' + g.id]).length + ' of ' + goals.length + ' done';
   $('goals').innerHTML = goals.length ? goals.map((g) => row(g, mk, mk + ':' + g.id)).join('') : '<p class="note" style="padding:0 4px">No goals set yet.</p>';
+  renderSupps(st.dates);
   const np = Dash.nextPrepWeek(today);
   $('coming').textContent = np ? 'Sermon prep goes on each weekday in the week before the first Sunday of the month. Next: ' + Dash.longDate(np).replace(/^\w+, /, '') + ' to ' + Dash.longDate(Dash.addDays(np, 4)).replace(/^\w+, /, '') + ', for Sunday, ' + Dash.longDate(Dash.addDays(np, 6)).replace(/^\w+, /, '') + '.' : '';
 }
