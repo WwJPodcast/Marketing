@@ -1,5 +1,5 @@
 {
- "updated": "Sun 12/27 2:53 AM",
+ "updated": "Sun 12/27 8:31 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-26",
    "short": 2,
    "long": 0,
-   "short_views": 336,
+   "short_views": 337,
    "long_views": 0,
    "unknown": 0
   },
@@ -35,7 +35,7 @@
    "d": "2026-12-23",
    "short": 3,
    "long": 0,
-   "short_views": 589,
+   "short_views": 590,
    "long_views": 0,
    "unknown": 0
   },
@@ -183,7 +183,7 @@
    "at": "2026-12-26 15:01",
    "live": "2026-12-26 15:01",
    "len": 21,
-   "views": 165,
+   "views": 166,
    "src": "fb_reels_total_plays",
    "text": "Which kind of ground are you? The way side, the stony ground",
    "pub": true,
@@ -313,7 +313,7 @@
    "at": "2026-12-23 09:05",
    "live": "2026-12-23 09:05",
    "len": 16,
-   "views": 133,
+   "views": 134,
    "src": "fb_reels_total_plays",
    "text": "Matthew 28:10 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
