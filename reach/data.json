@@ -1,5 +1,5 @@
 {
- "updated": "Sun 12/27 11:30 AM",
+ "updated": "Sun 12/27 1:31 PM",
  "updated_date": "2026-12-27",
  "platforms": [
   {
@@ -1498,8 +1498,8 @@
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
   "Buffer posts read: 413; saved with numbers: 441",
-  "Facebook posts, last 21 days: 53 reels, 0 other videos, 0 over 90s; views known for 53 of 53, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 856 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 53 saved"
+  "Facebook posts, last 21 days: 52 reels, 0 other videos, 0 over 90s; views known for 52 of 52, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 856 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 52 saved"
  ],
  "fb_posts": {
   "long_over": 90,
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-12-26T15:01",
     "len": 21,
-    "v": 169,
+    "v": 170,
     "k": "reel",
     "x": "Which kind of ground are you? The way side, the ",
     "ty": "promo",
@@ -1970,15 +1970,6 @@
     "v": 156,
     "k": "reel",
     "x": "Matthew 22:37 (KJV) On today's episode of Walkin",
-    "ty": "nature",
-    "up": false
-   },
-   {
-    "t": "2026-12-06T12:03",
-    "len": 14,
-    "v": 244,
-    "k": "reel",
-    "x": "John 11:43 (KJV) From this week's episodes of Wa",
     "ty": "nature",
     "up": false
    }
@@ -2550,7 +2541,7 @@
     "cur": {
      "posts": 68,
      "views": 13238,
-     "eng": 117,
+     "eng": 125,
      "med": 208.5
     },
     "prev": {
@@ -2618,7 +2609,7 @@
      "n": 36,
      "med": 188.5,
      "views": 6959,
-     "eng_pct": 1.1,
+     "eng_pct": 1.2,
      "watch": null
     },
     "hear": {
@@ -2632,7 +2623,7 @@
      "n": 14,
      "med": 211.0,
      "views": 2609,
-     "eng_pct": 0.5,
+     "eng_pct": 0.6,
      "watch": null
     }
    },

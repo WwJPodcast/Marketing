@@ -1,5 +1,5 @@
 {
- "updated": "Sun 12/27 11:30 AM",
+ "updated": "Sun 12/27 1:31 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-26",
    "short": 2,
    "long": 0,
-   "short_views": 340,
+   "short_views": 341,
    "long_views": 0,
    "unknown": 0
   },
@@ -166,14 +166,6 @@
    "short_views": 314,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-12-06",
-   "short": 1,
-   "long": 0,
-   "short_views": 244,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
@@ -183,7 +175,7 @@
    "at": "2026-12-26 15:01",
    "live": "2026-12-26 15:01",
    "len": 21,
-   "views": 169,
+   "views": 170,
    "src": "fb_reels_total_plays",
    "text": "Which kind of ground are you? The way side, the stony ground",
    "pub": true,
@@ -851,19 +843,6 @@
    "text": "Matthew 22:37 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6666707},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-07T20:03:45+00",
-   "sched": null
-  },
-  {
-   "id": "2342610736523670",
-   "type": "reel",
-   "at": "2026-12-06 12:03",
-   "live": "2026-12-06 12:03",
-   "len": 14,
-   "views": 244,
-   "src": "fb_reels_total_plays",
-   "text": "John 11:43 (KJV) From this week's episodes of Walking with J",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":12450017},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-06T18:03:06+0",
    "sched": null
   }
  ]
