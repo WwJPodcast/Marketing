@@ -57,7 +57,10 @@ select{flex:1;font:16px Inter,system-ui,sans-serif;padding:11px 10px;border:1px 
 .row.skipped .chk,.row.skipped .tag{opacity:.35}
 .del{flex:none;width:32px;height:32px;border:0;background:none;color:#8A8D93;font-size:20px;line-height:1;cursor:pointer;border-radius:8px}
 .link{background:none;border:0;padding:0;font:13px Inter,system-ui,sans-serif;color:#5D6168;text-decoration:underline;cursor:pointer;align-self:flex-start;min-height:32px}
-button:focus-visible,input:focus-visible{outline:2px solid #2F6FEB;outline-offset:2px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;background:#E7E5DF;border-radius:14px}
+.tabs a{display:flex;align-items:center;justify-content:center;min-height:40px;border-radius:10px;font-size:15px;font-weight:600;color:#45474C;text-decoration:none}
+.tabs a[aria-current=page]{background:#FFF;color:#1B1D21}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #2F6FEB;outline-offset:2px}
 </style>
 </head>
 <body>
@@ -66,6 +69,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #2F6FEB;outline-offse
 <h1>2027 dashboard</h1>
 <p class="sub" id="sub">Loading…</p>
 </div>
+<nav class="tabs" aria-label="Sections"><a href="./" aria-current="page">Today</a><a href="https://claude.ai/artifact/DbY2tR5M42MkBZN8QeyDDC" target="_blank" rel="noopener">Progress ↗</a></nav>
 <section class="card" id="setup" hidden>
 <h2>Save your ticks</h2>
 <p class="note" id="setupnote">Paste your dashboard access key to save ticks. It stays in this browser only.</p>
