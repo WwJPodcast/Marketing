@@ -1,17 +1,19 @@
 {
- "updated": "Mon 12/28 11:45 AM",
+ "updated": "Mon 12/28 1:30 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
   "reel": "fb_reels_total_plays"
  },
- "errors": [],
+ "errors": [
+  "videos: HTTP 500: An unexpected error has occurred. Please retry your request later."
+ ],
  "days": [
   {
    "d": "2026-12-28",
    "short": 1,
    "long": 0,
-   "short_views": 55,
+   "short_views": 65,
    "long_views": 0,
    "unknown": 0
   },
@@ -183,7 +185,7 @@
    "at": "2026-12-28 09:06",
    "live": "2026-12-28 09:06",
    "len": 15,
-   "views": 55,
+   "views": 65,
    "src": "fb_reels_total_plays",
    "text": "Matthew 13:3 (KJV) On today's episode of Walking with Jesus:",
    "pub": true,

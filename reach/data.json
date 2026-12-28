@@ -1,5 +1,5 @@
 {
- "updated": "Mon 12/28 11:45 AM",
+ "updated": "Mon 12/28 1:30 PM",
  "updated_date": "2026-12-28",
  "platforms": [
   {
@@ -71,8 +71,8 @@
     },
     {
      "d": "2026-12-24",
-     "v": 42,
-     "e": 6
+     "v": 40,
+     "e": 7
     },
     {
      "d": "2026-12-25",
@@ -208,8 +208,8 @@
     },
     {
      "d": "2026-12-19",
-     "v": 452,
-     "e": 64
+     "v": 450,
+     "e": 65
     }
    ],
    "through": "2026-12-25",
@@ -1494,11 +1494,11 @@
   }
  ],
  "notes": [
-  "YouTube split since 2026-09-15: shorts 20576 + long-form 504 of 21080 total views; 169 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
+  "YouTube split since 2026-09-15: shorts 20576 + long-form 504 of 21078 total views; 169 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
   "Buffer posts read: 415; saved with numbers: 442",
-  "Facebook posts, last 21 days: 53 reels, 0 other videos, 0 over 90s; views known for 53 of 53, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "Facebook posts, last 21 days: 53 reels, 0 other videos, 0 over 90s; views known for 53 of 53, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'}); problems: videos: HTTP 500: An unexpected error has occurred. Please retry your request later.",
   "posts.json: 860 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 52 saved"
  ],
  "fb_posts": {
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-12-28T09:06",
     "len": 15,
-    "v": 55,
+    "v": 65,
     "k": "reel",
     "x": "Matthew 13:3 (KJV) On today's episode of Walking",
     "ty": "nature",
