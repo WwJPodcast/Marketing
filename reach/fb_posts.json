@@ -1,5 +1,5 @@
 {
- "updated": "Mon 12/28 1:30 PM",
+ "updated": "Mon 12/28 3:41 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,9 +11,9 @@
  "days": [
   {
    "d": "2026-12-28",
-   "short": 1,
+   "short": 2,
    "long": 0,
-   "short_views": 65,
+   "short_views": 117,
    "long_views": 0,
    "unknown": 0
   },
@@ -171,21 +171,34 @@
   },
   {
    "d": "2026-12-07",
-   "short": 3,
+   "short": 2,
    "long": 0,
-   "short_views": 314,
+   "short_views": 158,
    "long_views": 0,
    "unknown": 0
   }
  ],
  "items": [
   {
+   "id": "2245752009680578",
+   "type": "reel",
+   "at": "2026-12-28 14:04",
+   "live": "2026-12-28 14:04",
+   "len": 13,
+   "views": 48,
+   "src": "fb_reels_total_plays",
+   "text": "Matthew 13:8 (KJV) On today's episode of Walking with Jesus:",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":3879033},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-28T20:04:41+00",
+   "sched": null
+  },
+  {
    "id": "1895023895012565",
    "type": "reel",
    "at": "2026-12-28 09:06",
    "live": "2026-12-28 09:06",
    "len": 15,
-   "views": 65,
+   "views": 69,
    "src": "fb_reels_total_plays",
    "text": "Matthew 13:3 (KJV) On today's episode of Walking with Jesus:",
    "pub": true,
@@ -853,19 +866,6 @@
    "text": "Mark 8:18 (KJV) Hear Jesus here. Draw closer to Him, and let",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":4950617},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-07T23:02:33+00",
-   "sched": null
-  },
-  {
-   "id": "1684831173195431",
-   "type": "reel",
-   "at": "2026-12-07 14:03",
-   "live": "2026-12-07 14:03",
-   "len": 15,
-   "views": 156,
-   "src": "fb_reels_total_plays",
-   "text": "Matthew 22:37 (KJV) On today's episode of Walking with Jesus",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6666707},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-07T20:03:45+00",
    "sched": null
   }
  ]
