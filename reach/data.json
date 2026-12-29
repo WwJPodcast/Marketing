@@ -1,5 +1,5 @@
 {
- "updated": "Tue 12/29 9:45 AM",
+ "updated": "Tue 12/29 1:05 PM",
  "updated_date": "2026-12-29",
  "platforms": [
   {
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-12-29T09:06",
     "len": 15,
-    "v": 2,
+    "v": 108,
     "k": "reel",
     "x": "Matthew 18:22 (KJV) On today's episode of Walkin",
     "ty": "nature",
@@ -1589,7 +1589,7 @@
    {
     "t": "2026-12-24T17:02",
     "len": 23,
-    "v": 241,
+    "v": 242,
     "k": "reel",
     "x": "John 10:3 (KJV) Hear Jesus here. Draw closer to ",
     "ty": "hear",
@@ -2367,7 +2367,7 @@
       },
       "hear": {
        "n": 27,
-       "tot": 9711,
+       "tot": 9712,
        "med": 220
       },
       "tomorrow": {
@@ -2559,7 +2559,7 @@
    "fb": {
     "cur": {
      "posts": 69,
-     "views": 13637,
+     "views": 13638,
      "eng": 124,
      "med": 211
     },
@@ -2634,7 +2634,7 @@
     "hear": {
      "n": 19,
      "med": 218,
-     "views": 3909,
+     "views": 3910,
      "eng_pct": 0.8,
      "watch": null
     },

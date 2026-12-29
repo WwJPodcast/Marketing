@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 09:45",
+ "updated": "2026-12-29 13:05",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -761,7 +761,7 @@
    "x": "John 10:3 (KJV) Hear Jesus here. Draw closer to Him, and let",
    "url": "/reel/2237280860481743/",
    "age": 5,
-   "v": 241,
+   "v": 242,
    "e": 1,
    "v1": 241,
    "v7": null,
@@ -21098,7 +21098,7 @@
    {
     "key": "fb/hear",
     "posts": 28,
-    "views": 9962,
+    "views": 9963,
     "engaged": 131,
     "eng_rate_pct": 1.31,
     "median_views": 221.5,
@@ -21498,7 +21498,7 @@
    {
     "key": "fb/2026-12-21",
     "posts": 17,
-    "views": 3320,
+    "views": 3321,
     "engaged": 30,
     "eng_rate_pct": 0.9,
     "median_views": 210,
@@ -22244,7 +22244,7 @@
    {
     "key": "fb/17",
     "posts": 45,
-    "views": 7985,
+    "views": 7986,
     "engaged": 62,
     "eng_rate_pct": 0.78,
     "median_views": 207,
