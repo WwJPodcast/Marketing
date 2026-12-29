@@ -1,5 +1,5 @@
 {
- "updated": "Tue 12/29 1:05 PM",
+ "updated": "Tue 12/29 1:31 PM",
  "updated_date": "2026-12-29",
  "platforms": [
   {
@@ -1498,7 +1498,7 @@
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
   "Buffer posts read: 421; saved with numbers: 448",
-  "Facebook posts, last 21 days: 53 reels, 0 other videos, 0 over 90s; views known for 53 of 53, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "Facebook posts, last 21 days: 53 reels, 0 other videos, 0 over 90s; views known for 53 of 53, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'}); problems: videos: HTTP 500: An unexpected error has occurred. Please retry your request later.",
   "posts.json: 870 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 52 saved"
  ],
  "fb_posts": {

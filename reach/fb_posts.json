@@ -1,11 +1,13 @@
 {
- "updated": "Tue 12/29 1:05 PM",
+ "updated": "Tue 12/29 1:31 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
   "reel": "fb_reels_total_plays"
  },
- "errors": [],
+ "errors": [
+  "videos: HTTP 500: An unexpected error has occurred. Please retry your request later."
+ ],
  "days": [
   {
    "d": "2026-12-29",
