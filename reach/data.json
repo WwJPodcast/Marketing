@@ -1,5 +1,5 @@
 {
- "updated": "Tue 12/29 2:53 AM",
+ "updated": "Tue 12/29 9:45 AM",
  "updated_date": "2026-12-29",
  "platforms": [
   {
@@ -706,7 +706,7 @@
     },
     {
      "d": "2026-12-28",
-     "v": 496,
+     "v": 497,
      "e": 2
     }
    ],
@@ -838,7 +838,7 @@
     },
     {
      "d": "2026-12-22",
-     "v": 3232,
+     "v": 3233,
      "e": 38
     }
    ],
@@ -921,7 +921,7 @@
     },
     {
      "d": "2026-12-28",
-     "v": 6,
+     "v": 13,
      "e": 0
     }
    ],
@@ -1053,7 +1053,7 @@
     },
     {
      "d": "2026-12-22",
-     "v": 103,
+     "v": 110,
      "e": 6
     }
    ],
@@ -1497,18 +1497,27 @@
   "YouTube split since 2026-09-15: shorts 20599 + long-form 508 of 21107 total views; 171 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 419; saved with numbers: 446",
-  "Facebook posts, last 21 days: 52 reels, 0 other videos, 0 over 90s; views known for 52 of 52, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 868 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 52 saved"
+  "Buffer posts read: 421; saved with numbers: 448",
+  "Facebook posts, last 21 days: 53 reels, 0 other videos, 0 over 90s; views known for 53 of 53, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 870 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 52 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
    {
+    "t": "2026-12-29T09:06",
+    "len": 15,
+    "v": 2,
+    "k": "reel",
+    "x": "Matthew 18:22 (KJV) On today's episode of Walkin",
+    "ty": "nature",
+    "up": false
+   },
+   {
     "t": "2026-12-28T17:02",
     "len": 25,
-    "v": 249,
+    "v": 251,
     "k": "reel",
     "x": "Mark 4:24 (KJV) Hear Jesus here. Draw closer to ",
     "ty": "hear",
@@ -2428,7 +2437,7 @@
       },
       "hear": {
        "n": 28,
-       "tot": 74,
+       "tot": 75,
        "med": 2
       },
       "promo": {
@@ -2564,7 +2573,7 @@
    "ig": {
     "cur": {
      "posts": 70,
-     "views": 185,
+     "views": 186,
      "eng": 6,
      "med": 2.0
     },
@@ -2647,8 +2656,8 @@
     },
     "hear": {
      "n": 20,
-     "med": 2.5,
-     "views": 58,
+     "med": 3.0,
+     "views": 59,
      "eng_pct": 1.7,
      "watch": 2.4
     },
@@ -2750,7 +2759,7 @@
      [
       17,
       25,
-      2
+      3
      ]
     ],
     "tt": [
