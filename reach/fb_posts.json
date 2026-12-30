@@ -1,19 +1,17 @@
 {
- "updated": "Tue 12/29 1:31 PM",
+ "updated": "Wed 12/30 2:53 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
   "reel": "fb_reels_total_plays"
  },
- "errors": [
-  "videos: HTTP 500: An unexpected error has occurred. Please retry your request later."
- ],
+ "errors": [],
  "days": [
   {
    "d": "2026-12-29",
-   "short": 1,
+   "short": 3,
    "long": 0,
-   "short_views": 108,
+   "short_views": 592,
    "long_views": 0,
    "unknown": 0
   },
@@ -37,7 +35,7 @@
    "d": "2026-12-25",
    "short": 3,
    "long": 0,
-   "short_views": 706,
+   "short_views": 707,
    "long_views": 0,
    "unknown": 0
   },
@@ -141,7 +139,7 @@
    "d": "2026-12-12",
    "short": 2,
    "long": 0,
-   "short_views": 454,
+   "short_views": 455,
    "long_views": 0,
    "unknown": 0
   },
@@ -168,24 +166,42 @@
    "short_views": 616,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-12-08",
-   "short": 2,
-   "long": 0,
-   "short_views": 357,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "1513300160166899",
+   "type": "reel",
+   "at": "2026-12-29 17:03",
+   "live": "2026-12-29 17:03",
+   "len": 25,
+   "views": 196,
+   "src": "fb_reels_total_plays",
+   "text": "John 14:24 (KJV) Hear Jesus here. Draw closer to Him, and le",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":11043099},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-29T23:03:47+0",
+   "sched": null
+  },
+  {
+   "id": "1422288806491214",
+   "type": "reel",
+   "at": "2026-12-29 14:04",
+   "live": "2026-12-29 14:04",
+   "len": 16,
+   "views": 267,
+   "src": "fb_reels_total_plays",
+   "text": "A lawyer asked Jesus one question. Who is my neighbor? Jesus",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":22439954},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-29T20:04:59+0",
+   "sched": null
+  },
   {
    "id": "1220963557019879",
    "type": "reel",
    "at": "2026-12-29 09:06",
    "live": "2026-12-29 09:06",
    "len": 15,
-   "views": 108,
+   "views": 129,
    "src": "fb_reels_total_plays",
    "text": "Matthew 18:22 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -276,7 +292,7 @@
    "at": "2026-12-25 14:02",
    "live": "2026-12-25 14:02",
    "len": 16,
-   "views": 237,
+   "views": 238,
    "src": "fb_reels_total_plays",
    "text": "Matthew 28:20 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -705,7 +721,7 @@
    "at": "2026-12-12 15:02",
    "live": "2026-12-12 15:02",
    "len": 17,
-   "views": 224,
+   "views": 225,
    "src": "fb_reels_total_plays",
    "text": "This is the opposite of scrolling. Fifteen quiet minutes wit",
    "pub": true,
@@ -840,32 +856,6 @@
    "text": "Matthew 24:4 (KJV) On today's episode of Walking with Jesus:",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6226213},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-09T20:03:13+00",
-   "sched": null
-  },
-  {
-   "id": "2088651928471409",
-   "type": "reel",
-   "at": "2026-12-08 19:02",
-   "live": "2026-12-08 19:02",
-   "len": 14,
-   "views": 137,
-   "src": "fb_reels_total_plays",
-   "text": "Matthew 23:11 (KJV) On today's episode of Walking with Jesus",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5038635},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-09T01:02:50+00",
-   "sched": null
-  },
-  {
-   "id": "1801556367567704",
-   "type": "reel",
-   "at": "2026-12-08 17:02",
-   "live": "2026-12-08 17:02",
-   "len": 22,
-   "views": 220,
-   "src": "fb_reels_total_plays",
-   "text": "Matthew 13:18 (KJV) Hear Jesus here. Draw closer to Him, and",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":9768844},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-08T23:02:31+00",
    "sched": null
   }
  ]
