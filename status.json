@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T13:30:04-06:00",
- "updated_label": "Tue 12/29 1:30 PM",
- "window_start": "2026-12-29",
+ "updated": "2026-12-30T02:52:04-06:00",
+ "updated_label": "Wed 12/30 2:52 AM",
+ "window_start": "2026-12-30",
  "window_days": 21,
  "goal_days": 14,
  "types": [
@@ -11,14 +11,14 @@
    "rate": "5/wk",
    "per_week": 5,
    "builds": "Mon night",
-   "reported": "12/29",
+   "reported": "12/30",
    "queued": {
-    "through": "2026-12-30",
-    "count": 2
+    "through": "2027-01-01",
+    "count": 3
    },
    "ready": {
     "through": "2027-01-08",
-    "count": 7
+    "count": 5
    },
    "review": {
     "through": "2027-01-08",
@@ -37,14 +37,14 @@
    "rate": "5–9/wk",
    "per_week": 7,
    "builds": "Mon night",
-   "reported": "12/29",
+   "reported": "12/30",
    "queued": {
-    "through": "2026-12-30",
-    "count": 3
+    "through": "2027-01-01",
+    "count": 6
    },
    "ready": {
     "through": "2027-01-08",
-    "count": 12
+    "count": 9
    },
    "review": {
     "through": "2027-01-15",
@@ -63,12 +63,12 @@
    "rate": "4/wk",
    "per_week": 4,
    "builds": "Thu night",
-   "reported": "12/29",
+   "reported": "12/30",
    "queued": {
     "count": 1
    },
    "ready": {
-    "count": 4
+    "count": 3
    },
    "review": {
     "count": 0,
@@ -81,16 +81,16 @@
   }
  ],
  "buffer": {
-  "youtube": 5,
-  "instagram": 6,
-  "facebook": 6,
-  "tiktok": 6,
-  "through_label": "Thu 12/31 9 AM",
+  "youtube": 9,
+  "instagram": 10,
+  "facebook": 10,
+  "tiktok": 10,
+  "through_label": "Sat 1/2 9 AM",
   "posted_7d": 17
  },
  "needs_you": [
   {
-   "what": "Pick Nature-Hear verses 1/11–19",
+   "what": "Pick Nature-Hear verses 1/11–20",
    "due": "by Mon",
    "urgent": true
   },
@@ -100,7 +100,7 @@
    "urgent": false
   },
   {
-   "what": "Pick nature verses 1/18–19",
+   "what": "Pick nature verses 1/18–20",
    "due": "by Mon 1/11",
    "urgent": false
   }
@@ -115,5 +115,5 @@
   "held": 0,
   "note": "Fri noon"
  },
- "next_run": "Tue 8:52 PM"
+ "next_run": "Fri 11:52 AM"
 }
