@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/31 9:16 AM",
+ "updated": "Thu 12/31 1:00 PM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2026-12-31",
    "short": 1,
    "long": 0,
-   "short_views": 0,
+   "short_views": 6,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-30",
    "short": 3,
    "long": 0,
-   "short_views": 577,
+   "short_views": 578,
    "long_views": 0,
    "unknown": 0
   },
@@ -183,7 +183,7 @@
    "at": "2026-12-31 09:08",
    "live": "2026-12-31 09:08",
    "len": 15,
-   "views": 0,
+   "views": 6,
    "src": "fb_reels_total_plays",
    "text": "Luke 19:13 (KJV) On today's episode of Walking with Jesus: P",
    "pub": true,
@@ -222,7 +222,7 @@
    "at": "2026-12-30 09:07",
    "live": "2026-12-30 09:07",
    "len": 15,
-   "views": 129,
+   "views": 130,
    "src": "fb_reels_total_plays",
    "text": "Luke 15:31 (KJV) On today's episode of Walking with Jesus: R",
    "pub": true,

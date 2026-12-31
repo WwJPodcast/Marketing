@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/31 9:16 AM",
+ "updated": "Thu 12/31 1:00 PM",
  "updated_date": "2026-12-31",
  "platforms": [
   {
@@ -921,7 +921,7 @@
     },
     {
      "d": "2026-12-30",
-     "v": 35,
+     "v": 36,
      "e": 0
     }
    ],
@@ -1053,7 +1053,7 @@
     },
     {
      "d": "2026-12-24",
-     "v": 87,
+     "v": 88,
      "e": 5
     }
    ],
@@ -1497,9 +1497,9 @@
   "YouTube split since 2026-09-15: shorts 20634 + long-form 515 of 21149 total views; 175 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 432; saved with numbers: 460",
+  "Buffer posts read: 433; saved with numbers: 461",
   "Facebook posts, last 21 days: 54 reels, 0 other videos, 0 over 90s; views known for 54 of 54, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 889 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 53 saved"
+  "posts.json: 890 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 53 saved"
  ],
  "fb_posts": {
   "long_over": 90,
@@ -1508,7 +1508,7 @@
    {
     "t": "2026-12-31T09:08",
     "len": 15,
-    "v": 0,
+    "v": 6,
     "k": "reel",
     "x": "Luke 19:13 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1535,7 +1535,7 @@
    {
     "t": "2026-12-30T09:07",
     "len": 15,
-    "v": 129,
+    "v": 130,
     "k": "reel",
     "x": "Luke 15:31 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -2539,7 +2539,7 @@
     "cur": {
      "posts": 70,
      "views": 13690,
-     "eng": 48,
+     "eng": 125,
      "med": 210.0
     },
     "prev": {
@@ -2607,21 +2607,21 @@
      "n": 38,
      "med": 189.0,
      "views": 7308,
-     "eng_pct": 0.5,
+     "eng_pct": 1.0,
      "watch": null
     },
     "hear": {
      "n": 19,
      "med": 220,
      "views": 3945,
-     "eng_pct": 0.2,
+     "eng_pct": 0.8,
      "watch": null
     },
     "promo": {
      "n": 13,
      "med": 211,
      "views": 2437,
-     "eng_pct": 0.2,
+     "eng_pct": 0.7,
      "watch": null
     }
    },
