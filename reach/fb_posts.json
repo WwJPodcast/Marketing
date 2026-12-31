@@ -1,5 +1,5 @@
 {
- "updated": "Wed 12/30 1:31 PM",
+ "updated": "Thu 12/31 2:54 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -9,9 +9,9 @@
  "days": [
   {
    "d": "2026-12-30",
-   "short": 1,
+   "short": 3,
    "long": 0,
-   "short_views": 115,
+   "short_views": 575,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +19,7 @@
    "d": "2026-12-29",
    "short": 3,
    "long": 0,
-   "short_views": 598,
+   "short_views": 601,
    "long_views": 0,
    "unknown": 0
   },
@@ -67,7 +67,7 @@
    "d": "2026-12-22",
    "short": 3,
    "long": 0,
-   "short_views": 561,
+   "short_views": 562,
    "long_views": 0,
    "unknown": 0
   },
@@ -166,24 +166,42 @@
    "short_views": 531,
    "long_views": 0,
    "unknown": 0
-  },
-  {
-   "d": "2026-12-09",
-   "short": 3,
-   "long": 0,
-   "short_views": 617,
-   "long_views": 0,
-   "unknown": 0
   }
  ],
  "items": [
+  {
+   "id": "2192527764717170",
+   "type": "reel",
+   "at": "2026-12-30 17:04",
+   "live": "2026-12-30 17:04",
+   "len": 26,
+   "views": 226,
+   "src": "fb_reels_total_plays",
+   "text": "Luke 21:9 (KJV) Hear Jesus here. Draw closer to Him, and let",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":10424754},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-30T23:04:32+0",
+   "sched": null
+  },
+  {
+   "id": "3813139685529176",
+   "type": "reel",
+   "at": "2026-12-30 14:05",
+   "live": "2026-12-30 14:05",
+   "len": 15,
+   "views": 221,
+   "src": "fb_reels_total_plays",
+   "text": "Luke 15:24 (KJV) On today's episode of Walking with Jesus: R",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":2923854},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-30T20:05:22+00",
+   "sched": null
+  },
   {
    "id": "1182743267810423",
    "type": "reel",
    "at": "2026-12-30 09:07",
    "live": "2026-12-30 09:07",
    "len": 15,
-   "views": 115,
+   "views": 128,
    "src": "fb_reels_total_plays",
    "text": "Luke 15:31 (KJV) On today's episode of Walking with Jesus: R",
    "pub": true,
@@ -196,7 +214,7 @@
    "at": "2026-12-29 17:03",
    "live": "2026-12-29 17:03",
    "len": 25,
-   "views": 200,
+   "views": 202,
    "src": "fb_reels_total_plays",
    "text": "John 14:24 (KJV) Hear Jesus here. Draw closer to Him, and le",
    "pub": true,
@@ -209,7 +227,7 @@
    "at": "2026-12-29 14:04",
    "live": "2026-12-29 14:04",
    "len": 16,
-   "views": 268,
+   "views": 269,
    "src": "fb_reels_total_plays",
    "text": "A lawyer asked Jesus one question. Who is my neighbor? Jesus",
    "pub": true,
@@ -430,7 +448,7 @@
    "at": "2026-12-22 14:04",
    "live": "2026-12-22 14:04",
    "len": 15,
-   "views": 210,
+   "views": 211,
    "src": "fb_reels_total_plays",
    "text": "The dishes. The commute. The dog walk. Bring Jesus into the ",
    "pub": true,
@@ -838,45 +856,6 @@
    "text": "Mark 13:37 (KJV) On today's episode of Walking with Jesus: I",
    "pub": true,
    "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":5809120},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-10T20:03:56+00",
-   "sched": null
-  },
-  {
-   "id": "1693267732342450",
-   "type": "reel",
-   "at": "2026-12-09 19:02",
-   "live": "2026-12-09 19:02",
-   "len": 14,
-   "views": 251,
-   "src": "fb_reels_total_plays",
-   "text": "Matthew 24:13 (KJV) On today's episode of Walking with Jesus",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":4039918},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-10T01:02:39+00",
-   "sched": null
-  },
-  {
-   "id": "1188749737174142",
-   "type": "reel",
-   "at": "2026-12-09 17:02",
-   "live": "2026-12-09 17:02",
-   "len": 21,
-   "views": 177,
-   "src": "fb_reels_total_plays",
-   "text": "Luke 9:35 (KJV) Hear Jesus here. Draw closer to Him, and let",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":8096555},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-09T23:02:31+00",
-   "sched": null
-  },
-  {
-   "id": "1171548992236859",
-   "type": "reel",
-   "at": "2026-12-09 14:03",
-   "live": "2026-12-09 14:03",
-   "len": 13,
-   "views": 189,
-   "src": "fb_reels_total_plays",
-   "text": "Matthew 24:4 (KJV) On today's episode of Walking with Jesus:",
-   "pub": true,
-   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":6226213},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-09T20:03:13+00",
    "sched": null
   }
  ]
