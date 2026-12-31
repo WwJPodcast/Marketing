@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/31 2:54 AM",
+ "updated": "Thu 12/31 9:16 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -8,10 +8,18 @@
  "errors": [],
  "days": [
   {
+   "d": "2026-12-31",
+   "short": 1,
+   "long": 0,
+   "short_views": 0,
+   "long_views": 0,
+   "unknown": 0
+  },
+  {
    "d": "2026-12-30",
    "short": 3,
    "long": 0,
-   "short_views": 575,
+   "short_views": 577,
    "long_views": 0,
    "unknown": 0
   },
@@ -19,7 +27,7 @@
    "d": "2026-12-29",
    "short": 3,
    "long": 0,
-   "short_views": 601,
+   "short_views": 602,
    "long_views": 0,
    "unknown": 0
   },
@@ -170,6 +178,19 @@
  ],
  "items": [
   {
+   "id": "4135733283403235",
+   "type": "reel",
+   "at": "2026-12-31 09:08",
+   "live": "2026-12-31 09:08",
+   "len": 15,
+   "views": 0,
+   "src": "fb_reels_total_plays",
+   "text": "Luke 19:13 (KJV) On today's episode of Walking with Jesus: P",
+   "pub": true,
+   "status": "{\"video_status\":\"ready\",\"uploading_phase\":{\"status\":\"complete\",\"bytes_transferred\":8011730},\"processing_phase\":{\"status\":\"complete\"},\"publishing_phase\":{\"status\":\"complete\",\"publish_status\":\"published\",\"publish_time\":\"2026-12-31T15:08:25+00",
+   "sched": null
+  },
+  {
    "id": "2192527764717170",
    "type": "reel",
    "at": "2026-12-30 17:04",
@@ -188,7 +209,7 @@
    "at": "2026-12-30 14:05",
    "live": "2026-12-30 14:05",
    "len": 15,
-   "views": 221,
+   "views": 222,
    "src": "fb_reels_total_plays",
    "text": "Luke 15:24 (KJV) On today's episode of Walking with Jesus: R",
    "pub": true,
@@ -201,7 +222,7 @@
    "at": "2026-12-30 09:07",
    "live": "2026-12-30 09:07",
    "len": 15,
-   "views": 128,
+   "views": 129,
    "src": "fb_reels_total_plays",
    "text": "Luke 15:31 (KJV) On today's episode of Walking with Jesus: R",
    "pub": true,
@@ -214,7 +235,7 @@
    "at": "2026-12-29 17:03",
    "live": "2026-12-29 17:03",
    "len": 25,
-   "views": 202,
+   "views": 203,
    "src": "fb_reels_total_plays",
    "text": "John 14:24 (KJV) Hear Jesus here. Draw closer to Him, and le",
    "pub": true,

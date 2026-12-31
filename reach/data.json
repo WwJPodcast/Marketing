@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/31 2:54 AM",
+ "updated": "Thu 12/31 9:16 AM",
  "updated_date": "2026-12-31",
  "platforms": [
   {
@@ -921,7 +921,7 @@
     },
     {
      "d": "2026-12-30",
-     "v": 3,
+     "v": 35,
      "e": 0
     }
    ],
@@ -1053,7 +1053,7 @@
     },
     {
      "d": "2026-12-24",
-     "v": 55,
+     "v": 87,
      "e": 5
     }
    ],
@@ -1497,14 +1497,23 @@
   "YouTube split since 2026-09-15: shorts 20634 + long-form 515 of 21149 total views; 175 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 431; saved with numbers: 457",
-  "Facebook posts, last 21 days: 53 reels, 0 other videos, 0 over 90s; views known for 53 of 53, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 886 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 53 saved"
+  "Buffer posts read: 432; saved with numbers: 460",
+  "Facebook posts, last 21 days: 54 reels, 0 other videos, 0 over 90s; views known for 54 of 54, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
+  "posts.json: 889 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 53 saved"
  ],
  "fb_posts": {
   "long_over": 90,
   "days": 21,
   "items": [
+   {
+    "t": "2026-12-31T09:08",
+    "len": 15,
+    "v": 0,
+    "k": "reel",
+    "x": "Luke 19:13 (KJV) On today's episode of Walking w",
+    "ty": "nature",
+    "up": false
+   },
    {
     "t": "2026-12-30T17:04",
     "len": 26,
@@ -1517,7 +1526,7 @@
    {
     "t": "2026-12-30T14:05",
     "len": 15,
-    "v": 221,
+    "v": 222,
     "k": "reel",
     "x": "Luke 15:24 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1526,7 +1535,7 @@
    {
     "t": "2026-12-30T09:07",
     "len": 15,
-    "v": 128,
+    "v": 129,
     "k": "reel",
     "x": "Luke 15:31 (KJV) On today's episode of Walking w",
     "ty": "nature",
@@ -1535,7 +1544,7 @@
    {
     "t": "2026-12-29T17:03",
     "len": 25,
-    "v": 202,
+    "v": 203,
     "k": "reel",
     "x": "John 14:24 (KJV) Hear Jesus here. Draw closer to",
     "ty": "hear",
@@ -2402,17 +2411,17 @@
      "types": {
       "nature": {
        "n": 60,
-       "tot": 226,
+       "tot": 237,
        "med": 2
       },
       "hear": {
        "n": 29,
-       "tot": 78,
+       "tot": 82,
        "med": 3
       },
       "promo": {
        "n": 26,
-       "tot": 177,
+       "tot": 180,
        "med": 4
       }
      }
@@ -2530,7 +2539,7 @@
     "cur": {
      "posts": 70,
      "views": 13690,
-     "eng": 125,
+     "eng": 48,
      "med": 210.0
     },
     "prev": {
@@ -2543,7 +2552,7 @@
    "ig": {
     "cur": {
      "posts": 71,
-     "views": 189,
+     "views": 207,
      "eng": 6,
      "med": 2
     },
@@ -2598,21 +2607,21 @@
      "n": 38,
      "med": 189.0,
      "views": 7308,
-     "eng_pct": 1.0,
+     "eng_pct": 0.5,
      "watch": null
     },
     "hear": {
      "n": 19,
      "med": 220,
      "views": 3945,
-     "eng_pct": 0.8,
+     "eng_pct": 0.2,
      "watch": null
     },
     "promo": {
      "n": 13,
      "med": 211,
      "views": 2437,
-     "eng_pct": 0.7,
+     "eng_pct": 0.2,
      "watch": null
     }
    },
@@ -2620,22 +2629,22 @@
     "nature": {
      "n": 38,
      "med": 2.0,
-     "views": 78,
+     "views": 89,
      "eng_pct": 0.0,
-     "watch": 1.5
+     "watch": 1.9
     },
     "hear": {
      "n": 20,
      "med": 3.0,
-     "views": 58,
-     "eng_pct": 1.7,
-     "watch": 2.4
+     "views": 62,
+     "eng_pct": 1.6,
+     "watch": 2.5
     },
     "promo": {
      "n": 13,
-     "med": 3,
-     "views": 53,
-     "eng_pct": 9.4,
+     "med": 4,
+     "views": 56,
+     "eng_pct": 8.9,
      "watch": 2.4
     }
    },
@@ -2714,7 +2723,7 @@
      [
       9,
       38,
-      2.0
+      3.0
      ],
      [
       14,
@@ -2724,7 +2733,7 @@
      [
       15,
       5,
-      3
+      4
      ],
      [
       17,
@@ -2875,7 +2884,7 @@
      "d": "2026-12-14",
      "dl": 78,
      "days": 7,
-     "soc": 4193,
+     "soc": 4201,
      "per1k": 18.6
     }
    ],
