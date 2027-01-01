@@ -1,5 +1,5 @@
 {
- "updated": "Fri 1/1 9:48 AM",
+ "updated": "Fri 1/1 1:00 PM",
  "updated_date": "2027-01-01",
  "platforms": [
   {
@@ -921,7 +921,7 @@
     },
     {
      "d": "2026-12-31",
-     "v": 12,
+     "v": 13,
      "e": 0
     }
    ],
@@ -1053,7 +1053,7 @@
     },
     {
      "d": "2026-12-25",
-     "v": 87,
+     "v": 88,
      "e": 5
     }
    ],
@@ -1497,9 +1497,9 @@
   "YouTube split since 2026-09-15: shorts 20688 + long-form 522 of 21210 total views; 177 rows, content types seen: ['shorts', 'videoOnDemand'], columns: ['day', 'creatorContentType', 'views', 'likes', 'comments', 'shares']",
   "Buffer: 1 organization(s) visible to the API key",
   "Buffer channels: facebook, tiktok, instagram; tracking 2",
-  "Buffer posts read: 439; saved with numbers: 466",
-  "Facebook posts, last 21 days: 54 reels, 0 other videos, 0 over 90s; views known for 54 of 54, not yet published 0 (metrics: {'reel': 'fb_reels_total_plays'})",
-  "posts.json: 900 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 53 saved"
+  "Buffer posts read: 439; saved with numbers: 467",
+  "Facebook posts, last 21 days: 0 reels, 54 other videos, 0 over 90s; views known for 54 of 54, not yet published 0 (metrics: {'video': 'fb_reels_total_plays'}); problems: video_reels: HTTP 500: An unexpected error has occurred. Please retry your request later.",
+  "posts.json: 901 posts; YouTube per-video: hit the 200-video cap; the least-viewed videos are left out; YouTube per-video: 200 videos, titles from Data API for 200, public-title/first-view lookups 0; Facebook per-post: 53 saved"
  ],
  "fb_posts": {
   "long_over": 90,
@@ -1508,9 +1508,9 @@
    {
     "t": "2027-01-01T09:05",
     "len": 14,
-    "v": 1,
-    "k": "reel",
-    "x": "Matthew 24:35 (KJV) On today's episode of Walkin",
+    "v": 118,
+    "k": "video",
+    "x": "Matthew 24:35 KJV \u2014 Well Done, Thou Good and Fai",
     "ty": "nature",
     "up": false
    },
@@ -1518,8 +1518,8 @@
     "t": "2026-12-31T17:03",
     "len": 25,
     "v": 207,
-    "k": "reel",
-    "x": "Matthew 13:23 (KJV) Hear Jesus here. Draw closer",
+    "k": "video",
+    "x": "Matthew 13:23 KJV \u2014 Hear Jesus here | Walking wi",
     "ty": "hear",
     "up": false
    },
@@ -1527,8 +1527,8 @@
     "t": "2026-12-31T14:04",
     "len": 15,
     "v": 186,
-    "k": "reel",
-    "x": "Matthew 20:15 (KJV) On today's episode of Walkin",
+    "k": "video",
+    "x": "Matthew 20:15 KJV \u2014 Put My Money to Work | Walki",
     "ty": "nature",
     "up": false
    },
@@ -1536,8 +1536,8 @@
     "t": "2026-12-31T09:08",
     "len": 15,
     "v": 9,
-    "k": "reel",
-    "x": "Luke 19:13 (KJV) On today's episode of Walking w",
+    "k": "video",
+    "x": "Luke 19:13 KJV \u2014 Put My Money to Work | Walking ",
     "ty": "nature",
     "up": false
    },
@@ -1545,8 +1545,8 @@
     "t": "2026-12-30T17:04",
     "len": 26,
     "v": 228,
-    "k": "reel",
-    "x": "Luke 21:9 (KJV) Hear Jesus here. Draw closer to ",
+    "k": "video",
+    "x": "Luke 21:9 KJV \u2014 Hear Jesus here | Walking with J",
     "ty": "hear",
     "up": false
    },
@@ -1554,8 +1554,8 @@
     "t": "2026-12-30T14:05",
     "len": 15,
     "v": 224,
-    "k": "reel",
-    "x": "Luke 15:24 (KJV) On today's episode of Walking w",
+    "k": "video",
+    "x": "Luke 15:24 KJV \u2014 Rejoice! My Sheep Was Found! | ",
     "ty": "nature",
     "up": false
    },
@@ -1563,8 +1563,8 @@
     "t": "2026-12-30T09:07",
     "len": 15,
     "v": 131,
-    "k": "reel",
-    "x": "Luke 15:31 (KJV) On today's episode of Walking w",
+    "k": "video",
+    "x": "Luke 15:31 KJV \u2014 Rejoice! My Sheep Was Found! | ",
     "ty": "nature",
     "up": false
    },
@@ -1572,17 +1572,17 @@
     "t": "2026-12-29T17:03",
     "len": 25,
     "v": 203,
-    "k": "reel",
-    "x": "John 14:24 (KJV) Hear Jesus here. Draw closer to",
-    "ty": "hear",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-29T14:04",
     "len": 16,
     "v": 269,
-    "k": "reel",
-    "x": "A lawyer asked Jesus one question. Who is my nei",
+    "k": "video",
+    "x": "Untitled Video",
     "ty": "promo",
     "up": false
    },
@@ -1590,44 +1590,44 @@
     "t": "2026-12-29T09:06",
     "len": 15,
     "v": 130,
-    "k": "reel",
-    "x": "Matthew 18:22 (KJV) On today's episode of Walkin",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-28T17:02",
     "len": 25,
     "v": 251,
-    "k": "reel",
-    "x": "Mark 4:24 (KJV) Hear Jesus here. Draw closer to ",
-    "ty": "hear",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-28T14:04",
     "len": 13,
     "v": 148,
-    "k": "reel",
-    "x": "Matthew 13:8 (KJV) On today's episode of Walking",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-28T09:06",
     "len": 15,
     "v": 87,
-    "k": "reel",
-    "x": "Matthew 13:3 (KJV) On today's episode of Walking",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-26T15:01",
     "len": 21,
     "v": 174,
-    "k": "reel",
-    "x": "Which kind of ground are you? The way side, the ",
+    "k": "video",
+    "x": "Untitled Video",
     "ty": "promo",
     "up": false
    },
@@ -1635,8 +1635,8 @@
     "t": "2026-12-26T09:02",
     "len": 21,
     "v": 171,
-    "k": "reel",
-    "x": "Thirty parables. Five days. Starts Monday. A spe",
+    "k": "video",
+    "x": "Untitled Video",
     "ty": "promo",
     "up": false
    },
@@ -1644,98 +1644,98 @@
     "t": "2026-12-25T17:02",
     "len": 26,
     "v": 241,
-    "k": "reel",
-    "x": "John 12:47 (KJV) Hear Jesus here. Draw closer to",
-    "ty": "hear",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-25T14:02",
     "len": 16,
     "v": 238,
-    "k": "reel",
-    "x": "Matthew 28:20 (KJV) On today's episode of Walkin",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-25T09:04",
     "len": 15,
     "v": 230,
-    "k": "reel",
-    "x": "Mark 16:15 (KJV) On today's episode of Walking w",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-24T17:02",
     "len": 23,
     "v": 242,
-    "k": "reel",
-    "x": "John 10:3 (KJV) Hear Jesus here. Draw closer to ",
-    "ty": "hear",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-24T14:03",
     "len": 13,
     "v": 142,
-    "k": "reel",
-    "x": "Luke 24:26 (KJV) On today's episode of Walking w",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-24T09:06",
     "len": 15,
     "v": 120,
-    "k": "reel",
-    "x": "Luke 24:38 (KJV) On today's episode of Walking w",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-23T17:03",
     "len": 22,
     "v": 243,
-    "k": "reel",
-    "x": "Mark 7:16 (KJV) Hear Jesus here. Draw closer to ",
-    "ty": "hear",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-23T14:04",
     "len": 14,
     "v": 213,
-    "k": "reel",
-    "x": "Matthew 28:6 (KJV) On today's episode of Walking",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-23T09:05",
     "len": 16,
     "v": 134,
-    "k": "reel",
-    "x": "Matthew 28:10 (KJV) On today's episode of Walkin",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-22T17:02",
     "len": 23,
     "v": 162,
-    "k": "reel",
-    "x": "Luke 11:28 (KJV) Hear Jesus here. Draw closer to",
-    "ty": "hear",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-22T14:04",
     "len": 15,
     "v": 211,
-    "k": "reel",
-    "x": "The dishes. The commute. The dog walk. Bring Jes",
+    "k": "video",
+    "x": "Untitled Video",
     "ty": "promo",
     "up": false
    },
@@ -1743,44 +1743,44 @@
     "t": "2026-12-22T09:04",
     "len": 16,
     "v": 189,
-    "k": "reel",
-    "x": "Luke 23:34 (KJV) On today's episode of Walking w",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-21T17:02",
     "len": 23,
     "v": 268,
-    "k": "reel",
-    "x": "Matthew 13:43 (KJV) Hear Jesus here. Draw closer",
-    "ty": "hear",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-21T14:03",
     "len": 13,
     "v": 253,
-    "k": "reel",
-    "x": "John 18:34 (KJV) On today's episode of Walking w",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-21T09:04",
     "len": 16,
     "v": 94,
-    "k": "reel",
-    "x": "Luke 23:28 (KJV) On today's episode of Walking w",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-20T09:03",
     "len": 14,
     "v": 95,
-    "k": "reel",
-    "x": "The entire life of Jesus can be heard in about t",
+    "k": "video",
+    "x": "Untitled Video",
     "ty": "promo",
     "up": false
    },
@@ -1788,8 +1788,8 @@
     "t": "2026-12-19T15:01",
     "len": 14,
     "v": 214,
-    "k": "reel",
-    "x": "Five days, not seven. On purpose. Life happens \u2014",
+    "k": "video",
+    "x": "Untitled Video",
     "ty": "promo",
     "up": false
    },
@@ -1797,8 +1797,8 @@
     "t": "2026-12-19T09:05",
     "len": 16,
     "v": 83,
-    "k": "reel",
-    "x": "That study plan isn't gone. It's just not the fi",
+    "k": "video",
+    "x": "Untitled Video",
     "ty": "promo",
     "up": false
    },
@@ -1806,98 +1806,98 @@
     "t": "2026-12-18T17:02",
     "len": 26,
     "v": 220,
-    "k": "reel",
-    "x": "John 5:25 (KJV) Hear Jesus here. Draw closer to ",
-    "ty": "hear",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-18T14:04",
     "len": 14,
     "v": 218,
-    "k": "reel",
-    "x": "Luke 22:67 (KJV) On today's episode of Walking w",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-18T09:05",
     "len": 15,
     "v": 149,
-    "k": "reel",
-    "x": "Luke 22:69 (KJV) On today's episode of Walking w",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-17T17:02",
     "len": 14,
     "v": 223,
-    "k": "reel",
-    "x": "Matthew 11:4 (KJV) Hear Jesus here. Make hearing",
-    "ty": "hear",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-17T14:03",
     "len": 14,
     "v": 224,
-    "k": "reel",
-    "x": "John 18:8 (KJV) On today's episode of Walking wi",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-17T09:07",
     "len": 14,
     "v": 69,
-    "k": "reel",
-    "x": "Luke 22:48 (KJV) On today's episode of Walking w",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-16T17:03",
     "len": 13,
     "v": 226,
-    "k": "reel",
-    "x": "Luke 6:27 (KJV) Hear Jesus here. Make hearing Je",
-    "ty": "hear",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-16T14:03",
     "len": 14,
     "v": 173,
-    "k": "reel",
-    "x": "Matthew 26:41 (KJV) On today's episode of Walkin",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-16T09:06",
     "len": 14,
     "v": 0,
-    "k": "reel",
-    "x": "John 17:17 (KJV) On today's episode of Walking w",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-15T17:03",
     "len": 17,
     "v": 207,
-    "k": "reel",
-    "x": "Mark 4:20 (KJV) Hear Jesus here. Make hearing Je",
-    "ty": "hear",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-15T14:04",
     "len": 22,
     "v": 223,
-    "k": "reel",
-    "x": "Three Gospels tell of Jesus walking on the water",
+    "k": "video",
+    "x": "Untitled Video",
     "ty": "promo",
     "up": false
    },
@@ -1905,44 +1905,44 @@
     "t": "2026-12-15T09:06",
     "len": 14,
     "v": 233,
-    "k": "reel",
-    "x": "John 14:1 (KJV) On today's episode of Walking wi",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-14T17:03",
     "len": 15,
     "v": 179,
-    "k": "reel",
-    "x": "Matthew 10:27 (KJV) Hear Jesus here. Make hearin",
-    "ty": "hear",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-14T14:04",
     "len": 14,
     "v": 165,
-    "k": "reel",
-    "x": "John 13:35 (KJV) On today's episode of Walking w",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-14T09:06",
     "len": 14,
     "v": 78,
-    "k": "reel",
-    "x": "John 13:17 (KJV) On today's episode of Walking w",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-13T09:03",
     "len": 17,
     "v": 204,
-    "k": "reel",
-    "x": "You don't have to understand it yet. Just hear i",
+    "k": "video",
+    "x": "Untitled Video",
     "ty": "promo",
     "up": false
    },
@@ -1950,8 +1950,8 @@
     "t": "2026-12-12T15:02",
     "len": 17,
     "v": 225,
-    "k": "reel",
-    "x": "This is the opposite of scrolling. Fifteen quiet",
+    "k": "video",
+    "x": "Untitled Video",
     "ty": "promo",
     "up": false
    },
@@ -1959,8 +1959,8 @@
     "t": "2026-12-12T09:03",
     "len": 12,
     "v": 230,
-    "k": "reel",
-    "x": "Do you have a daily habit that puts Jesus first?",
+    "k": "video",
+    "x": "Untitled Video",
     "ty": "promo",
     "up": false
    },
@@ -1968,27 +1968,27 @@
     "t": "2026-12-11T19:02",
     "len": 15,
     "v": 269,
-    "k": "reel",
-    "x": "John 12:46 (KJV) On today's episode of Walking w",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-11T17:00",
     "len": 24,
     "v": 240,
-    "k": "reel",
-    "x": "Mark 12:29 (KJV) Hear Jesus here. Draw closer to",
-    "ty": "hear",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    },
    {
     "t": "2026-12-11T14:04",
     "len": 14,
     "v": 211,
-    "k": "reel",
-    "x": "John 12:44 (KJV) On today's episode of Walking w",
-    "ty": "nature",
+    "k": "video",
+    "x": "Untitled Video",
+    "ty": "promo",
     "up": false
    }
   ]
@@ -2360,14 +2360,14 @@
      "label": "since 11/6",
      "types": {
       "nature": {
-       "n": 62,
-       "tot": 12625,
-       "med": 171
+       "n": 39,
+       "tot": 8858,
+       "med": 174
       },
       "hear": {
-       "n": 29,
-       "tot": 10168,
-       "med": 220
+       "n": 16,
+       "tot": 7263,
+       "med": 217
       },
       "tomorrow": {
        "n": 1,
@@ -2375,8 +2375,8 @@
        "med": 182
       },
       "promo": {
-       "n": 27,
-       "tot": 5065,
+       "n": 63,
+       "tot": 11737,
        "med": 208
       }
      }
@@ -2617,24 +2617,24 @@
    },
    "fb": {
     "nature": {
-     "n": 39,
-     "med": 189,
-     "views": 7441,
-     "eng_pct": 1.0,
+     "n": 16,
+     "med": 213.5,
+     "views": 3674,
+     "eng_pct": 1.3,
      "watch": null
     },
     "hear": {
-     "n": 20,
-     "med": 219.0,
-     "views": 4150,
-     "eng_pct": 0.8,
+     "n": 7,
+     "med": 177,
+     "views": 1245,
+     "eng_pct": 0.6,
      "watch": null
     },
     "promo": {
-     "n": 13,
+     "n": 49,
      "med": 211,
-     "views": 2434,
-     "eng_pct": 0.7,
+     "views": 9106,
+     "eng_pct": 0.8,
      "watch": null
     }
    },
@@ -2794,18 +2794,18 @@
    "fb": [
     [
      9,
-     19,
-     130
+     7,
+     134
     ],
     [
      14,
-     20,
-     215.0
+     10,
+     217.0
     ],
     [
      19,
-     8,
-     211.5
+     7,
+     174
     ]
    ],
    "ig": [

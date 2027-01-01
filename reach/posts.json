@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 09:48",
+ "updated": "2027-01-01 13:00",
  "fields": {
   "p": "platform",
   "t": "posted (Central)",
@@ -22,6 +22,30 @@
   "Facebook per-post: 53 saved"
  ],
  "posts": [
+  {
+   "p": "ig",
+   "id": "6b347221f825697b228eb57b",
+   "t": "2027-01-01T09:16",
+   "type": "nature",
+   "tag_by": "file",
+   "opening": "words",
+   "len": 14,
+   "x": "Matthew 24:35 (KJV) On today's episode of Walking with Jesus",
+   "url": "https://www.instagram.com/reel/DhqFzIuCASd/",
+   "age": 0,
+   "v": 1,
+   "e": 0,
+   "v1": null,
+   "v7": null,
+   "e7": null,
+   "watch": 1.1,
+   "watch_pct": null,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "reach": 1
+  },
   {
    "p": "tt",
    "id": "6b34724b83506ddadd0daeb0",
@@ -102,7 +126,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 25,
-   "x": "Matthew 13:23 (KJV) Hear Jesus here. Draw closer to Him, and",
+   "x": "Matthew 13:23 KJV \u2014 Hear Jesus here | Walking with Jesus",
    "url": "/reel/1180441738206225/",
    "age": 1,
    "v": 207,
@@ -117,7 +141,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -175,7 +199,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 15,
-   "x": "Matthew 20:15 (KJV) On today's episode of Walking with Jesus",
+   "x": "Matthew 20:15 KJV \u2014 Put My Money to Work | Walking with Jesu",
    "url": "/reel/3130071000690234/",
    "age": 1,
    "v": 186,
@@ -190,7 +214,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -248,7 +272,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 15,
-   "x": "Luke 19:13 (KJV) On today's episode of Walking with Jesus: P",
+   "x": "Luke 19:13 KJV \u2014 Put My Money to Work | Walking with Jesus",
    "url": "/reel/4135733283403235/",
    "age": 1,
    "v": 9,
@@ -263,7 +287,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -321,7 +345,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 26,
-   "x": "Luke 21:9 (KJV) Hear Jesus here. Draw closer to Him, and let",
+   "x": "Luke 21:9 KJV \u2014 Hear Jesus here | Walking with Jesus",
    "url": "/reel/2192527764717170/",
    "age": 2,
    "v": 228,
@@ -336,7 +360,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -394,7 +418,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 15,
-   "x": "Luke 15:24 (KJV) On today's episode of Walking with Jesus: R",
+   "x": "Luke 15:24 KJV \u2014 Rejoice! My Sheep Was Found! | Walking with",
    "url": "/reel/3813139685529176/",
    "age": 2,
    "v": 224,
@@ -409,7 +433,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -467,7 +491,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 15,
-   "x": "Luke 15:31 (KJV) On today's episode of Walking with Jesus: R",
+   "x": "Luke 15:31 KJV \u2014 Rejoice! My Sheep Was Found! | Walking with",
    "url": "/reel/1182743267810423/",
    "age": 2,
    "v": 131,
@@ -482,7 +506,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -536,11 +560,11 @@
    "p": "fb",
    "id": "1513300160166899",
    "t": "2026-12-29T17:03",
-   "type": "hear",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 25,
-   "x": "John 14:24 (KJV) Hear Jesus here. Draw closer to Him, and le",
+   "x": "Untitled Video",
    "url": "/reel/1513300160166899/",
    "age": 3,
    "v": 203,
@@ -555,7 +579,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -637,7 +661,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 16,
-   "x": "A lawyer asked Jesus one question. Who is my neighbor? Jesus",
+   "x": "Untitled Video",
    "url": "/reel/1422288806491214/",
    "age": 3,
    "v": 269,
@@ -652,7 +676,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -706,11 +730,11 @@
    "p": "fb",
    "id": "1220963557019879",
    "t": "2026-12-29T09:06",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 15,
-   "x": "Matthew 18:22 (KJV) On today's episode of Walking with Jesus",
+   "x": "Untitled Video",
    "url": "/reel/1220963557019879/",
    "age": 3,
    "v": 130,
@@ -725,7 +749,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -779,11 +803,11 @@
    "p": "fb",
    "id": "1508388738172532",
    "t": "2026-12-28T17:02",
-   "type": "hear",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 25,
-   "x": "Mark 4:24 (KJV) Hear Jesus here. Draw closer to Him, and let",
+   "x": "Untitled Video",
    "url": "/reel/1508388738172532/",
    "age": 4,
    "v": 251,
@@ -798,7 +822,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -876,11 +900,11 @@
    "p": "fb",
    "id": "2245752009680578",
    "t": "2026-12-28T14:04",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 13,
-   "x": "Matthew 13:8 (KJV) On today's episode of Walking with Jesus:",
+   "x": "Untitled Video",
    "url": "/reel/2245752009680578/",
    "age": 4,
    "v": 148,
@@ -895,7 +919,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -949,11 +973,11 @@
    "p": "fb",
    "id": "1895023895012565",
    "t": "2026-12-28T09:06",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 15,
-   "x": "Matthew 13:3 (KJV) On today's episode of Walking with Jesus:",
+   "x": "Untitled Video",
    "url": "/reel/1895023895012565/",
    "age": 4,
    "v": 87,
@@ -968,7 +992,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -1026,7 +1050,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 21,
-   "x": "Which kind of ground are you? The way side, the stony ground",
+   "x": "Untitled Video",
    "url": "/reel/1441496881143327/",
    "age": 6,
    "v": 174,
@@ -1041,7 +1065,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -1099,7 +1123,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 21,
-   "x": "Thirty parables. Five days. Starts Monday. A special five-da",
+   "x": "Untitled Video",
    "url": "/reel/1182778567628154/",
    "age": 6,
    "v": 171,
@@ -1114,7 +1138,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -1168,11 +1192,11 @@
    "p": "fb",
    "id": "1492317036443632",
    "t": "2026-12-25T17:02",
-   "type": "hear",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 26,
-   "x": "John 12:47 (KJV) Hear Jesus here. Draw closer to Him, and le",
+   "x": "Untitled Video",
    "url": "/reel/1492317036443632/",
    "age": 7,
    "v": 241,
@@ -1187,7 +1211,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -1265,11 +1289,11 @@
    "p": "fb",
    "id": "4472953579632777",
    "t": "2026-12-25T14:02",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 16,
-   "x": "Matthew 28:20 (KJV) On today's episode of Walking with Jesus",
+   "x": "Untitled Video",
    "url": "/reel/4472953579632777/",
    "age": 7,
    "v": 238,
@@ -1284,7 +1308,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -1362,11 +1386,11 @@
    "p": "fb",
    "id": "2434912493993145",
    "t": "2026-12-25T09:04",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 15,
-   "x": "Mark 16:15 (KJV) On today's episode of Walking with Jesus: G",
+   "x": "Untitled Video",
    "url": "/reel/2434912493993145/",
    "age": 7,
    "v": 230,
@@ -1381,7 +1405,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -1459,11 +1483,11 @@
    "p": "fb",
    "id": "2237280860481743",
    "t": "2026-12-24T17:02",
-   "type": "hear",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 23,
-   "x": "John 10:3 (KJV) Hear Jesus here. Draw closer to Him, and let",
+   "x": "Untitled Video",
    "url": "/reel/2237280860481743/",
    "age": 8,
    "v": 242,
@@ -1478,7 +1502,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -1532,11 +1556,11 @@
    "p": "fb",
    "id": "1677966614066924",
    "t": "2026-12-24T14:03",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 13,
-   "x": "Luke 24:26 (KJV) On today's episode of Walking with Jesus: D",
+   "x": "Untitled Video",
    "url": "/reel/1677966614066924/",
    "age": 8,
    "v": 142,
@@ -1551,7 +1575,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -1629,11 +1653,11 @@
    "p": "fb",
    "id": "1753029876244487",
    "t": "2026-12-24T09:06",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 15,
-   "x": "Luke 24:38 (KJV) On today's episode of Walking with Jesus: D",
+   "x": "Untitled Video",
    "url": "/reel/1753029876244487/",
    "age": 8,
    "v": 120,
@@ -1648,7 +1672,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -1702,11 +1726,11 @@
    "p": "fb",
    "id": "1399671012125370",
    "t": "2026-12-23T17:03",
-   "type": "hear",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 22,
-   "x": "Mark 7:16 (KJV) Hear Jesus here. Draw closer to Him, and let",
+   "x": "Untitled Video",
    "url": "/reel/1399671012125370/",
    "age": 9,
    "v": 243,
@@ -1721,7 +1745,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -1775,11 +1799,11 @@
    "p": "fb",
    "id": "1760215499066859",
    "t": "2026-12-23T14:04",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 14,
-   "x": "Matthew 28:6 (KJV) On today's episode of Walking with Jesus:",
+   "x": "Untitled Video",
    "url": "/reel/1760215499066859/",
    "age": 9,
    "v": 213,
@@ -1794,7 +1818,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -1848,11 +1872,11 @@
    "p": "fb",
    "id": "1928359655015869",
    "t": "2026-12-23T09:05",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 16,
-   "x": "Matthew 28:10 (KJV) On today's episode of Walking with Jesus",
+   "x": "Untitled Video",
    "url": "/reel/1928359655015869/",
    "age": 9,
    "v": 134,
@@ -1867,7 +1891,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -1945,11 +1969,11 @@
    "p": "fb",
    "id": "4238376116455327",
    "t": "2026-12-22T17:02",
-   "type": "hear",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 23,
-   "x": "Luke 11:28 (KJV) Hear Jesus here. Draw closer to Him, and le",
+   "x": "Untitled Video",
    "url": "/reel/4238376116455327/",
    "age": 10,
    "v": 162,
@@ -1964,7 +1988,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -2022,7 +2046,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 15,
-   "x": "The dishes. The commute. The dog walk. Bring Jesus into the",
+   "x": "Untitled Video",
    "url": "/reel/2374582436442755/",
    "age": 10,
    "v": 211,
@@ -2037,7 +2061,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -2091,11 +2115,11 @@
    "p": "fb",
    "id": "1457002339879263",
    "t": "2026-12-22T09:04",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 16,
-   "x": "Luke 23:34 (KJV) On today's episode of Walking with Jesus: I",
+   "x": "Untitled Video",
    "url": "/reel/1457002339879263/",
    "age": 10,
    "v": 189,
@@ -2110,7 +2134,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -2188,11 +2212,11 @@
    "p": "fb",
    "id": "2007709643727193",
    "t": "2026-12-21T17:02",
-   "type": "hear",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 23,
-   "x": "Matthew 13:43 (KJV) Hear Jesus here. Draw closer to Him, and",
+   "x": "Untitled Video",
    "url": "/reel/2007709643727193/",
    "age": 11,
    "v": 268,
@@ -2207,7 +2231,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -2285,11 +2309,11 @@
    "p": "fb",
    "id": "1880918303063005",
    "t": "2026-12-21T14:03",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 13,
-   "x": "John 18:34 (KJV) On today's episode of Walking with Jesus: B",
+   "x": "Untitled Video",
    "url": "/reel/1880918303063005/",
    "age": 11,
    "v": 253,
@@ -2304,7 +2328,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -2382,11 +2406,11 @@
    "p": "fb",
    "id": "3840480132756480",
    "t": "2026-12-21T09:04",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 16,
-   "x": "Luke 23:28 (KJV) On today's episode of Walking with Jesus: B",
+   "x": "Untitled Video",
    "url": "/reel/3840480132756480/",
    "age": 11,
    "v": 94,
@@ -2401,7 +2425,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -2507,7 +2531,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 14,
-   "x": "The entire life of Jesus can be heard in about twelve and a",
+   "x": "Untitled Video",
    "url": "/reel/1695950188649299/",
    "age": 12,
    "v": 95,
@@ -2522,7 +2546,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -2580,7 +2604,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 14,
-   "x": "Five days, not seven. On purpose. Life happens \u2014 this was bu",
+   "x": "Untitled Video",
    "url": "/reel/1178935034511536/",
    "age": 13,
    "v": 214,
@@ -2595,7 +2619,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -2653,7 +2677,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 16,
-   "x": "That study plan isn't gone. It's just not the first step any",
+   "x": "Untitled Video",
    "url": "/reel/1229526822970518/",
    "age": 13,
    "v": 83,
@@ -2668,7 +2692,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -2722,11 +2746,11 @@
    "p": "fb",
    "id": "2835785410186144",
    "t": "2026-12-18T17:02",
-   "type": "hear",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 26,
-   "x": "John 5:25 (KJV) Hear Jesus here. Draw closer to Him, and let",
+   "x": "Untitled Video",
    "url": "/reel/2835785410186144/",
    "age": 14,
    "v": 220,
@@ -2741,7 +2765,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -2819,11 +2843,11 @@
    "p": "fb",
    "id": "1363739912484291",
    "t": "2026-12-18T14:04",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 14,
-   "x": "Luke 22:67 (KJV) On today's episode of Walking with Jesus: A",
+   "x": "Untitled Video",
    "url": "/reel/1363739912484291/",
    "age": 14,
    "v": 218,
@@ -2838,7 +2862,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -2916,11 +2940,11 @@
    "p": "fb",
    "id": "1158041886833473",
    "t": "2026-12-18T09:05",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 15,
-   "x": "Luke 22:69 (KJV) On today's episode of Walking with Jesus: A",
+   "x": "Untitled Video",
    "url": "/reel/1158041886833473/",
    "age": 14,
    "v": 149,
@@ -2935,7 +2959,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -3037,11 +3061,11 @@
    "p": "fb",
    "id": "1193134143055200",
    "t": "2026-12-17T17:02",
-   "type": "hear",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 14,
-   "x": "Matthew 11:4 (KJV) Hear Jesus here. Make hearing Jesus a dai",
+   "x": "Untitled Video",
    "url": "/reel/1193134143055200/",
    "age": 15,
    "v": 223,
@@ -3056,7 +3080,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -3134,11 +3158,11 @@
    "p": "fb",
    "id": "4585998638322147",
    "t": "2026-12-17T14:03",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 14,
-   "x": "John 18:8 (KJV) On today's episode of Walking with Jesus: Be",
+   "x": "Untitled Video",
    "url": "/reel/4585998638322147/",
    "age": 15,
    "v": 224,
@@ -3153,7 +3177,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -3231,11 +3255,11 @@
    "p": "fb",
    "id": "3444943665712764",
    "t": "2026-12-17T09:07",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 14,
-   "x": "Luke 22:48 (KJV) On today's episode of Walking with Jesus: B",
+   "x": "Untitled Video",
    "url": "/reel/3444943665712764/",
    "age": 15,
    "v": 69,
@@ -3250,7 +3274,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -3352,11 +3376,11 @@
    "p": "fb",
    "id": "29765245579773665",
    "t": "2026-12-16T17:03",
-   "type": "hear",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 13,
-   "x": "Luke 6:27 (KJV) Hear Jesus here. Make hearing Jesus a daily",
+   "x": "Untitled Video",
    "url": "/reel/29765245579773665/",
    "age": 16,
    "v": 226,
@@ -3371,7 +3395,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -3449,11 +3473,11 @@
    "p": "fb",
    "id": "1516869260344083",
    "t": "2026-12-16T14:03",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 14,
-   "x": "Matthew 26:41 (KJV) On today's episode of Walking with Jesus",
+   "x": "Untitled Video",
    "url": "/reel/1516869260344083/",
    "age": 16,
    "v": 173,
@@ -3468,7 +3492,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -3546,11 +3570,11 @@
    "p": "fb",
    "id": "1719402093228202",
    "t": "2026-12-16T09:06",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 14,
-   "x": "John 17:17 (KJV) On today's episode of Walking with Jesus: T",
+   "x": "Untitled Video",
    "url": "/reel/1719402093228202/",
    "age": 16,
    "v": 0,
@@ -3565,7 +3589,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -3643,11 +3667,11 @@
    "p": "fb",
    "id": "3517132301807578",
    "t": "2026-12-15T17:03",
-   "type": "hear",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 17,
-   "x": "Mark 4:20 (KJV) Hear Jesus here. Make hearing Jesus a daily",
+   "x": "Untitled Video",
    "url": "/reel/3517132301807578/",
    "age": 17,
    "v": 207,
@@ -3662,7 +3686,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -3744,7 +3768,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 22,
-   "x": "Three Gospels tell of Jesus walking on the water. Only Matth",
+   "x": "Untitled Video",
    "url": "/reel/2093599401148752/",
    "age": 17,
    "v": 223,
@@ -3759,7 +3783,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -3813,11 +3837,11 @@
    "p": "fb",
    "id": "3890534264446773",
    "t": "2026-12-15T09:06",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 14,
-   "x": "John 14:1 (KJV) On today's episode of Walking with Jesus: I",
+   "x": "Untitled Video",
    "url": "/reel/3890534264446773/",
    "age": 17,
    "v": 233,
@@ -3832,7 +3856,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -3910,11 +3934,11 @@
    "p": "fb",
    "id": "2181492439235742",
    "t": "2026-12-14T17:03",
-   "type": "hear",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 15,
-   "x": "Matthew 10:27 (KJV) Hear Jesus here. Make hearing Jesus a da",
+   "x": "Untitled Video",
    "url": "/reel/2181492439235742/",
    "age": 18,
    "v": 179,
@@ -3929,7 +3953,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -4007,11 +4031,11 @@
    "p": "fb",
    "id": "1726888618994289",
    "t": "2026-12-14T14:04",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 14,
-   "x": "John 13:35 (KJV) On today's episode of Walking with Jesus: A",
+   "x": "Untitled Video",
    "url": "/reel/1726888618994289/",
    "age": 18,
    "v": 165,
@@ -4026,7 +4050,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -4104,11 +4128,11 @@
    "p": "fb",
    "id": "29364222726570536",
    "t": "2026-12-14T09:06",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 14,
-   "x": "John 13:17 (KJV) On today's episode of Walking with Jesus: A",
+   "x": "Untitled Video",
    "url": "/reel/29364222726570536/",
    "age": 18,
    "v": 78,
@@ -4123,7 +4147,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -4229,7 +4253,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 17,
-   "x": "You don't have to understand it yet. Just hear it. \u201cMy sheep",
+   "x": "Untitled Video",
    "url": "/reel/1176924598221223/",
    "age": 19,
    "v": 204,
@@ -4244,7 +4268,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -4302,7 +4326,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 17,
-   "x": "This is the opposite of scrolling. Fifteen quiet minutes wit",
+   "x": "Untitled Video",
    "url": "/reel/1951803465790256/",
    "age": 20,
    "v": 225,
@@ -4317,7 +4341,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "ig",
@@ -4375,7 +4399,7 @@
    "tag_by": "caption",
    "opening": null,
    "len": 12,
-   "x": "Do you have a daily habit that puts Jesus first? The Walking",
+   "x": "Untitled Video",
    "url": "/reel/1472167831759637/",
    "age": 20,
    "v": 230,
@@ -4390,17 +4414,17 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "fb",
    "id": "2243243186229639",
    "t": "2026-12-11T19:02",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 15,
-   "x": "John 12:46 (KJV) On today's episode of Walking with Jesus: E",
+   "x": "Untitled Video",
    "url": "/reel/2243243186229639/",
    "age": 21,
    "v": 269,
@@ -4415,7 +4439,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "tt",
@@ -4469,11 +4493,11 @@
    "p": "fb",
    "id": "1458589293149461",
    "t": "2026-12-11T17:00",
-   "type": "hear",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 24,
-   "x": "Mark 12:29 (KJV) Hear Jesus here. Draw closer to Him, and le",
+   "x": "Untitled Video",
    "url": "/reel/1458589293149461/",
    "age": 21,
    "v": 240,
@@ -4488,7 +4512,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "tt",
@@ -4542,11 +4566,11 @@
    "p": "fb",
    "id": "1159252663165059",
    "t": "2026-12-11T14:04",
-   "type": "nature",
+   "type": "promo",
    "tag_by": "caption",
    "opening": null,
    "len": 14,
-   "x": "John 12:44 (KJV) On today's episode of Walking with Jesus: E",
+   "x": "Untitled Video",
    "url": "/reel/1159252663165059/",
    "age": 21,
    "v": 211,
@@ -4561,7 +4585,7 @@
    "shares": null,
    "saves": null,
    "reach": null,
-   "fb_kind": "reel"
+   "fb_kind": "video"
   },
   {
    "p": "yt",
@@ -21826,38 +21850,38 @@
    },
    {
     "key": "fb/hear",
-    "posts": 31,
-    "views": 10603,
-    "engaged": 136,
-    "eng_rate_pct": 1.28,
-    "median_views": 220,
-    "median_views_day1": 221.0,
-    "median_views_day7": 220.0,
-    "with_day7": 26,
+    "posts": 18,
+    "views": 7698,
+    "engaged": 110,
+    "eng_rate_pct": 1.43,
+    "median_views": 217.0,
+    "median_views_day1": 218,
+    "median_views_day7": 217.0,
+    "with_day7": 16,
     "median_watch_s": null
    },
    {
     "key": "fb/nature",
-    "posts": 91,
-    "views": 21583,
-    "engaged": 210,
-    "eng_rate_pct": 0.97,
-    "median_views": 137,
-    "median_views_day1": 159.0,
-    "median_views_day7": 145.5,
-    "with_day7": 68,
+    "posts": 68,
+    "views": 17816,
+    "engaged": 181,
+    "eng_rate_pct": 1.02,
+    "median_views": 120.5,
+    "median_views_day1": 153,
+    "median_views_day7": 116.5,
+    "with_day7": 50,
     "median_watch_s": null
    },
    {
     "key": "fb/promo",
-    "posts": 39,
-    "views": 6438,
-    "engaged": 38,
-    "eng_rate_pct": 0.59,
+    "posts": 75,
+    "views": 13110,
+    "engaged": 93,
+    "eng_rate_pct": 0.71,
     "median_views": 204,
-    "median_views_day1": 205,
-    "median_views_day7": 204.0,
-    "with_day7": 28,
+    "median_views_day1": 206,
+    "median_views_day7": 205.5,
+    "with_day7": 56,
     "median_watch_s": null
    },
    {
@@ -21886,15 +21910,15 @@
    },
    {
     "key": "ig/nature",
-    "posts": 113,
-    "views": 1141,
+    "posts": 114,
+    "views": 1142,
     "engaged": 128,
-    "eng_rate_pct": 11.22,
-    "median_views": 3,
+    "eng_rate_pct": 11.21,
+    "median_views": 3.0,
     "median_views_day1": 2,
     "median_views_day7": 2,
     "with_day7": 85,
-    "median_watch_s": 1.7
+    "median_watch_s": 1.6
    },
    {
     "key": "ig/other",
@@ -22092,11 +22116,11 @@
    },
    {
     "key": "ig/nature/words",
-    "posts": 61,
-    "views": 168,
+    "posts": 62,
+    "views": 169,
     "engaged": 3,
-    "eng_rate_pct": 1.79,
-    "median_views": 2,
+    "eng_rate_pct": 1.78,
+    "median_views": 2.0,
     "median_views_day1": 1,
     "median_views_day7": 1.0,
     "with_day7": 52,
@@ -22514,11 +22538,11 @@
    },
    {
     "key": "ig/2026-12-28",
-    "posts": 12,
-    "views": 45,
+    "posts": 13,
+    "views": 46,
     "engaged": 0,
     "eng_rate_pct": 0.0,
-    "median_views": 3.0,
+    "median_views": 3,
     "median_views_day1": 3,
     "median_views_day7": null,
     "with_day7": 0,
@@ -23044,11 +23068,11 @@
    },
    {
     "key": "ig/09",
-    "posts": 110,
-    "views": 1544,
+    "posts": 111,
+    "views": 1545,
     "engaged": 131,
     "eng_rate_pct": 8.48,
-    "median_views": 4.0,
+    "median_views": 4,
     "median_views_day1": 2,
     "median_views_day7": 3.0,
     "with_day7": 64,
