@@ -1,5 +1,5 @@
 {
- "updated": "Sat 1/2 2:53 AM",
+ "updated": "Sat 1/2 8:27 AM",
  "cutoff_days": 21,
  "long_over_seconds": 90,
  "view_metrics_used": {
@@ -11,7 +11,7 @@
    "d": "2027-01-01",
    "short": 3,
    "long": 0,
-   "short_views": 624,
+   "short_views": 625,
    "long_views": 0,
    "unknown": 0
   },
@@ -59,7 +59,7 @@
    "d": "2026-12-25",
    "short": 3,
    "long": 0,
-   "short_views": 709,
+   "short_views": 711,
    "long_views": 0,
    "unknown": 0
   },
@@ -188,7 +188,7 @@
    "at": "2027-01-01 14:04",
    "live": "2027-01-01 14:04",
    "len": 13,
-   "views": 245,
+   "views": 246,
    "src": "fb_reels_total_plays",
    "text": "Matthew 25:13 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
@@ -409,7 +409,7 @@
    "at": "2026-12-25 14:02",
    "live": "2026-12-25 14:02",
    "len": 16,
-   "views": 238,
+   "views": 240,
    "src": "fb_reels_total_plays",
    "text": "Matthew 28:20 (KJV) On today's episode of Walking with Jesus",
    "pub": true,
