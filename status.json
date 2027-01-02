@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T13:30:03-06:00",
- "updated_label": "Fri 1/1 1:30 PM",
- "window_start": "2027-01-01",
+ "updated": "2027-01-02T02:52:03-06:00",
+ "updated_label": "Sat 1/2 2:52 AM",
+ "window_start": "2027-01-02",
  "window_days": 21,
  "goal_days": 14,
  "types": [
@@ -11,10 +11,10 @@
    "rate": "5/wk",
    "per_week": 5,
    "builds": "Mon night",
-   "reported": "1/1",
+   "reported": "1/2",
    "queued": {
     "through": "2027-01-04",
-    "count": 2
+    "count": 1
    },
    "ready": {
     "through": "2027-01-08",
@@ -37,10 +37,10 @@
    "rate": "5–9/wk",
    "per_week": 7,
    "builds": "Mon night",
-   "reported": "1/1",
+   "reported": "1/2",
    "queued": {
     "through": "2027-01-05",
-    "count": 4
+    "count": 3
    },
    "ready": {
     "through": "2027-01-08",
@@ -63,7 +63,7 @@
    "rate": "4/wk",
    "per_week": 4,
    "builds": "Thu night",
-   "reported": "1/1",
+   "reported": "1/2",
    "queued": {
     "count": 4
    },
@@ -81,10 +81,10 @@
   }
  ],
  "buffer": {
-  "youtube": 6,
-  "instagram": 10,
-  "facebook": 10,
-  "tiktok": 10,
+  "youtube": 4,
+  "instagram": 8,
+  "facebook": 8,
+  "tiktok": 8,
   "through_label": "Tue 1/5 2 PM",
   "posted_7d": 17
  },
@@ -96,7 +96,7 @@
   },
   {
    "what": "Review 9 nature cards 1/11–15",
-   "due": "by Fri 1/8",
+   "due": "by Fri",
    "urgent": true
   },
   {
