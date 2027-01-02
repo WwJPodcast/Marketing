@@ -50,13 +50,25 @@
     return out;
   }
   // Added to-dos: the day keeps its own copy of the plan once something is added, so template ids (and ticks) carry over.
-  function addTask(data, s, task) {
+  // A day from the weekly template is copied into days (same ids) before it's changed.
+  function ensureDay(data, s) {
     data.days = data.days || {};
     if (!data.days[s]) {
       const base = (data.template && data.template[DOW[dow(s)]]) || [];
       data.days[s] = base.map((t, i) => ({ ...t, id: t.id || ('t' + i) }));
     }
-    if (!data.days[s].some((t) => t.id === task.id)) data.days[s].push(task);
+    return data.days[s];
+  }
+  function addTask(data, s, task) {
+    const list = ensureDay(data, s);
+    if (!list.some((t) => t.id === task.id)) list.push(task);
+  }
+  // Moves a to-do one place up (dir -1) or down (dir 1) in that day's list.
+  function moveTask(data, s, id, dir) {
+    const list = ensureDay(data, s);
+    const i = list.findIndex((t) => t.id === id), j = i + dir;
+    if (i < 0 || j < 0 || j >= list.length) return;
+    [list[i], list[j]] = [list[j], list[i]];
   }
   function removeTask(data, s, id) {
     if (data.days && data.days[s]) data.days[s] = data.days[s].filter((t) => !(t.id === id && t.added));
@@ -65,6 +77,7 @@
   function applyEdit(data, e) {
     if (e.op === 'add') addTask(data, e.day, e.task);
     else if (e.op === 'del') removeTask(data, e.day, e.id);
+    else if (e.op === 'move') moveTask(data, e.day, e.id, e.dir);
     else if (e.op === 'skip') { data.skip = data.skip || {}; if (e.on) data.skip[e.key] = true; else delete data.skip[e.key]; }
   }
   const doneKey = (s, id) => s + ':' + id;
